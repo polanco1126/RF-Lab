@@ -1,0 +1,568 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>RF Lab • Amplifier workshop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#132941;font:15px/1.55 Arial,"DejaVu Sans",sans-serif}header{background:#102338;color:white}.row,nav,.brand,.split,.actions,.tabs,.stat,.progress{display:flex;align-items:center;gap:12px}.split{justify-content:space-between}.wrap,main{max-width:1320px;margin:auto;padding:0 4%}header .wrap{height:74px;gap:4%}.brand{font-size:22px;font-weight:750;letter-spacing:-.7px;white-space:nowrap}.brand svg{width:37px;margin-right:3px}nav{height:100%;gap:8px}button,select,input{font:inherit;color:inherit;cursor:pointer}button,select,input[type=search]{background:white;border:1px solid #d6dfe7;border-radius:8px;padding:10px 15px;font-weight:600;font-size:14px}button:hover{border-color:#118776;color:#087265}nav button{display:flex;align-items:center;gap:7px;color:#bccad8;background:none;border:0;border-bottom:3px solid transparent;border-radius:0;height:100%;padding:3px 12px 0;white-space:nowrap}nav button.active,nav button:hover{color:#64ecd1;border-color:#64ecd1}button svg, h3 svg{vertical-align:-4px;margin-right:5px}nav svg{margin:0}.progress{margin-left:auto;font-size:13px;color:#d5e1ed;white-space:nowrap}.ring{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,#102338 53%,transparent 55%),conic-gradient(#61e4cb var(--p),#445568 0)}main{padding-bottom:55px}.intro{margin:30px 0 23px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,2.4vw,34px);letter-spacing:-1.1px;line-height:1.3}h2{font-size:20px;letter-spacing:-.5px}h3{font-size:16px}p,.sub,small{color:#53687c}.intro p{margin-top:5px}.primary{background:#087a70;border-color:#087a70;color:white}.primary:hover{background:#095c56;color:white}.layout{display:grid;grid-template-columns:305px minmax(0,1fr);gap:22px;align-items:start}.card{background:white;border:1px solid #dae3eb;border-radius:15px;box-shadow:0 2px 4px #18344e06;overflow:hidden}.pad{padding:22px}.hero{height:140px;position:relative;background:radial-gradient(#c4d3de .8px,transparent 1px) 0 0/13px 13px,linear-gradient(125deg,#eef4f9,#e1ebf2)}.hero svg{width:100%;height:100%}.label,.chip{font-weight:700;letter-spacing:1.2px;font-size:11px;text-transform:uppercase;color:#547084}.chip{background:#dff6ef;color:#087264;padding:5px 9px;border-radius:6px;letter-spacing:.5px}.hero .label{position:absolute;top:10px;left:14px}.hero .chip{position:absolute;bottom:10px;right:12px;background:#fff}.tabs{gap:3px;padding:4px;border-radius:9px;background:#edf2f6}.tabs button{background:none;border:1px solid transparent;flex:1;padding:7px 10px;font-size:13px;color:#52657a;white-space:nowrap}.tabs .active{background:white;color:#08766c;box-shadow:0 1px 4px #14283722}.control .tabs{margin:9px 0 15px}.control select{width:100%;margin-top:6px}.range{display:block;margin-top:18px;font-weight:600;font-size:14px}.range b,.num{font:600 14px ui-monospace,monospace;color:#06786c;background:#e9f7f4;padding:3px 6px;border-radius:5px}input[type=range]{width:100%;margin:11px 0 0;accent-color:#098779;height:15px}.limits{font-size:12px;font-weight:400;color:#65778c}.graph{background:#102439;color:#ebf3fa;padding:18px 20px 12px;border-radius:11px;margin:18px 0 0}.graph svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#d7e3ef;align-items:center}.legend span{margin-right:5px}.legend span:before{content:'';display:inline-block;width:17px;border-top:3px solid #52edcd;vertical-align:middle;margin-right:7px}.legend span:nth-child(2):before{border-top:2px dashed #a4b4cf}.legend span:nth-child(3):before{width:8px;height:8px;background:#ffc562;transform:rotate(45deg);border:none}.live{font-size:11px;letter-spacing:1px;color:#087868;font-weight:700}.live:before{content:'';display:inline-block;width:7px;height:7px;background:#0caa84;border-radius:50%;margin-right:6px}.stat{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:21px}.stat>div{padding-left:16px;border-left:1px solid #dee6ef}.stat>div:first-child{padding:0;border:0}.stat b{font-size:clamp(20px,2vw,27px);letter-spacing:-.8px;font-variant-numeric:tabular-nums}.stat small{font-size:13px}.note{background:#e4f5f2;border:1px solid #c6e8e1;border-radius:12px;padding:17px 20px;margin-top:16px;color:#115b56}.note p{color:#265753;margin-top:5px;font-size:14px}.stack{display:grid;gap:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(325px,100%),1fr));gap:17px}.stack p,.grid p,article p{margin:10px 0}article{max-width:850px}article h2{font-size:24px}article h3{margin-top:22px}.list button{text-align:left;width:100%;padding:13px;border-color:transparent}.list button.active,.choice:hover{background:#e4f6f2;color:#087167}.list{padding:10px}.list span{display:inline-block;width:31px;color:#0b8276}.choice{display:block;text-align:left;margin:9px 0;width:100%}.warn{background:#fff4da;color:#7c5314;border-color:#f9d996}details{margin-top:16px}summary{cursor:pointer;color:#086f67;font-weight:600;font-size:14px}a{color:#096f69}footer{margin-top:24px;color:#657588;font-size:13px}.formula{background:#f1f5fa;padding:14px;border-radius:9px;margin:12px 0;font:14px/1.7 monospace;white-space:pre-line}.control .range:first-child{margin-top:0}.topline{flex-wrap:wrap}.actions{flex-wrap:wrap}.tag{color:#08796c;font-size:13px;font-weight:650}.grid h2{margin-top:6px}.guide{margin:0 0 18px}.guide button{margin-top:9px}.wide{width:100%}input[type=search]{width:100%;margin-bottom:18px;padding:15px;cursor:text}button:focus-visible,input:focus-visible{outline:3px solid #f3b335} 
+@media(max-width:1080px){nav button{padding-inline:6px}nav svg{display:none}header .wrap{gap:18px}.layout{grid-template-columns:270px minmax(0,1fr)}.wrap,main{padding-inline:3%}.pad{padding:17px}.graph{padding:12px}.stat>div{padding-left:9px}}
+@media(max-width:840px){header .wrap{height:auto;flex-wrap:wrap;padding-top:12px;gap:5px}nav{order:3;width:100%;height:48px;overflow:auto}.intro{flex-wrap:wrap;margin:20px 0 16px}.layout{grid-template-columns:minmax(0,1fr);gap:14px}.hero{display:none}.control .pad{display:grid;grid-template-columns:1fr 1fr;gap:12px}.control .tabs,.control .range{margin:0}.control details,.control #settings{grid-column:1/-1}#settings{display:grid;grid-template-columns:1fr 1fr;gap:15px}.list{display:flex;overflow:auto}.list button{white-space:nowrap;width:auto}.graph{margin-inline:-7px}.tabs{overflow:auto;max-width:100%}.stat{grid-template-columns:repeat(2,1fr);gap:12px}.stat>div:nth-child(odd){border:none;padding:0}.legend{gap:10px;font-size:11px}.control select{font-size:12px;padding:7px;margin:0}.intro p{font-size:14px}.control .pad>div:first-child{align-self:end}.control .tabs button{padding-inline:5px}.control .pad{align-items:end;grid-template-columns:repeat(2,minmax(0,1fr))}.control details{margin:0}.pad{padding:14px}.topline{gap:8px}.control .pad>div{min-width:0}nav button{font-size:13px}.graph{padding:9px}.control .range b{font-size:12px}.range{font-size:13px}.control .range .split{gap:3px;flex-wrap:wrap}}
+@media(max-width:620px){
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:0;height:60px}nav button{padding:5px 0 2px;display:flex;flex-direction:column;justify-content:center;gap:4px;font-size:clamp(9px,2.75vw,12px)}nav svg{display:block}
+section .tabs{flex-wrap:wrap;overflow:visible}section .tabs button{padding:6px 7px;min-width:27%}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:6px}.list button{padding:7px 5px;white-space:normal;display:flex;font-size:12px}.list span{flex-shrink:0;width:22px}
+}
+#extra:empty{display:none}
+.room{margin-top:20px}.room .intro{margin:14px 0 18px}.room .intro p{font-size:14px}.room select{max-width:100%;font-size:15px}.room .actions{min-width:0}.rig{border-radius:15px;padding:0 18px 12px;background:linear-gradient(#eef0ef,#c8ccce 2%,#dddddc 55%,#b3b8bb 99%,#8f989d);border:1px solid #919b9e;box-shadow:0 4px 0 #78828a,0 9px 15px #25304623;color:#24313a;margin:14px 0 21px;position:relative}
+.facehead{padding:10px 2px;font-size:13px;font-weight:700;letter-spacing:.3px}.facehead strong{letter-spacing:1px;font-size:16px;margin-right:12px}.facehead svg{vertical-align:middle;margin-right:7px}.facehead small{letter-spacing:1.3px;color:#425260;font-size:10px}.console{display:grid;grid-template-columns:minmax(0,1fr) 286px;gap:18px}.monitor{display:flex;background:#0b1015;color:#f8ffff;border:8px solid #2e343a;border-radius:10px;box-shadow:0 1px 1px white,inset 0 0 8px black,0 -2px 3px #51575a;min-width:0;font:13px/1.45 'DejaVu Sans Mono',monospace}.display{min-width:0;flex:1;display:flex;flex-direction:column}.readbar,.bottomline{padding:7px 10px;background:#24384d;color:#fff;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}.bottomline{font-size:12px;color:#c8e4ff;background:#1b2b3d}.readbar strong{color:#ffe04f}.scopeplot{flex:1;display:flex;align-items:center;justify-content:center;position:relative;min-height:190px}.scopeplot svg{width:100%;max-height:325px;display:block}.soft{display:grid;grid-template-rows:repeat(6,1fr);width:112px;background:#1a2738;gap:3px;padding:4px}.soft button,.soft .filler{color:#f3fbff;border:1px solid #6e8499;background:linear-gradient(#395575,#263e59);border-radius:3px;font-size:12px;padding:5px;line-height:1.25}.soft button:hover,.soft button.sel{background:#146796;border-color:#86dfff}.panelkeys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.rig .key{padding:8px 2px;border-radius:6px;font:600 12px/1.2 Arial,sans-serif;color:#162737;background:linear-gradient(#fff,#e1e1e0);border:1px solid #929a9e;box-shadow:0 2px 0 #7c8488,inset 0 1px white;min-height:34px}.rig .key:active{transform:translateY(2px);box-shadow:none}.rig .key.dark{background:linear-gradient(#566470,#34404b);color:white;box-shadow:0 2px #222b35;border-color:#333e47}.rig button.sel{color:#fff;background:#155e89}.rig .key:hover{border-color:#057ea7}.rig button.next{outline:3px solid #f6af27;outline-offset:1px}.dialpad{display:grid;grid-template-columns:1.35fr 1fr;gap:15px;margin-top:12px;align-items:center}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.numbers .key{font-size:15px}.tuning{text-align:center}.dial{display:block;margin:0 auto 8px;width:83px;height:83px;border-radius:50%;background:radial-gradient(circle,#e6e6e5 28%,#bbbbbb 63%,#82898b 65%,transparent 67%),repeating-conic-gradient(#52595c 0deg 2deg,#95999d 3deg 5deg);box-shadow:0 4px 5px #1923297a,inset 0 0 0 1px #606567;border:none;position:relative;cursor:ns-resize;touch-action:none}.dial:after{content:'';position:absolute;top:12px;left:34px;width:15px;height:15px;border-radius:50%;background:#b2b6b6;box-shadow:inset 1px 2px 3px #565c60,0 1px 1px white}.tuning .key{width:42%}.padtitle{display:block;text-align:center;font-size:10px;letter-spacing:1.2px;margin:11px auto 6px;border-bottom:1px solid #9ca5a9;color:#46545d;font-weight:bold}.ports{padding:13px 5px 0;display:flex;align-items:center;gap:16px;font-size:11px;font-weight:bold}.socket{display:inline-block;width:32px;height:32px;vertical-align:middle;margin-right:8px;border-radius:50%;box-shadow:0 2px 2px #586067;background:radial-gradient(#edc668 0 9%,#3a2813 10% 16%,#f5ecdb 17% 30%,#625237 31% 34%,#ffe7a4 38% 43%,#aa7d29 44% 53%,#737776 54% 61%,#dbdada 62% 66%,#5a6060 67%)}.ports .sub{margin-left:auto;font-weight:500;font-size:12px;color:#344552}.led{display:inline-block;height:10px;width:10px;margin-right:5px;background:#627377;border-radius:50%;box-shadow:inset 1px 1px 2px #0004}.led.on{background:#009b5a;box-shadow:0 0 5px #21ff9b}.guidebox{border-radius:10px;background:#fff;border:1px solid #d5e0e7;border-left:4px solid #0c8373;padding:13px 17px;display:flex;gap:16px;align-items:center;justify-content:space-between}.guidebox>div{flex:1}.guidebox h3{margin:2px 0}.guidebox p{font-size:14px}.guidebox button{flex-shrink:0}.guidebox .tag{font-size:11px;letter-spacing:1px;text-transform:uppercase}.guidebox #feedback{color:#a54b0b;font-weight:600}.readout{text-align:left;padding:18px;width:100%}.bigdigits{font-size:clamp(22px,3vw,42px);color:#ffdc43;line-height:1.25;margin:6px 0 19px;letter-spacing:-1px}.readout .other{color:#59dfff;font-size:clamp(18px,2vw,29px)}.setup{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px}.setup p,.setup li{font-size:14px;margin:7px 0}.setup ol{padding-left:21px}.currentstep{color:#087369;font-weight:650}.setup .formula{font-size:13px}.setup .card{overflow-wrap:anywhere}.setup a{display:block;margin-top:9px;font-size:14px}.room .intro select{min-width:270px}.labmode{background:#e2f4f1;color:#076c63;border-color:#add8d1}
+@media(max-width:1000px){.console{grid-template-columns:minmax(0,1fr) 239px;gap:12px}.soft{width:90px}.panelkeys{gap:6px}.rig .key{font-size:11px}.rig{padding-inline:10px}.console .monitor{font-size:12px}.numbers .key{font-size:14px}.ports .sub{display:none}.guidebox{flex-wrap:wrap}}
+@media(max-width:810px){.console,.setup{grid-template-columns:minmax(0,1fr)}.hardware{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hardware>div>.padtitle{display:none}.dialpad{margin:0}.facehead small{display:none}.soft{width:100px}.scopeplot svg{max-height:265px}.guidebox{display:block}.guidebox button{margin-top:8px;margin-right:8px}.room .intro select{min-width:0}.guidebox p{font-size:13px}.ports{padding:10px 0 0;gap:9px}}
+@media(max-width:560px){.hardware{display:block}.rig{padding:0 7px 9px;border-radius:10px}.monitor{display:block;border-width:4px}.soft{width:100%;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)}.soft button{font-size:11px;min-height:31px}.panelkeys{grid-template-columns:repeat(4,1fr)}.rig .key{min-height:31px;padding:5px 1px}.dialpad{margin-top:9px;grid-template-columns:1.7fr 1fr}.dial{width:78px;height:78px}.facehead{font-size:11px}.facehead strong{font-size:13px}.facehead svg{width:24px}.ports{font-size:10px;flex-wrap:wrap}.socket{height:24px;width:24px;margin-right:4px}.scopeplot{min-height:170px}.readbar,.bottomline{font-size:11px;padding:4px 7px}.room .intro{gap:8px}.room .intro p{display:none}.room .actions{width:100%;gap:6px}.room select{width:100%}.room .actions button{font-size:12px;padding:7px 11px}.guidebox{padding:9px}.room{margin-top:12px}.guidebox h3{font-size:14px}.guidebox button{font-size:12px;padding:6px 9px}.rig .key:nth-last-child(1){grid-column:auto}}
+.readout{overflow-wrap:anywhere}.rig .key.next{background:#fff2d1}.setup li{margin-bottom:11px}.room .actions{justify-content:flex-end;flex-wrap:wrap}.room .intro{flex-wrap:wrap}.room .intro button{padding-inline:11px}.room .intro p{max-width:420px}
+@media(max-width:560px){.room .actions{justify-content:flex-start}.readout .bigdigits{font-size:20px}.room .intro{margin-bottom:10px}}
+#wiring{margin-bottom:16px;border:1px solid #cbd8e0;border-radius:13px;background:white;overflow:hidden}.wireHead,.wireTools,.wireCaption,.wireLegend,.wireBottom{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.wireHead{padding:12px 16px;justify-content:space-between}.wireHead h2{font-size:17px}.wireHead h2 span{color:#067e74;margin-right:8px}.wireHead button,.wireTools button,.wireCaption button,.wireBottom button{font-size:13px;padding:7px 11px}.wireHead .tag{background:#ecf4f8;padding:5px 9px;border-radius:6px;font-size:12px}.wireTools{padding:10px 15px;border-top:1px solid #e0e8ee}.wireTools .chosen{background:#173752;color:white;border-color:#173752}.wireLegend{margin-left:auto;font-size:12px;color:#405772;gap:13px}.wireLegend i{display:inline-block;width:17px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}.wireCanvas{overflow:auto;background-color:#eff5f8;background-image:radial-gradient(#cedbe4 .85px,transparent 1px);background-size:16px 16px;border-block:1px solid #d5e2ec;scrollbar-color:#7894aa #ebf2f6}.wireCanvas svg{display:block;margin:auto;width:100%;max-width:980px;font-family:Arial,sans-serif;user-select:none}.wireCanvas [role=button]{cursor:pointer;outline:none}.wireCanvas [role=button]:hover .jack,.wireCanvas [role=button]:focus .jack{stroke:#00be9b;stroke-width:5}.wireCanvas .lead:hover .insulation,.wireCanvas .lead:focus .insulation{stroke-width:11}.wireCaption{padding:12px 17px;background:#fff;align-items:flex-start}.wireCaption>div:first-child{flex:1;min-width:200px}.wireCaption p,.wireBottom p{font-size:13px;margin:4px 0}.wireCaption .tag{font-size:11px;letter-spacing:1px;text-transform:uppercase}.wireBottom{padding:9px 16px;background:#f9fbfd;border-top:1px solid #dde7ed}.wireBottom p{flex:1;margin-right:12px;min-width:255px}.wireSteps{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.wireSteps button{border-radius:50%;padding:0;width:32px;height:32px}.wireSteps button.active{background:#08796b;color:white}.wireSteps .doneWire{background:#d7f6ec;color:#08796b}.wireSteps button:disabled{cursor:default}.wirePhone{display:none}.wireCanvas .wirelabel{font-weight:bold;fill:#203953}.wireCaption .warntext{color:#af4211;font-weight:600}.portBtn{cursor:pointer}.wireHead .wireTools{padding:0;border:none}.wireTools select{font-size:13px;padding:7px 10px}.wireCanvas .RFname{font-weight:700}.wireCaption p strong{color:#116858}
+@media(max-width:790px){.wireCanvas svg{min-width:735px}.wireLegend{margin-left:0}.wirePhone{display:block;font-size:12px;color:#52697c;margin:0 12px 7px}.wireHead,.wireTools,.wireCaption,.wireBottom{padding:9px 11px}.wireHead button,.wireTools button,.wireBottom button{font-size:12px;padding:7px 8px}.wireHead h2{font-size:16px}.wireHead .tag{display:none}.wireCaption>div:first-child{min-width:100%}.wireCanvas .jack{stroke-width:3}.wireCanvas.zoomOut svg{min-width:0}}
+.wireLegend span{margin-right:6px}.wireHead button{margin-left:6px}.wireTools select{margin-right:6px}.wireSteps .primary{margin-left:8px}.wireSteps button{margin-bottom:4px}.wireTools b{font-weight:600;color:#314965}.wireCaption h3{font-size:15px}.wireCaption>div:last-child{max-width:100%}.wirePhone button{padding:5px 9px}
+</style>
+<header><div class="wrap row"><div class=brand><svg viewBox="0 0 40 40"><path d="M2 20H8Q11 20 13 9T18 20T23 31T28 20T33 20H39" stroke="#5aead1" fill="none" stroke-width="3.4" stroke-linecap="round"/></svg>RF Lab</div><nav></nav><div class=progress></div></div></header>
+<main><div id=app></div><footer>Educational simulation · Fictional devices and test limits · Progress stays in this browser<span id=save></span>
+<details><summary>Model assumptions &amp; reading material</summary><p>Each profile represents a band-specific 50 Ω amplifier. Changing bands selects another design. The soft limiter uses Pout = Pin + G₀ − 5 log₁₀(1 + 10^((Pin + G₀ − Psat)/5)) in dBm. Gain and saturation vary with tuning and case temperature. The noise, reflection and harmonic profiles are illustrative. No phase, instability, transient or damage model is included. Readouts refer to the device ports unless labeled otherwise.</p><p>For real work, follow approved procedures for bias sequencing, ESD, thermal control and RF exposure. Verify maximum average and peak levels, DC protection, attenuation and power ratings throughout the path before enabling any source. Never assume a PA output is safe for an analyzer.</p>
+<p>Further reading · <a href="https://www.keysight.com/used/us/en/knowledge/guides/network-analyzer-vs-spectrum-analyzer">Keysight instrument comparison</a> · <a href="https://www.keysight.com/content/dam/keysight/en/doc/gate/application-notes/5952-0292.pdf">Spectrum analysis basics</a> · <a href="https://www.analog.com/en/products/adl8100.html">Example GaAs LNA datasheet</a> · <a href="https://www.analog.com/en/resources/technical-articles/analyzing-ic-heat-dissipation-forget-the-software-modeling-use-your-pencil.html">GaN and heat dissipation</a></p></details></footer></main>
+<script>
+const $=id=>document.getElementById(id),paths=['M2 12h5l3-9 4 18 3-9h5','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14','M2 4h20v15H2z M5 14l3-5 3 5 3-5 M18 9h1 M18 14h1','M5 21V3l15 5-15 5','M10 4H3v16h7 M14 4h7v16h-7 M7 8h10 M7 12h10 M7 16h7','M3 10a9 9 0 1 1 2 8 M3 4v6h6','M6 4l14 8-14 8z']
+const icon=i=>'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[i]+'"/></svg>'
+const names=['Test bench','Lessons','Instruments','Challenges','Glossary'],bands=[['S',2,4],['C',4,8],['X',8,12],['Ku',12,18],['Ka',26.5,40]],defaults={a:0,t:0,b:2,f:10,x:10,h:25,w:1,l:0}
+let s={...defaults},page=0,mode=0,lesson=0,inst=0,challenge=0,guide=-1,done={},cap=null
+try{done=JSON.parse(localStorage.getItem('rfworkshop1'))||{}}catch{}
+function mark(k){done[k]=true;try{localStorage.setItem('rfworkshop1',JSON.stringify(done))}catch{$('save').innerText=' · Storage unavailable, session only'}progress()}
+function progress(){let n=Object.keys(done).length,m=lessons.length+tasks.length+presets.length;document.querySelector('.progress').innerHTML='<div class=ring style="--p:'+100*n/m+'%"></div>'+n+' / '+m+' complete'}
+function go(i,j=0){page=i;if(i==1)lesson=j;if(i==2)inst=j;if(i==3)challenge=j;document.querySelector('nav').innerHTML=names.map((n,k)=>'<button class="'+(i==k?'active':'')+'" onclick="go('+k+','+(k==1?lesson:k==2?inst:k==3?challenge:0)+')">'+icon(k)+n+'</button>').join('');progress();[bench,learn,room,cases,glossary][i]();scrollTo(0,0)}
+function intro(t,p,buttons=''){return '<div class="intro split"><div><h1>'+t+'</h1><p>'+p+'</p></div><div class=actions>'+buttons+'</div></div>'}
+function tabs(arr,k,fn){return '<div class=tabs>'+arr.map((n,i)=>'<button aria-pressed="'+(i==k)+'" class="'+(i==k?'active':'')+'" onclick="'+fn+'('+i+')">'+n+'</button>').join('')+'</div>'}
+function range(key,label,min,max,step,unit){return `<label class=range><div class=split>${label}<b id=v${key}></b></div><input type=range min="${min}" max="${max}" step="${step}" value="${s[key]}" oninput="adjust('${key}',+this.value)" id=r${key}><div class="limits split"><span>${min} ${unit}</span><span>${max} ${unit}</span></div></label>`}
+function moduleArt(){return `<div class=hero><div class=label>Device under test</div><svg viewBox="0 0 300 145" aria-label="Illustration of an RF amplifier module"><defs><linearGradient id=gold x2="0" y2="1"><stop stop-color="#b57713"/><stop offset=".32" stop-color="#ffec9d"/><stop offset=".7" stop-color="#d69a36"/><stop offset="1" stop-color="#834708"/></linearGradient><linearGradient id=lid x2="1" y2="1"><stop stop-color="#59768c"/><stop offset="1" stop-color="#18334b"/></linearGradient></defs>
+<ellipse cx="149" cy="102" rx="105" ry="21" fill="#123350" opacity=".21" style="filter:blur(6px)"/>
+<g transform="translate(150 76) rotate(-13) skewX(20)"><path fill="#162d42" d="M-77-35H77V35L64 53H-90V-17Z"/><path fill="#8295a5" d="M-77-35V35L-90 53V-17Z"/><path fill="#365169" d="M-77 35H77L64 53H-90Z"/>
+${[-1,1].map(k=>`<g transform="translate(${k*75-6} 9) scale(${k} 1)"><rect fill="url(#gold)" x="0" y="-11" width="38" height="22" rx="3"/><rect fill="url(#gold)" x="7" y="-14" width="11" height="28"/>${Array.from({length:7},(_,i)=>'<path stroke="#77440a" stroke-width=".8" d="M'+(20+i*2.6)+' -10v20"/>').join('')}<ellipse cx="38" rx="4" ry="10" fill="#9b6619"/><ellipse cx="38" rx="2.5" ry="6" fill="#f9edd5"/><ellipse cx="38" rx="1" ry="3"/></g>`).join('')}
+<rect x="-77" y="-35" width="154" height="70" rx="4" fill="url(#lid)" stroke="#90aabe" stroke-width="2"/><rect x="-59" y="-29" width="118" height="58" rx="3" fill="none" stroke="#162d42"/>${[-67,67].map(x=>[-25,25].map(y=>`<circle cx="${x}" cy="${y}" r="4.5" fill="#c8d7df" stroke="#132b40"/><path stroke="#456" d="M${x-2} ${y}h4m-2 -2v4"/>`).join('')).join('')}<path d="M-42 0h11v-12l20 12-20 12V0m20 0h8" fill="none" stroke="#66ebd3" stroke-width="2"/><text x="4" y="5" fill="white" font-size="15" font-weight="700">${s.a?'LNA':'PA'}-${bands[s.b][0]}</text></g></svg><span class=chip>${s.a?'Low noise':'Power amp'}</span></div>`}
+const fix=(x,n=1)=>x.toFixed(n),log=Math.log10,pow=x=>10**(x/10),clamp=(x,a,b)=>Math.max(a,Math.min(b,x))
+function model(x=s.x,f=s.f,state=s){let s=state;let [name,lo,hi]=bands[s.b],d=(2*f-lo-hi)/(hi-lo),idx=2*s.a+s.t,g=[26,23,18,22][idx]-2*d*d-.018*(s.h-25),sat=[41,32,22,15][idx]-1.4*d*d-.024*(s.h-25),p=sat-g+5*log(10**.2-1),c=5*log(1+10**((x+g-sat)/5)),y=x+g-c,nf=[6,5,1.8,1][idx]+.6*d*d+.008*(s.h-25),r=-19+9*d*d+2*Math.sin(d*6)
+return {g,sat,p,c,y,gain:g-c,nf,r}}
+const bounds=()=>s.a?[-50,10]:[-20,25]
+function changeAmp(i){s.a=i;s.x=i?-25:10;bench()}
+function tech(i){s.t=i;bench()}
+function band(i){s.b=+i;s.f=(bands[i][1]+bands[i][2])/2;bench()}
+function view(i){mode=i;bench()}
+function reset(){s={...defaults};mode=0;guide=-1;bench()}
+function adjust(k,v){s[k]=v;draw()}
+function bench(){let [n,lo,hi]=bands[s.b]
+$('app').innerHTML=intro('Amplifier test bench','Explore how input power, frequency and temperature affect an RF amplifier.',`<button class=labmode onclick="openRoom([0,0,1,2,5][mode])">Instrument setup</button><button onclick="reset()">${icon(5)}Reset</button><button class=primary onclick="tour(${guide<0?0:-1})">${icon(6)}${guide<0?'Guided lab':'End guide'}</button>`)+
+`<div id=tour></div><div class=layout><aside class="card control">${moduleArt()}<div class=pad>
+<div><h3>Amplifier type</h3>${tabs(['PA','LNA'],s.a,'changeAmp')}</div><div><h3>Technology</h3>${tabs(['GaN','GaAs'],s.t,'tech')}</div>
+<div id=settings><div><label for=band class=label>Frequency band</label><select id=band onchange="band(this.value)">${bands.map(([n,l,h],i)=>`<option value="${i}" ${i==s.b?'selected':''}>${n} · ${l}–${h} GHz</option>`).join('')}</select></div>
+${range('x','Input power',...bounds(),.1,'dBm')}${range('f','Frequency',lo,hi,.01,'GHz')}${range('h','Case temp.',25,100,1,'°C')}</div>
+<div id=extra style="grid-column:1/-1"></div></div></aside>
+<section><div class="card pad"><div class="split topline"><h2>${['Power sweep','Gain compression','Network analyzer','Spectrum analyzer','Receiver noise'][mode]}</h2><span id=live class=live></span></div><div style="height:14px"></div>${tabs(['Output power','Gain','S-parameters','Spectrum','Noise'],mode,'view')}
+<div class=graph><div class=legend id=legend></div><div id=plot></div></div><div class=stat id=stats></div></div>
+<div class=note id=note></div><div class="split topline" style="margin-top:14px"><small id=hint></small><button onclick="go(1,${[2,2,4,5,6][mode]})">Related lesson →</button></div></section></div>`
+if(mode==4)$('extra').innerHTML=range('w','Bandwidth',.1,10,.1,'MHz')+range('l','Loss before amp',0,6,.1,'dB')
+draw()}
+function tour(i){guide=i;if(i==0){s={...defaults,x:0};mode=0}if(i==1){s={...defaults,x:5};mode=1}if(i==2){s={...defaults,x:13.8};mode=0}if(i==3){s={...defaults,a:1,t:1,x:-40};mode=4}bench()}
+function draw(){
+for(let [k,u,d] of [['x','dBm',1],['f','GHz',2],['h','°C',0],['w','MHz',1],['l','dB',1]])if($('v'+k))$('v'+k).textContent=fix(s[k],d)+' '+u
+let {x,f,h}=s,{g,sat,p,c,y,gain,nf,r}=model(),[n,lo,hi]=bands[s.b],over=f>15
+$('live').textContent=over?'BEYOND 15 GHz · THEORY':'SIMULATION · '+n.toUpperCase()+' BAND'
+$('live').style.color=over?'#995700':''
+let [a,b]=bounds(),low=s.a?-40:-10,high=s.a?40:60,key='x',title='Input power (dBm)',vertical='Output power (dBm)',markers=['Output power','Linear reference','P1dB'],traces=[z=>model(z).y,z=>z+g],pt=[x,y],diamond=[p,p+g-1],stats=[['Input power',x,'dBm'],['Output power',y,'dBm'],['Gain',gain,'dB'],['Output P1dB',p+g-1,'dBm']],heading=c>=1?'Gain compression':c>.1?'Approaching compression':'Linear operation',body=`The amplifier adds ${fix(gain)} dB of gain. ${fix(x)} dBm in gives ${fix(y)} dBm out (${y>=30?fix(pow(y)/1000,2)+' W':pow(y).toPrecision(3)+' mW'}). ${c>=1?'The output is '+fix(c)+' dB below the dashed line. Increasing drive now yields less extra output.':'Raise input power to '+fix(p)+' dBm to reach 1 dB of gain compression.'}`,sticks=false
+if(mode==1){low=-10; high=30;vertical='Gain (dB)';markers[0]='Gain';traces=[z=>model(z).gain,z=>g];pt=[x,gain];diamond=[p,g-1];stats=[['Small-signal gain',g,'dB'],['Actual gain',gain,'dB'],['Compression',c,'dB'],['Input P1dB',p,'dBm']];body=`Subtract input from output in dBm to get gain in dB. The dashed reference is ${fix(g)} dB. At the gold diamond the gain has dropped to ${fix(g-1)} dB. The modeled output approaches ${fix(sat)} dBm at high drive.`}
+if(mode==2){a=lo;b=hi;low=-30;high=30;vertical='Magnitude (dB)';title='Frequency (GHz)';key='f';markers=['S21 · forward gain','S11 · input reflection'];traces=[z=>model(-60,z).g,z=>model(-60,z).r];pt=[f,g];diamond=null;let ratio=10**(r/20);stats=[['S21',g,'dB'],['S11',r,'dB'],['Return loss',-r,'dB'],['VSWR',(1+ratio)/(1-ratio),':1',2]];heading='Small-signal sweep';body=`The virtual VNA uses a fixed low drive, independent of the input slider. At ${fix(f,2)} GHz, ${fix(100*pow(r),2)}% of incident power reflects at the input. Compare the band edges with the center. More negative S11 means a better match.`}
+if(mode==3){key='';a=0;b=15;low=-100;high=50;title='Frequency (GHz)';vertical='Power (dBm)';markers=['Tones · corrected to output','Display floor'];traces=[null,z=>-90];diamond=null;pt=f<=15?[f,y]:null;let h2=-Math.max(12,51-4*c),h3=-Math.max(15,65-5*c);sticks=[[f,y],[2*f,y+h2],[3*f,y+h3]].filter(q=>q[0]<=15&&q[1]>=-90);stats=[['Carrier',f,'GHz',2],['Output',y,'dBm'],['2nd harmonic',2*f<=15&&y+h2>=-90?h2:'—','dBc'],['3rd harmonic',3*f<=15&&y+h3>=-90?h3:'—','dBc']];heading='Which tones can you see?';body=`A ${fix(f,2)} GHz tone can produce harmonics at ${fix(2*f,2)} and ${fix(3*f,2)} GHz. A dash means outside the 15 GHz span or below the illustrative −90 dBm floor. Try S band at 3 GHz, then raise drive. dBc measures power relative to the carrier. An empty trace does not prove a clean output.`}
+if(mode==4){a=.1;b=10;key='w';title='Noise bandwidth (MHz)';vertical='Input noise (dBm)';low=-130;high=-85;markers=['Equivalent input noise','Thermal noise at 290 K'];let thermal=z=>-174+10*log(z*1e6),total=z=>thermal(z)+nf+s.l;traces=[total,thermal];pt=[s.w,total(s.w)];diamond=null;stats=[['Amp NF',nf,'dB'],['System NF',nf+s.l,'dB'],['Input noise',pt[1],'dBm'],['10 dB SNR needs',pt[1]+10,'dBm']];heading='How weak a signal can you receive?';body=`At 290 K, loss before the amplifier adds directly to its noise figure in dB. This two-stage example needs ${fix(pt[1]+10)} dBm at the system input for 10 dB output SNR. Try doubling the bandwidth or switching to a GaAs LNA. This small-signal estimate ignores the drive slider and later receiver stages.`}
+$('legend').innerHTML=markers.map(z=>'<span>'+z+'</span>').join('')
+$('stats').innerHTML=stats.map(([k,v,u,d=1])=>`<div><small>${k}</small><div><b>${typeof v=='number'?fix(v,d):v}</b> <small>${u}</small></div></div>`).join('')
+$('note').innerHTML=`<h3>${heading}</h3><p>${body}</p>`+(over?'<p><b>Bench limit exceeded.</b> These theoretical values require equipment with suitable frequency coverage.</p>':'')
+$('hint').textContent=key?'Select a point on the graph to move the marker.':'Use the frequency slider to move the tones.'
+let W=Math.max(300,$('plot').clientWidth),H=W<500?285:Math.min(350,W*.43+28),L=53,R=W-19,T=32,B=H-46,X=z=>L+(R-L)*(z-a)/(b-a),Y=z=>B-(B-T)*(z-low)/(high-low)
+let line=(x,y,u,v,color='#2c4156',dash='')=>`<path d="M${x} ${y}L${u} ${v}" stroke="${color}" stroke-dasharray="${dash}" />`,label=(x,y,t,col='#bfcede',anchor='middle')=>`<text x="${x}" y="${y}" fill="${col}" text-anchor="${anchor}">${t}</text>`
+let out=`<svg role=img aria-label="${vertical} versus ${title}" viewBox="0 0 ${W} ${H}" style="font:12px Arial, sans-serif"><defs><clipPath id=cut><rect x="${L}" y="${T}" width="${R-L}" height="${B-T}"/></clipPath></defs>`
+let step=mode==4?2:mode==2?(hi-lo)/(W<500?4:6):mode==3?3:W<500?10:5
+for(let z=mode==4?0:a;z<=b+.001;z+=step)out+=line(X(Math.max(a,z)),T,X(Math.max(a,z)),B)+label(X(Math.max(a,z)),B+18,+fix(Math.max(a,z),2))
+for(let z=low;z<=high;z+=mode==3?25:mode==4?5:10)out+=line(L,Y(z),R,Y(z))+label(L-8,Y(z)+4,z,'#bfcede','end')
+out+=label((L+R)/2,H-4,title)+`<g transform="translate(12 ${(B+T)/2}) rotate(-90)">${label(0,0,vertical)}</g><g clip-path="url(#cut)">`
+traces.forEach((fn,i)=>{if(fn)out+='<path fill="none" stroke="'+(i?'#a4b4cf':'#52edcd')+'" stroke-width="'+(i?1.6:3)+'" stroke-dasharray="'+(i?'6 5':'')+'" d="'+Array.from({length:241},(_,j)=>{let z=a+(b-a)*j/240;return (j?'L':'M')+X(z)+' '+Y(fn(z))}).join('')+'"/>'})
+if(sticks)for(let [z,v] of sticks)out+=`<path d="M${X(z)-4} ${Y(-90)}L${X(z)} ${Y(v)}L${X(z)+4} ${Y(-90)}" fill="#48e0c8" stroke="#48e0c8"/>`
+out+='</g>'
+if(pt){let u=X(pt[0]),v=Y(pt[1]),cx=clamp(u,L+39,R-39);out+=line(u,T,u,B,'#51b6ac','4 4')+`<circle cx="${u}" cy="${v}" r="5" fill="#53f4cf" stroke="#fff" stroke-width="2"/><rect x="${cx-39}" y="3" width="78" height="22" rx="5" fill="#5ce6cf"/>`+label(cx,18,fix(pt[0],key=='f'?2:1)+' '+(key=='x'?'dBm':key=='w'?'MHz':'GHz'),'#0b2b36')}
+if(diamond)out+=`<rect transform="translate(${X(p)} ${Y(diamond[1])}) rotate(45)" x="-5" y="-5" width="10" height="10" fill="#ffc562" stroke="#102439"/>`
+$('plot').innerHTML=out+'</svg>'
+$('plot').onclick=e=>{if(!key)return;let v=clamp((e.clientX-$('plot').getBoundingClientRect().left)*W/$('plot').clientWidth,L,R);let el=$('r'+key);el.value=a+(v-L)*(b-a)/(R-L);adjust(key,+el.value)}
+if(guide>=0){let ok=[Math.abs(x-5)<.06&&c<.2,Math.abs(c-1)<.1,s.t==1&&c>1,s.a&&s.l>=3][guide];$('tour').innerHTML=`<div class="note guide"><h3>Guided lab · ${guide+1} of 4</h3><p>${['Set input power to +5 dBm. Watch how output rises by the same amount in the linear region.','Move input power until compression reads 1.0 dB (within 0.1 dB). Use the gold marker or fine-tune with the arrow keys.','Switch to GaAs at the same drive. Compare the output to the dashed line. This example has less power headroom.','Set preamp path loss to 3 dB or more. Compare amplifier NF with system NF.'][guide]}</p>${ok?'<b>Target reached. </b><button onclick="tour('+(guide==3?-1:guide+1)+')">'+(guide==3?'Finish':'Next step →')+'</button>':''} <button onclick="tour(0)">Restart</button></div>`}
+}
+window.addEventListener('resize',()=>{if(!page)draw();else if(page==2&&$("trace"))displayTrace()})
+const lessons=[
+['From wires to waves','Your meter can confirm continuity across a trace. At microwave frequencies, the time a signal spends crossing that trace also matters. A sine wave repeats once per period. Frequency counts cycles per second, and phase describes where you are in a cycle.','Period = 1 / frequency\nAt 10 GHz, T = 100 ps.\nFree-space wavelength = c / f ≈ 30 mm.\nIf effective dielectric constant is 3, guided wavelength ≈ 30 / √3 = 17.3 mm.','A 4.3 mm section on that example board adds about 90° of phase delay. Connector launches, solder bridges and interrupted ground returns can change the impedance seen by a wave even when continuity passes. A 50 Ω line describes the traveling voltage/current ratio. An open-ended line can still read open on a DMM.','Switch between S and X. Look at the frequencies in GHz. Estimate the wavelength at 3 GHz, then compare with 10 GHz. It shrinks from about 100 mm to 30 mm in air.',2],
+['Power, gain and loss','Think of dBm as a power reading and dB as a change. Zero dBm is one milliwatt. A negative dBm number still describes positive power. A 10 dB increase multiplies power by ten, while 3 dB approximately doubles it.','P(dBm) = 10 log₁₀(P in mW)\n20 dBm = 100 mW. 30 dBm = 1 W.\n−10 dBm + 26 dB gain − 2 dB cable loss = 14 dBm at the sensor.','A power sensor after a calibrated 2 dB cable sees 2 dB less than the amplifier delivers. Add that loss once to report power at the amplifier connector. Record where the measurement applies. This location is called the reference plane.','Set the GaN PA to −10 dBm. At 10 GHz, expect about 16 dBm at the output. Increase input by 3 dB and compare watts.',0],
+['Find the compression point','At modest drive, an extra dB of input produces roughly an extra dB of output. Near the amplifier’s power limit, the output rises more slowly. The gap between ideal and actual curves is gain compression.','G = Pout(dBm) − Pin(dBm)\nG₀ = 26 dB. At Pin = 13.8 dBm the ideal output is 39.8 dBm.\nMeasured ≈ 38.8 dBm → G ≈ 25 dB.\nInput P1dB ≈ 13.8 dBm. Output P1dB ≈ 38.8 dBm.','Psat describes the saturated output region. P1dB identifies an earlier operating point. A modulated signal has peaks above its average, so a linear transmitter typically needs extra margin. Use the applicable distortion or modulation limit to choose backoff.','Sweep through the gold marker. Switch to Gain to see the same gap directly. Heat the case to 85 °C and see where compression begins.',1],
+['GaN and GaAs','Gallium nitride (GaN) supports high electric fields and can deliver high power density. Gallium arsenide (GaAs) is common in low-noise microwave receivers and moderate-power transmitters. Both materials appear in both roles. A device’s circuit, package, bias and frequency matter.','Example transmitter target = 36 dBm ≈ 4 W.\nAt 10 GHz, modeled GaN PA output P1dB ≈ 38.8 dBm.\nMargin to P1dB ≈ 2.8 dB. The modeled GaAs PA saturates near 32 dBm.','For a receiver, compare noise figure, gain, overload tolerance and linearity. For a transmitter, compare output at the required linearity, efficiency and cooling. An 8 W RF output from 20 W DC at negligible drive implies about 12 W to dissipate. High power density can make heat removal harder.','Compare the PA profiles at +12 dBm. Then compare both LNAs on the Noise tab. Explain why the preferred profile changes.',0],
+['Matching and the VNA','A vector network analyzer (VNA) sends a known wave and measures complex wave ratios. S21 is forward transmission from port 1 to 2. S11 describes reflection at port 1. S22 is output reflection and S12 is reverse transmission. Other ports use matched terminations. This bench displays two magnitudes.','S11(dB) = 20 log₁₀|Γ|\nAt −20 dB, |Γ| = 0.1. Reflected power = 0.1² = 1%.\nReturn loss = 20 dB. VSWR = (1 + 0.1)/(1 − 0.1) ≈ 1.22.','Calibrate at the intended reference planes. A connector adapter added after calibration can introduce ripple. When S11 becomes less negative, a larger fraction returns. For an amplifier, positive S21 in dB is normal.','Move frequency across X band. Find the better match by comparing S11 near the center and edges. Check whether the greatest gain always coincides with the best match.',2],
+['Read a spectrum','A scope plots voltage over time. A spectrum analyzer separates power by frequency. The intended tone is the carrier. Harmonics are integer multiples of it. Mixing two tones can also create products near the desired frequencies.','3 GHz carrier → 6 GHz second harmonic and 9 GHz third.\nCarrier = +30 dBm. Spur = −15 dBm.\nRelative spur = −15 − 30 = −45 dBc.','Narrower resolution bandwidth separates nearby tones and generally lowers displayed broadband noise per bin. A strong input can create distortion inside the analyzer. Compare corrected traces at different internal attenuation settings within approved limits.','Observe the S-band harmonics. Change to 10 GHz. The second harmonic would be 20 GHz, beyond this simulated analyzer. Only visible tones are reported.',3],
+['LNAs and noise figure','A low-noise amplifier raises a weak signal before later stages add noise. Noise figure (NF) measures the degradation in signal-to-noise ratio (SNR). Smaller is better when other requirements are met. Early losses are particularly costly.','At 290 K, thermal noise ≈ −174 dBm/Hz.\n1 MHz bandwidth adds 10 log₁₀(1,000,000) = 60 dB.\nWith 1 dB NF, equivalent input noise ≈ −113 dBm.\nFor 10 dB SNR, signal ≈ −103 dBm.','A 3 dB passive loss at 290 K before the LNA makes the combined noise figure 4 dB in this example. Putting the same loss after sufficient gain typically reduces its contribution. A high-gain receiver can still compress from a nearby strong blocker.','Select the GaAs LNA and increase preamp path loss to 3 dB. Double the bandwidth from 1 to 2 MHz and watch the required signal increase another 3 dB.',4],
+['Frequency coverage','This lab uses rounded microwave band labels. S covers 2–4 GHz, C 4–8 GHz, X 8–12 GHz, Ku 12–18 GHz and Ka 26.5–40 GHz. Naming conventions vary. Check the actual frequencies on the drawing and test plan.','15 GHz ceiling → 12–15 GHz of Ku is accessible if every part of the path covers it.\nKa starts above 15 GHz.\nFor second harmonics the highest fundamental in range is 15 / 2 = 7.5 GHz.','Check generators, sensors, couplers, adapters, cables and calibration kits separately. The usable span is their overlap. A suitable external converter can translate frequencies, but needs its own calibration and image checks.','Compare Ku at 14 and 17 GHz in Spectrum. Then select Ka. Other plots extrapolate conceptually beyond your bench coverage.',3],
+['Production acceptance','Start with the specified test conditions and compare a known-good unit using the same cables, reference planes, bias, warm-up and fixture. Preserve raw readings alongside corrections. Check the measurement path before attributing loss to a board.','Sensor = −4.5 dBm. Output path loss = 30.0 dB.\nCorrected output = 25.5 dBm. Input at DUT = 0 dBm.\nGain = 25.5 dB. With ±0.6 dB uncertainty the interval spans 24.9–26.1 dB.','A minimum gain of 25 dB lies inside that interval. Follow the approved decision rule for borderline units. Check whether loss follows the fixture or the assembly. Inspect launch alignment, ground connections, solder joints and thermal interfaces against the drawing.','Compare output at 25 and 85 °C without changing drive. Then open Challenges and investigate the warm-up case.',0],
+['Two-tone linearity','Two nearby tones at f₁ and f₂ can create third-order intermodulation products at 2f₁ − f₂ and 2f₂ − f₁. They can land inside the passband, making filtering difficult. The output third-order intercept (OIP3) estimates weakly nonlinear behavior.','Tones at 9.99 and 10.01 GHz → products at 9.97 and 10.03 GHz.\nEach output tone = 5 dBm. Each IM3 product = −45 dBm.\nOIP3 ≈ 5 + (5 − (−45))/2 = 30 dBm.','This extrapolation assumes equal tones and operation well below compression. The intercept need never be physically reached. A single-tone harmonic test cannot establish two-tone performance.','Use Gain to locate the nearly flat region where a two-tone test could be planned. The simulated spectrum uses one tone only.',1]]
+function learn(){let [title,p,math,why,tryit,m]=lessons[lesson]
+$('app').innerHTML=intro('Learning path','Build on your scope and bench supply experience. Complete lessons in any order.')+`<div class=layout><div class="card list">${lessons.map(([t],i)=>`<button class="${i==lesson?'active':''}" onclick="go(1,${i})"><span>${done['l'+i]?'✓':String(i+1).padStart(2,'0')}</span>${t}</button>`).join('')}</div><article class="card pad"><div class=tag>Lesson ${lesson+1} of ${lessons.length}</div><h2>${title}</h2><p>${p}</p><h3>Worked example</h3><div class=formula>${math}</div><h3>At the bench</h3><p>${why}</p><div class=note><b>Try it</b><p>${tryit}</p><button onclick="preset(${m})">Load experiment →</button></div><br><button class=primary onclick="mark('l'+lesson);go(${lesson==lessons.length-1?'3':'1,'+(lesson+1)})">${done['l'+lesson]?'Continue':'Mark complete & continue'} →</button></article></div>`}
+function preset(m){s={...defaults};if(lesson==1&&page==1)s.x=-10;if(lesson==3&&page==1)s.x=12;if(m==4)s={...s,a:1,t:1,x:-40};if(m==3)s={...s,b:0,f:3};guide=-1;mode=m;go(0)}
+const equipment=[
+['RF signal generator','Keysight MXG / PSG','Provides a controlled stimulus. Start with a continuous wave (CW), one frequency at a time. Frequency sets the tone and amplitude sets available power into a matched load.','If the source reads −8 dBm and a cable loses 2 dB, the amplifier sees −10 dBm. Use a sensor at the DUT plane to verify the level.','Input power',0],
+['RF power meter','Keysight U-series sensors','Measures RF power through a compatible sensor. Useful for absolute level and loss checks. Average, peak and pulse readings require appropriate sensor capabilities.','A broadband sensor may include harmonics along with the carrier. Compare with a frequency-selective reading. The bench output shows fundamental power only.','Output power',0],
+['Vector network analyzer','Keysight PNA / ENA','Measures transmission and reflection versus frequency with magnitude and phase. Select the right calibration kit, power level and sweep range.','A poor connector launch may change S11 and introduce ripple in S21. Check a known through path and a known-good board before rework.','S-parameters',2],
+['Spectrum analyzer','Keysight X-Series','Displays energy across frequency. Center frequency and span set the window. Resolution bandwidth controls how closely spaced tones can be resolved.','Use the S-band example to distinguish the carrier from its harmonics. The simulation uses a fixed span and display floor.','Spectrum',3],
+['Noise figure analyzer','Keysight NFA / X-Series NF option','Measures how much a device degrades SNR. A Y-factor setup compares output noise with a calibrated noise source in its hot and cold states.','Account for adapter loss ahead of the LNA. A poor NF result with normal gain can point to input path loss or calibration. The lab predicts NF from a profile.','Receiver noise',4],
+['DC supply and DMM','Bias and continuity','Check DC operating conditions against the approved procedure. Compare voltage at the DUT with the supply display and record quiescent current under specified conditions.','A voltage drop under load can reduce output headroom. Review bias and current evidence in the challenge. Never infer sequencing from the semiconductor material alone.','Bias challenge',-1],
+['Oscilloscope','Time-domain checks','Useful for pulse timing, control logic, supply ripple and envelope checks with suitable probes or detectors. Direct microwave measurements require the full signal path to have adequate bandwidth.','A DC rail can measure correctly on a DMM while dipping during a transmit burst. A triggered capture can reveal that timing.','Bias challenge',-1],
+['Attenuator and coupler','Output sampling','An attenuator reduces power along a path. A directional coupler samples forward or reverse power while most energy continues to a rated load.','Example only. A 37 dBm output with 40 dB total sampling loss gives −3 dBm at the sensor. Verify actual coupling versus frequency, directivity, termination and ratings.','Power sweep',0]]
+function toolsPage(){let [name,ex,desc,tip,lab,m]=equipment[inst];$('app').innerHTML=intro('Instrument guide','Choose the measurement first. Keysight families are examples and capabilities vary by model and option.', '<button onclick="go(2)">Return to panel</button>')+`<div class=layout><div class="card list">${equipment.map(([n],i)=>`<button class="${inst==i?'active':''}" onclick="inst=${i};toolsPage()"><span>${icon(2)}</span>${n}</button>`).join('')}</div><article class="card pad"><span class=tag>${ex}</span><h2>${name}</h2><p>${desc}</p><div class=note><b>Measurement example</b><p>${tip}</p></div><h3>Example signal path</h3><div class=formula>${['RF source → input cable → amplifier → rated attenuator → sensor','Source → amplifier → rated attenuator → power sensor → meter','VNA port 1 → DUT → calibrated output protection → VNA port 2','Source → DUT → rated sampling path → spectrum analyzer','Calibrated noise source → LNA → NF receiver','Supply → approved bias circuit → DUT · DMM at test point','Rail test point → suitable probe → triggered scope','PA → coupler through port → rated load\nCoupled port → protection → sensor'][inst]}</div><button class=primary onclick="openRoom(${[3,4,1,2,5,6,7,4][inst]})">Practice measurement →</button></article></div>`}
+const tasks=[
+['Missing gain','X band · PA','A new assembly measures 3 dB low. What should you check before sending it to rework?','DUT gain 23 dB · expected 26 ±1 dB|Reference unit also reads 23 dB today|A through check shows 3 dB more loss than the stored correction.',['Replace both amplifiers','Verify the fixture and recalibrate the path','Raise the input 3 dB'],1,'The same error follows two units and the through path. Resolve the path loss, confirm the reference unit and retest. Driving harder can hide a measurement error.'],
+['Warm-up drift','C band · PA','Output falls as a production run progresses. Which measurement is most useful next?','Cold output 37.6 dBm · warm output 35.9 dBm|Supply voltage at device stable · cold performance returns after cooldown|Reference unit stays at 48 °C · DUT case reaches 92 °C under identical conditions',['Investigate cooling and thermal contact under the approved procedure','Change the output correction by 1.7 dB','Increase drive to recover output'],0,'Temperature tracks the loss. Check the thermal interface, mounting and fixture cooling before more powered testing. The observations support a thermal hypothesis without proving a specific defect.'],
+['A quiet display','X band · harmonics','An acceptance test requires a second harmonic below −40 dBc. Can this trace prove compliance?','Carrier 10 GHz · output 30 dBm|No other peaks in the displayed span|Analyzer upper limit 15 GHz',['Pass because the trace is clean','Fail because the tone is missing','Hold for a calibrated 20 GHz measurement'],2,'The second harmonic is at 20 GHz. Use a path covering 20 GHz with enough sensitivity and dynamic range to assess the −10 dBm threshold at the DUT plane.'],
+['Pulse droop','S band · PA','RF output falls midway through each pulse. Which path should you investigate first?','Supply display stable · DMM average near nominal|Scope shows voltage dipping at DUT during the RF pulse|At the supply terminals the same pulse causes no measurable dip',['Replace the RF output connector','Investigate bias wiring, contacts and local decoupling','Increase the supply setpoint'],1,'The transient appears between the supply and DUT. Verify probing and inspect the distribution path. A DMM average can conceal pulse droop.'],
+['Receiver sensitivity','Ku band · LNA','A 14 GHz receiver needs 2 dB more input than yesterday. Which change best explains it?','LNA alone still measures 1.1 dB NF|A new adapter sits before the LNA|Adapter insertion loss is 2 dB at 14 GHz and 290 K',['Adapter raises cascade NF to about 3.1 dB','Adapter improves NF by 2 dB','LNA must be in compression'],0,'Loss before a low-noise first stage directly degrades system NF at the reference temperature. Verify adapter requirements and account for its loss at the correct reference plane.'],
+['Choose the transmitter','X band · design','The system requires 36 dBm with at least 1 dB margin below output P1dB. Which candidate meets this single criterion?','GaAs PA output P1dB 29.8 dBm|GaN PA output P1dB 38.8 dBm|Both characterized at 10 GHz and 25 °C',['GaAs because it is a microwave device','Neither candidate','GaN for this operating point'],2,'The required output P1dB is at least 37 dBm. The GaN example offers 2.8 dB margin. Confirm temperature, efficiency, distortion and mismatch requirements separately.'],
+['Release decision','C band · acceptance','Minimum gain is 24 dB. The example decision rule requires the entire uncertainty interval to meet the minimum. What is the disposition?','DUT input −5 dBm · sensor −10.6 dBm|Output path loss 30 dB|Gain uncertainty ±0.6 dB · hold borderline units for review',['Pass at 24.4 dB','Hold for review','Fail at −5.6 dB'],1,'Corrected output is 19.4 dBm. Subtract −5 dBm to get 24.4 dB. The lower bound is 23.8 dB, so this decision rule requires review.']]
+let opened=0
+function cases(){opened=0;let [name,band,q,e,answers]=tasks[challenge];$('app').innerHTML=intro('Troubleshooting challenges','Compare readings, uncover evidence and choose the next engineering action.')+`<div class=layout><div class="card list">${tasks.map(([n],i)=>`<button class="${i==challenge?'active':''}" onclick="go(3,${i})"><span>${done['c'+i]?'✓':i+1}</span>${n}</button>`).join('')}</div><article class="card pad"><span class=tag>${band}</span><h2>${name}</h2><p>${q}</p><div class=formula id=evidence>${e.split('|')[0]}</div><button id=inspect onclick="inspect()">Reveal next measurement →</button><div id=choices hidden><h3>Your decision</h3>${answers.map((z,i)=>`<button class=choice onclick="answer(${i})">${z}</button>`).join('')}</div><div id=result aria-live=polite></div></article></div>`}
+function inspect(){$('evidence').textContent+='\n'+tasks[challenge][3].split('|')[++opened];if(opened==2){$('inspect').hidden=true;$('choices').hidden=false}}
+function answer(i){let t=tasks[challenge],yes=i==t[5];if(yes){mark('c'+challenge);document.querySelector('.list .active span').textContent='✓'}$('result').innerHTML=yes?`<div class=note><b>Correct</b><p>${t[6]}</p><button onclick="go(${challenge==tasks.length-1?'0':'3,'+(challenge+1)})">${challenge==tasks.length-1?'Return to bench':'Next challenge'} →</button></div>`:'<div class="note warn">Try again. '+['Check which reading is common to both units.','Look for the variable that changes as output falls.','Double the carrier frequency.','Compare the two scope locations.','Consider which component the signal reaches first.','Add the margin to the required output.','Subtract the uncertainty from corrected gain.'][challenge]+'</div>'}
+const terms={
+'Attenuator':'A component that deliberately reduces signal power by a specified amount.','Backoff':'How far an operating level sits below a defined reference such as saturation.','Bandwidth':'Width of a frequency interval. A larger noise bandwidth collects more noise.','Bias':'DC conditions that set the operating point of an active device.','Calibration':'Establishes the relationship between instrument readings and known standards at defined planes.','CW':'Continuous wave. A steady unmodulated sinusoid in this lab.','dB':'Decibel. For powers, 10 times the base-10 logarithm of their ratio.','dBc':'Power in decibels relative to a carrier.','dBm':'Power relative to one milliwatt. 0 dBm = 1 mW.','DUT':'Device under test. Here it is an amplifier.','Gain':'Output power divided by input power. In dB, subtract input dBm from output dBm.','GaAs':'Gallium arsenide. A compound semiconductor used in microwave circuits including LNAs and PAs.','GaN':'Gallium nitride. A wide-bandgap semiconductor used in high-power-density RF devices.','GHz':'Gigahertz. One billion cycles per second.','Harmonic':'A component at an integer multiple of the fundamental frequency.','Impedance':'Frequency-dependent ratio of voltage to current including phase. Common RF systems use 50 Ω.','Insertion loss':'How much a component reduces transmitted power under defined conditions.','Intermodulation':'Unwanted combinations of two or more input frequencies due to nonlinearity.','IP3':'Extrapolated intersection of fundamental and third-order output trends. Specify input or output reference.','LNA':'Low-noise amplifier. A receiver gain stage designed to minimize SNR degradation.','NF':'Noise figure. Input SNR in dB minus output SNR in dB under reference conditions.','PA':'Power amplifier. A stage designed to deliver RF power to a load.','PAE':'Power-added efficiency. Divide RF output minus RF input by DC input, all in watts, then multiply by 100 for percent.','P1dB':'Point where gain falls 1 dB below small-signal gain. Specify input or output power.','Psat':'Saturated output power. Check how the datasheet defines the measurement.','RBW':'Resolution bandwidth. Analyzer filter bandwidth used to resolve nearby signals.','Reference plane':'Location where a measurement or corrected result applies.','Return loss':'Negative of reflection magnitude in dB. Higher positive values mean less reflection.','RF':'Radio frequency. Oscillating electrical signals used in radio and microwave systems.','S11 / S22':'Complex input / output reflection coefficients with the other port matched.','S21 / S12':'Complex forward / reverse transmission coefficients with the receiving port matched.','SNR':'Signal-to-noise ratio. Signal power compared with noise in a defined bandwidth.','VNA':'Vector network analyzer. Measures magnitude and phase of wave ratios.','VSWR':'Voltage standing wave ratio. 1:1 means a perfect match.','Wavelength':'Distance over which wave phase advances one cycle. Propagation speed divided by frequency.'}
+function glossary(){$('app').innerHTML=intro('RF glossary','Look up a term, abbreviation or measurement.')+'<input type=search aria-label="Search glossary" placeholder="Search terms and definitions…" oninput="filterTerms(this.value)"><div class=grid id=terms></div>';filterTerms('')}
+function filterTerms(q){$('terms').innerHTML=Object.entries(terms).filter(z=>z.join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(([n,d])=>'<div class="card pad"><h2>'+n+'</h2><p>'+d+'</p></div>').join('')||'No matching terms. Try a shorter search.'}
+const refs=[
+
+['Network analyzer sweeps','https://helpfiles.keysight.com/csg/NA520xA/S1_Settings/Sweep.htm'],
+['Full two-port calibration','https://helpfiles.keysight.com/csg/e5061b/measurement/calibration/basic_calibrations/full_2_port_calibration.htm'],
+['X-Series front panel','https://www.keysight.com/et/en/assets/9018-04675/user-manuals/9018-04675.pdf'],
+['MXG getting started','https://www.keysight.com/us/en/assets/9923-02338/quick-start-guides/N5186A-MXG-Vector-Signal-Generator-Getting-Started-Guide.pdf'],
+['U2000 sensor programming','https://www.keysight.com/us/en/assets/9018-01701/programming-guides/9018-01701.pdf'],
+['Noise figure measurement guide','https://www.keysight.com/ph/en/assets/9018-01857/user-manuals/9018-01857.pdf'],
+['InfiniiVision oscilloscope guide','https://www.keysight.com/us/en/assets/9924-01793/user-manuals/InfiniiVision-HD3-Series-Oscilloscopes-Users-Guide.pdf']]
+const presets=[
+['Output power & gain compression','PNA-style power sweep','X-band GaN PA','Port 1 → calibrated drive path → PA → rated sampling path → receiver 2','Use a characterized drive chain capable of reaching the DUT input levels. A bare analyzer may need an external booster. The simulated source and receiver corrections put both readings at the DUT connectors.','CW|Start|Stop|Cal|Connect|Power|Response|Marker|Sweep','CW=10|Start=-10|Stop=18|Cal>Power cal|Connect>PA path|Power>RF on|Sweep>Single|Response>Pout|Marker>1 dB point|Response>Gain','Choose the fixed X-band carrier.|Begin below compression to establish linear gain.|End above this example’s predicted knee. On hardware, verify the whole sweep against all limits first.|Use a reference sensor at the input plane and a characterized output path. This single simulation step represents source and receiver power calibration without the DUT.|With drive muted, insert the amplifier with its output already terminated. Apply the approved bias sequence and check idle current.|Enable the simulated swept source. Check the start level first.|Acquire the sweep. Each point records delivered input and corrected output.|Display output versus input. The dashed reference adds the low-drive gain to each input level.|Locate where the measured output falls 1 dB below the straight reference.|Keep the same marker on the gain trace. Compare the gain at the marker with its low-power value.','At 25 °C expect input P1dB near +13.84 dBm, output near +38.84 dBm and gain near 25 dB. These are three different readings at one operating point.',[0,3]],
+['S21, S11 & VSWR','PNA / ENA-style VNA','X-band GaN PA','Port 1 → DUT input  •  DUT output → calibrated protection → Port 2','Use a compatible full two-port calibration with the actual fixtures and protection accounted for. Check allowable reverse stimulus before measuring active devices. Only magnitude is modeled.','Start|Stop|Level|Cal|Connect|Power|Meas|Marker|Sweep','Start=8|Stop=12|Level=-25|Cal>Full 2-port|Cal>Port 1 OSL|Cal>Port 2 OSL|Cal>Thru|Cal>Apply|Connect>PA path|Power>RF on|Sweep>Single|Meas>S21|Marker=10|Meas>S11|Meas>VSWR','Set the lower X-band edge.|Set the upper edge. This exercise uses a linear frequency sweep.|Choose a small-signal drive at the DUT plane.|Leave the DUT out. Select full two-port calibration and the matching mechanical kit for the connector type and gender. This simulation uses a defined thru.|At the first DUT plane, connect and measure the open, short and load standards in the order requested by the wizard. One softkey represents the three acquisitions.|Repeat the open, short and load measurements at the second plane using its matching standards.|Connect the specified thru between reference planes. Acquire both directions without changing the cable routing.|Apply error correction. Verify the thru response and a known check standard before inserting the amplifier.|With stimulus off, install the DUT and confirm bias and terminations.|Enable the low-level stimulus.|Capture a swept response.|Select forward transmission in log magnitude.|Read the marker at midband for small-signal gain.|Read input reflection at the same marker. Change the sign of S11 in dB to get positive return loss.|Read the standing wave ratio computed from the reflection coefficient.','At 10 GHz expect S21 ≈ 26 dB and S11 ≈ −19 dB. That gives 19 dB return loss and about 1.25:1 VSWR.',[0,1]],
+['Spectrum & harmonics','X-Series-style analyzer','S-band GaN PA','3 GHz CW source → PA → 40 dB rated sample path → RF IN','The carrier at the PA input is +10 dBm. The display shows analyzer input power with 40 dB external sampling loss. This ideal path has the same loss at every harmonic.','Center|Span|Ref level|RBW|Connect|Source|Sweep|Peak|Marker','Center=6|Span=10|Ref level=10|RBW=100|Connect>40 dB path|Source>RF on|Sweep>Single|Peak>Peak search|Marker>Δ 2nd|Marker>Δ 3rd','Place the center halfway between the first and third tones.|Cover 1–11 GHz to see the carrier and two harmonics.|Set the top of the display in dBm. Reference level is a display setting, not physical protection.|Narrow resolution bandwidth to reduce displayed noise. This simulation models the floor and uses symbolic peak widths.|Check sample path ratings, calculated input level and DC isolation. Connect the terminated PA through the sampling path with the source off.|Enable the external virtual source. In a real setup start low and verify levels before increasing drive.|Acquire one trace over the selected span.|Find the largest visible tone. Read its frequency and uncorrected level.|Compare the second harmonic with the carrier using a delta marker. The shortcut combines marker positioning and subtraction.|Read the third harmonic relative to the same carrier.','Expect a carrier near −4.2 dBm at RF IN or +35.8 dBm at the DUT. The second and third harmonics are approximately −50 and −64 dBc. A missing peak can be outside the span or below the floor.',[2]],
+['Source & power sensor','MXG-style source + USB sensor','X-band GaAs LNA','RF OUT → 2 dB cable → sensor at DUT input plane','Route the source to the sensor first. Verify the cable correction using a sensor with a suitable frequency and power range. This is a direct substitution check without the amplifier.','Freq|Amplitude|Sensor F|Sensor|Connect|RF On/Off|Units|Offset|Read','Freq=10|Amplitude=-18|Sensor F=10|Sensor>Zero|Connect>Input plane|RF On/Off>RF on|Read>Measure|Units>mW','Choose the CW source frequency.|Request −18 dBm at the generator connector.|Match sensor frequency to the tone for its frequency correction.|Mute RF. Zero under the conditions specified for the sensor and perform any required reference calibration. The simulator requires a completed zero before displaying power.|Place the sensor at the far end of the cable where the DUT input would normally go.|Turn on the virtual RF output.|Read delivered power. Subtract this reading from source power to find cable loss.|Change units to compare absolute power in milliwatts.','The sensor reads −20 dBm or 0.010 mW. The path loses 2 dB. A real zero or frequency correction depends on your specific sensor.',[3,4]],
+['Corrected PA output','Power meter + coupler','X-band GaN PA','PA → directional coupler → rated load  •  coupled port → pad → sensor','An example 30 dB coupling factor and 10 dB pad give a 40 dB sample path. Bias and +10 dBm input are preset for this simulation.','Sensor F|Sensor|Offset|Connect|Source|Read|Units','Sensor F=10|Sensor>Zero|Connect>Coupled port|Source>RF on|Read>Measure|Offset=40|Units>W','Match the sensor correction to the 10 GHz carrier.|Zero the sensor with no incident RF, and follow any sensor-specific calibration procedure.|Verify coupler orientation, load rating, pad and sensor limits. Connect the coupled sample path with the source muted.|Turn on the example drive into the terminated amplifier.|Read the raw sensor level before applying external loss compensation.|Add the measured sampling loss once. This moves the reported reading back to the PA output plane.|Display the corrected output in watts.','Expect about −4.21 dBm raw and +35.79 dBm corrected, or 3.80 W. The simulation ignores harmonic contributions and mismatch uncertainty.',[4]],
+['Noise figure & sensitivity','X-Series-style NF application','X-band GaAs LNA','Calibration · noise source → receiver\nMeasurement · noise source → LNA → receiver','This represents a Y-factor measurement. ENR is excess noise ratio. Use the source’s own calibrated frequency table, compatible control and appropriate loss corrections. Keep the receiver input path unchanged.','Freq|ENR|Connect|Cal|Measure|Result|BW|Loss','Freq=10|ENR>Load table|Connect>Cal thru|Cal>Calibrate|Connect>Insert LNA|Measure>Single|Result>NF & gain|BW=1|Loss=3|Result>Sensitivity','Set the noise figure measurement frequency.|Load the simulated source’s characterized ENR data.|Connect the noise source directly to the receiver without the DUT.|Measure the receiver response with hot and cold source states. The simulator collapses receiver correction into one step.|Disable noise drive during reconnection. Insert the correctly oriented, biased LNA. Confirm gain will not overload the receiver.|Run the simulated hot/cold sequence.|Read corrected LNA noise figure and gain.|Enter receiver noise bandwidth in MHz for the sensitivity calculation. This is separate from the NF acquisition.|Model a passive 290 K loss ahead of the LNA in the finished receiver.|Estimate minimum input for 10 dB output SNR.','Expect LNA NF of 1 dB and gain of 22 dB. With 3 dB loss the system NF is 4 dB. At 1 MHz, −174 + 60 + 4 + 10 gives about −100 dBm. The sensitivity view is a derived worksheet.',[5]],
+['DC bias & voltage drop','Bench supply + DMM','Fictional 5 V regulated module','Supply → module bias input  •  DMM across local rail and return','This exercise uses a fictional regulated module with a 5 Ω equivalent load and 0.2 Ω round-trip lead resistance. The settings are unsuitable as generic transistor bias instructions.','Voltage|I limit|Connect|Output|DMM|Read|Point','Voltage=5|I limit=1.2|Connect>Module|DMM>DC volts|Output>Enable|Point>Supply|Read>Measure|Point>Local rail|Read>Measure','With supply output disabled, enter this module’s rated voltage.|Set the example current limit. Verify allowable current and startup behavior on actual hardware.|Verify polarity, terminations and the approved sequence. Simulate connecting the leads.|Select DC voltage using the common and voltage jacks. Measure in parallel.|Enable output and check for unexpected current or current limiting.|Select the supply terminals as the first measurement point.|Record the terminal voltage.|Move the virtual probes to the module input and its local return.|Compare local voltage with the supply reading.','Expect 5.00 V at the source and about 4.81 V at the module. At roughly 0.96 A the leads drop about 0.19 V. A current-limited supply can also cause a drop.',[]],
+['Pulse droop on a scope','InfiniiVision-style oscilloscope','Fictional 5 V pulsed module','CH1 → local rail  •  reference → approved local return','Use a correctly rated probe. Verify reference grounding before connection. Use an appropriate differential probe when required. This low-voltage example does not sample the RF carrier.','Connect|Channel|V/div|Time/div|Trigger|Level|Run|Measure','Connect>Probe CH1|Channel>DC · 10×|V/div=0.1|Time/div=2|Trigger>Falling|Level=4.9|Run>Single|Measure>Minimum','With the module safe to probe, select the local rail and a short approved reference path.|Match the 10× probe setting and use DC coupling. The simulated vertical center is 4.8 V.|Set 100 mV per division using 0.1 V/div.|Set 2 microseconds per division. The screen covers 20 microseconds.|Select channel 1 edge trigger on the falling slope.|Set a level between the idle voltage and pulse minimum.|Arm a single acquisition for the next simulated transmit event.|Read the minimum rail voltage. Subtract it from the 5 V idle level.','A minimum near 4.65 V means about 350 mV of transient droop. Compare a known-good module and check the supply terminals separately before blaming the regulator.',[6]]]
+const fieldDefs={
+CW:['GHz',8,12,.1,9],Freq:['GHz',8,12,.1,9],Start:['dBm',-20,5,1,-20],Stop:['dBm',10,22,1,14],Center:['GHz',0,15,.1,5],Span:['GHz',.1,15,.1,8],'Ref level':['dBm',-20,30,5,20],RBW:['kHz',1,1000,10,300],Amplitude:['dBm',-40,0,1,-25],'Sensor F':['GHz',8,12,.1,9],Offset:['dB',0,50,1,0],BW:['MHz',.1,10,.1,2],Loss:['dB',0,6,.5,0],Voltage:['V',0,5,.1,0],'I limit':['A',.1,1.5,.1,.5],'V/div':['V/div',.05,1,.05,.5],'Time/div':['µs/div',.5,10,.5,5]}
+let lab=0,q,seq,defs,menus,field,buffer,stage,autoMode,notice,angle=0,drag=null
+function startLab(k,guided=true){
+lab=Number(k);autoMode=guided;stage=0;buffer='';notice='';angle=0
+defs={...fieldDefs}
+if(lab==1)Object.assign(defs,{Start:['GHz',8,11,.1,9],Stop:['GHz',9,12,.1,11],Level:['dBm',-45,-20,1,-35],Marker:['GHz',8,12,.1,9]})
+if(lab==7)defs.Level=['V',4,5.5,.05,4.5]
+if(!lab)defs['Mkr Pin']=['dBm',-20,22,.1,0]
+seq=presets[lab][6].split('|').map((t,i)=>[...t.split(/[=>]/),presets[lab][7].split('|')[i]])
+menus={}
+for(let [k,v] of seq)if(!defs[k]){if(!menus[k])menus[k]=[];if(!menus[k].includes(v))menus[k].push(v)}
+if(lab==0)menus.Marker.push('Mkr Pin')
+if(lab==2)menus.Marker.push('Carrier')
+if(lab==3||lab==4)menus.Units=['dBm','mW','W']
+for(let n of ['Power','RF On/Off','Source'])if(menus[n])menus[n].push('RF off')
+if(lab==6)menus.Output.push('Disable')
+if(lab==7)menus.Trigger.push('Rising')
+q={calSteps:0};for(let k in defs)q[k]=defs[k][4]
+field=seq[0][0]
+if(!guided){for(let [k,v] of seq)applyValue(k,defs[k]?+v:v);stage=seq.length;field=['Response','Meas','Marker','Amplitude','Offset','Result','Point','Measure'][lab]}
+wireReset();renderRoom()
+}
+function room(){if(!q)return startLab(0);renderRoom()}
+document.addEventListener('keydown',e=>{
+if(page!=2||!$('bank')||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName=='SELECT'||!defs[field])return
+if(/^[0-9.]$/.test(e.key)||e.key=='-'||e.key=='Backspace'){e.preventDefault();digit(e.key=='-'?'±':e.key=='Backspace'?'⌫':e.key)}
+else if(e.key=='Enter'&&buffer){e.preventDefault();commit(buffer)}
+else if(e.key=='Escape'){e.preventDefault();focusKey(field)}
+})
+function openRoom(i){page=2;startLab(i);go(2)}
+function renderRoom(){
+let [n,fam,device,path,setup,keys,,,result,links]=presets[lab]
+$('app').innerHTML='<div class=room>'+intro('Instrument lab','Select a cable or port to see where it goes and why.',`<select aria-label="Measurement" onchange="startLab(this.value)">${presets.map(([t],i)=>`<option value="${i}" ${lab==i?'selected':''}>${done['i'+i]?'✓ ':''}${i+1}. ${t}</option>`).join('')}</select><button onclick="startLab(lab,!autoMode)">${autoMode?'Free practice':'Guided setup'}</button><button onclick="toolsPage()">Equipment guide</button>`)+
+`<div id=wiring></div><div class=guidebox aria-live="polite" id=prompt></div>
+<div class=rig><div class="split facehead"><div><strong><svg width="36" height="22" viewBox="0 0 36 22"><path d="M1 12H7L11 4L15 19L20 2L24 15L28 8L31 12H35" fill="none" stroke="#d33232" stroke-linejoin="round" stroke-width="3"/></svg>RF LAB</strong>${fam}</div><small>TRAINING SIMULATOR</small></div>
+<div class=console><div class=monitor><div class=display><div class=readbar id=entry></div><div class=scopeplot id=trace></div><div class=bottomline id=status></div></div><div id=soft class=soft></div></div>
+<div class=hardware><div><div class=panelkeys id=bank></div><span class=padtitle>ENTRY &amp; TUNING</span></div><div class=dialpad><div class=numbers>${['7','8','9','4','5','6','1','2','3','±','0','.'].map(t=>`<button class=key onclick="digit('${t}')">${t}</button>`).join('')}</div><div class=tuning><button class=dial id=dial aria-label="Tuning knob. Drag up or down or use arrow keys" title="Drag vertically to tune"></button><button class=key onclick="tune(-1)">▼</button> <button class=key onclick="tune(1)">▲</button></div></div></div></div>
+<div class=ports><span id=lamp></span>${[['PORT 1','PORT 2'],['PORT 1','PORT 2'],['RF IN'],['RF OUT','SENSOR'],['SENSOR'],['NOISE SOURCE','RF IN'],['DC OUT','DMM V'],['CH 1']][lab].map(t=>'<span><i class=socket></i>'+t+'</span>').join('')}<span class=sub>${device} · virtual connections</span></div></div>
+<div class=setup><div class="card pad"><h3>Setup · ${device}</h3><div class=formula>${path}</div><p>${setup}</p><p><b>Before real measurements</b> · Check the approved procedure, bias sequence, grounding, peak and average ratings, thermal limits and required protection. Begin with outputs disabled. Never connect a PA directly to an analyzer based on these examples.</p>
+<p><b>When finished</b> · Record readings, settings and corrections. Mute stimulus, follow the approved shutdown sequence and confirm safe conditions before disconnecting.</p>
+<details><summary>Keysight reference material</summary><p>Front panels use simplified training controls. Softkeys, combined operations and presets vary by model and option. No hardware is connected.</p>${(links.length?links:[0,2,3,4,5,6]).map(i=>`<a target="_blank" rel="noopener" href="${refs[i][1]}">${refs[i][0]} ↗</a>`).join('')}${([0,2,4].includes(lab)?'<a href="https://www.keysight.com/content/dam/keysight/en/doc/gate/white-papers/Power-Amplifier-Performance-Verification-Basics.pdf" target="_blank" rel="noopener">Power amplifier verification ↗</a>':lab==7?'<a href="https://prc.keysight.com/Content/PDF_Files/5989-7894EN.pdf" target="_blank" rel="noopener">Oscilloscope probing ↗</a>':'')}</details></div><div class="card pad"><h3>Measurement procedure</h3><ol id=procedure></ol><details><summary>Expected results</summary><p>${result}</p></details></div></div></div>`
+wRender();let d=$('dial')
+d.onpointerdown=e=>{d.setPointerCapture(e.pointerId);drag=e.clientY}
+d.onpointermove=e=>{if(drag==null)return;let delta=Math.trunc((drag-e.clientY)/7);if(delta){drag-=7*delta;tune(delta)}}
+d.onlostpointercapture=()=>drag=null
+d.onkeydown=e=>{if(['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();tune(e.key=='ArrowUp'?1:-1)}}
+refreshPanel()
+}
+function focusKey(k){field=k;buffer='';notice='';refreshPanel()}
+function digit(t){if(!defs[field]){notice='Select a numeric setting first.';refreshPanel();return}
+if(t=='±')buffer=buffer.startsWith('-')?buffer.slice(1):'-'+buffer
+else if(t=='⌫')buffer=buffer.slice(0,-1)
+else if(t=='.'&&buffer.includes('.'))return
+else if(buffer.length<9)buffer+=t
+notice='';refreshPanel()}
+function tune(delta){if(!defs[field]){notice='Select a numeric setting to tune with the dial.';refreshPanel();return}
+let [,min,max,step]=defs[field];angle+=delta*14;buffer=String(+clamp(q[field]+delta*step,min,max).toFixed(4));commit(buffer,true)}
+function applyValue(k,v){
+if(q[k]!==v){
+if(['Start','Stop','Level','CW','Freq','Sensor F'].includes(k)){q.Cal=null;q.calSteps=0}
+if(!['Marker','Mkr Pin','Response','Meas','Peak','Units','Offset','Result','BW','Loss','Measure'].includes(k)){q.Sweep=null;q.Read=null;q.Run=null;if(lab==5)q.Measure=null}
+if(k=='Connect'){q.Power=q.Source=q['RF On/Off']=q.Output=null}
+if(k=='ENR')q.Cal=null
+}
+q[k]=v
+if(k=='Mkr Pin')q.Marker='Manual';if(k=='Marker'&&v=='1 dB point')q['Mkr Pin']=model(0,q.CW,defaults).p
+if(k=='Peak')q.Marker='Peak'
+if(k=='Sweep'&&lab==2){q.Marker=null;q.Peak=null}
+}
+function commit(v,tuning=false){
+let k=field,df=defs[k],target=seq[stage],guided=autoMode&&target
+notice=''
+function fail(t){notice=t;refreshPanel()}
+if(v=='Mkr Pin')return focusKey(v)
+if(df){v=Number(buffer||q[k]);if(!Number.isFinite(v)||v<df[1]||v>df[2])return fail('Range '+df[1]+' to '+df[2]+' '+df[0]+'. Clear and re-enter.')
+if((k=='Start'&&v>=q.Stop)||(k=='Stop'&&v<=q.Start))return fail('Start must be lower than stop.')}
+if(guided&&target[0]!=k)return fail('Use '+target[0]+' for this step. Choose Free practice to explore other controls.')
+if(guided&&String(v)!=target[1]&&!tuning)return fail('For this exercise choose '+target[1]+(df?' '+df[0]:'')+'.')
+if((v=='RF on'||v=='Enable')&&!q.Connect)return fail('Connect the virtual path first.')
+if(k=='Cal'&&lab==1){
+let idx=menus.Cal.indexOf(v)
+if(idx&&idx!=q.calSteps)return fail('Calibration sequence · select '+(menus.Cal[q.calSteps]||'Full 2-port')+' next.')
+if(rfActive())return fail('Mute the simulated DUT drive before calibration.')
+q.calSteps=idx+1}
+if(k=='Cal'&&lab==0&&rfActive())return fail('Mute drive before recalibrating.')
+if(k=='Cal'&&lab==5&&(q.Connect!='Cal thru'||!q.ENR))return fail('Load ENR and connect the calibration thru.')
+if(k=='Sensor'&&rfActive())return fail('Mute RF before zeroing.')
+if(k=='Run'&&!(q.Level>4.65&&q.Level<5))return fail('Waiting for trigger. Select a level between 4.65 V and 5 V.')
+applyValue(k,v);buffer=''
+if(guided&&target[1]==String(v)){stage++;if(stage==seq.length){mark('i'+lab);notice='Completed. Explore the controls or restart.';let sel=$('app').querySelector('select');sel.options[lab].textContent='✓ '+(lab+1)+'. '+presets[lab][0]}}
+refreshPanel()
+}
+function rfActive(){return q.Power=='RF on'||q.Source=='RF on'||q['RF On/Off']=='RF on'||q.Output=='Enable'}
+function refreshPanel(){
+wireSync()
+let df=defs[field],target=autoMode&&seq[stage],steps=seq.length,keys=presets[lab][5].split('|'),next=target&&target[0],active=rfActive(),val=df?(buffer||+fix(q[field],3))+' '+df[0]:q[field]||'Select'
+$('prompt').innerHTML=target?`<div><div class=tag>Guided setup · Step ${stage+1} / ${steps}</div><h3>${next} → ${target[1]} ${defs[next]?defs[next][0]:''}</h3><p>${target[2]} ${defs[next]?'Select '+next+', key in the value and press '+defs[next][0]+'. Use ± for negatives.':'Press '+next+', then '+target[1]+'.'}</p><p id=feedback></p></div><button onclick="startLab(lab)">Restart</button>`:`<div><div class=tag>${autoMode?'Procedure complete':'Free practice · preconfigured'}</div><p>${autoMode?presets[lab][8]:'Change a setting with the keypad and unit key, or drag the knob. Recalibrate and acquire again when prompted. Preset clears the setup.'}</p><p id=feedback></p></div><button onclick="startLab(lab)">Guided setup</button><button class=primary onclick="startLab((lab+1)%presets.length)">Next measurement →</button>`
+$('feedback').textContent=notice
+let jump=document.createElement('button')
+jump.textContent='View wiring ↑'
+jump.onclick=wLocate
+$('prompt').appendChild(jump)
+$('procedure').innerHTML=seq.map(([k,v,t],i)=>`<li class="${target&&stage==i?'currentstep':''}"><b>${autoMode&&stage>i?'✓ ':''}${k} → ${v} ${defs[k]?defs[k][0]:''}</b><br>${t}</li>`).join('')
+$('entry').innerHTML='<strong>'+field+' &nbsp; '+val+(buffer?' ▏':'')+'</strong><span>'+(df?df[1]+' … '+df[2]+' '+df[0]:'MENU')+'</span>'
+$('bank').innerHTML=keys.map(k=>`<button class="key ${field==k?'sel':''} ${next==k&&field!=k?'next':''}" onclick="focusKey('${k}')">${k}</button>`).join('')+`<button class="key dark" onclick="startLab(lab,true);autoMode=false;refreshPanel()">Preset</button><button class=key onclick="digit('⌫')">⌫</button><button class=key onclick="buffer='';notice='';refreshPanel()">Clear</button>`
+let items=df?[df[0],'− Step','+ Step']:menus[field]||[]
+$('soft').innerHTML=items.map((v,i)=>`<button class="${q[field]==v?'sel':''} ${next==field&&(df?!i:target[1]==v)?'next':''}" onclick="${df&&i?'tune('+(i==1?-1:1)+')':"commit('"+v+"')"}">${v}</button>`).join('')+'<div class=filler></div>'.repeat(6-items.length)
+$('dial').style.transform='rotate('+angle+'deg)'
+$('lamp').innerHTML='<i class="led '+(active||lab==7&&q.Run||lab==5&&q.Measure?'on':'')+'"></i>'+([5,7].includes(lab)?'ACQ':lab==6?'OUTPUT':lab==3?'RF OUT':'STIM')+([5,7].includes(lab)?'':active?' ON':' OFF')
+displayTrace()
+}
+function drawScreen(a,b,lo,hi,fn,x,unit,yunit,ref=null,points=null){
+let W=Math.max(315,$('trace').clientWidth),H=Math.max(206,Math.min(310,W*.54)),L=43,R=W-18,T=20,B=H-32,X=t=>L+(R-L)*(t-a)/(b-a),Y=t=>B-(B-T)*(t-lo)/(hi-lo)
+let svg=`<svg viewBox="0 0 ${W} ${H}" style="font:11px monospace" role=img aria-label="${yunit} versus ${unit}"><defs><clipPath id=bounds><rect x="${L}" y="${T}" width="${R-L}" height="${B-T}"/></clipPath></defs>`
+function text(x,y,t,anchor='middle',color='#dce5ec'){svg+='<text fill="'+color+'" text-anchor="'+anchor+'" x="'+x+'" y="'+y+'">'+t+'</text>'}
+function line(x,y,u,v,col='#394852'){svg+='<path stroke="'+col+'" d="M'+x+' '+y+'L'+u+' '+v+'"/>'}
+for(let i=0;i<=10;i++){let t=a+(b-a)*i/10;line(X(t),T,X(t),B);if(i%5==0)text(X(t),B+15,+fix(t,2))}
+for(let i=0;i<=8;i++){let t=lo+(hi-lo)*i/8;line(L,Y(t),R,Y(t));if(i%2==0)text(L-5,Y(t)+4,+fix(t,2),'end')}
+text(6,12,yunit,'start','#fde361');text((R+L)/2,B+28,unit)
+svg+='<g clip-path="url(#bounds)">'
+for(let curve of [ref,fn])if(curve)svg+='<path fill="none" stroke="'+(curve===fn?'#ffde39':'#57cfff')+'" stroke-width="'+(curve===fn?2:1.4)+'" stroke-dasharray="'+(curve===fn?'':'6 4')+'" d="'+Array.from({length:501},(_,i)=>{let t=a+(b-a)*i/500;return (i?'L':'M')+X(t)+' '+Y(curve(t))}).join('')+'"/>'
+if(points)for(let [t,y] of points)svg+='<path d="M'+(X(t)-4)+' '+Y(fn(t))+' L'+X(t)+' '+Y(y)+' L'+(X(t)+4)+' '+Y(fn(t))+'" fill="#ffe144" stroke="#ffe144"/>'
+svg+='</g>'
+if(x!=null&&x>=a&&x<=b){let p=points&&points.find(t=>t[0]==x),y=p?p[1]:fn(x)
+if(y<=hi&&y>=lo){let u=X(x),v=Y(y);svg+='<path d="M'+u+' '+v+'l-6 -10h12Z" fill="#50fbff"/>';text(u,v-12,'1','middle','#50fbff')}}
+return svg+'</svg>'
+}
+function displayTrace(){
+let screen=$('trace'),status=$('status'),on=rfActive(),at=(x,f)=>model(x,f,{...defaults,b:lab==2?0:2,a:lab==5?1:0,t:lab==5?1:0}),out='',line='',desc=''
+function read(a,v,b='',w=''){return '<div class=readout>'+a+'<div class=bigdigits>'+v+'</div>'+b+'<div class=other>'+w+'</div></div>'}
+function hold(t){let goal=autoMode&&seq[stage]
+let settings=[q.CW+' GHz · '+q.Start+' to '+q.Stop+' dBm',q.Start+' to '+q.Stop+' GHz · '+q.Level+' dBm',q.Center+' GHz · span '+q.Span+' GHz','','',q.Freq+' GHz · '+(q.ENR?'ENR loaded':'ENR pending'),'',q['V/div']+' V/div · '+q['Time/div']+' µs/div'][lab]
+screen.innerHTML=read(goal?'SETUP · '+(stage+1)+' / '+seq.length:'SETUP',goal?goal[0]+' → '+goal[1]+' '+(defs[goal[0]]?defs[goal[0]][0]:''):t,'CURRENT SETTINGS',settings)
+status.innerHTML=(q.Cal&&(!q.calSteps||q.calSteps==5)?'CORR ON · ':'')+(q.Connect||'Awaiting connection');return}
+if(lab<3){
+if(lab<2&&(!q.Cal||(lab==1&&q.Cal!='Apply')))return hold(lab==1&&q.calSteps?'Cal '+q.calSteps+' / 5':'Calibration required')
+if(!q.Connect)return hold('Connect path')
+if(!on)return hold('RF off')
+if(!q.Sweep)return hold('Sweep → Single')
+if(lab==0){
+let gain=q.Response=='Gain',p=at(0,q.CW),x=q.Marker?q['Mkr Pin']:null,m=at(x,q.CW)
+out=drawScreen(q.Start,q.Stop,gain?10:-10,gain?30:50,z=>gain?at(z,q.CW).gain:at(z,q.CW).y,x,'Pin · dBm',gain?'dB':'dBm',z=>gain?p.g:p.g+z)
+line=x==null?'Marker off':x<q.Start||x>q.Stop?'Marker outside sweep':'M1 '+fix(x,2)+' dBm → '+fix(gain?m.gain:m.y,2)+(gain?' dB':' dBm')
+desc=q.CW+' GHz · '+(q.Response||'Pout')+' · CORR'
+}else if(lab==1){
+let mode=q.Meas||'S21',fn=f=>{let m=at(-40,f),r=10**(m.r/20);return mode=='S21'?m.g:mode=='S11'?m.r:(1+r)/(1-r)},x=q.Marker
+out=drawScreen(q.Start,q.Stop,mode=='S21'?20:mode=='S11'?-25:1,mode=='S21'?28:mode=='S11'?-5:3,fn,x,'GHz',mode=='VSWR'?'ratio':'dB')
+line=x<q.Start||x>q.Stop?'Marker outside span':'M1 '+fix(x,2)+' GHz · '+fix(fn(x),2)+(mode=='VSWR'?':1':' dB');desc=mode+' · '+q.Level+' dBm · CORR'
+}else{
+let a=q.Center-q.Span/2,b=q.Center+q.Span/2,y=at(10,3).y-40,c=at(10,3).c,top=q['Ref level'],floor=-91+10*log(q.RBW/100),tones=[[3,y],[6,y-51+4*c],[9,y-65+5*c]].filter(([x,v])=>x>=a&&x<=b&&v>=floor),index=q.Marker=='Δ 2nd'?6:q.Marker=='Δ 3rd'?9:q.Marker=='Carrier'?3:tones.length?tones[0][0]:0,peak=tones.find(t=>t[0]==index)
+out=drawScreen(a,b,top-120,top,z=>z>15||z<0?top-140:floor+Math.sin(z*413)*1.4+Math.cos(z*222)*1.7,q.Marker?index:null,'GHz','dBm',null,tones)
+line=!q.Marker?'Marker off':!peak||(q.Marker!='Peak'&&!tones.some(t=>t[0]==3)&&index!=3)?'Outside span or below floor':peak[1]>top||y>top?'Raise ref level':index==3||q.Marker=='Peak'?'M1 '+index+' GHz · '+fix(peak[1],2)+' dBm':'Δ '+(index-3)+' GHz · '+fix(peak[1]-y,2)+' dBc'
+desc='RBW '+q.RBW+' kHz · 15 GHz max'
+}
+}else if(lab==3||lab==4){
+let f=lab==3?q.Freq:10,p=(lab==3?q.Amplitude-2:at(10,10).y-40)+q.Offset,u=q.Units||'dBm'
+let v=!on?'RF off':!q.Sensor?'Zero sensor':q['Sensor F']!=f?'Match sensor F':!q.Read?'Read → Measure':u=='dBm'?fix(p,2)+' dBm':(pow(p)/(u=='W'?1000:1)).toPrecision(4)+' '+u
+out=read(lab==3?'CW SOURCE · '+q.Freq+' GHz':'SAMPLE PATH · 10 GHz',lab==3?q.Amplitude+' dBm':'40 dB loss','SENSOR · '+(q.Offset?'OFFSET APPLIED':'RAW'),v)
+line='Offset +'+q.Offset+' dB';desc='Sensor '+q['Sensor F']+' GHz'
+}else if(lab==5){
+if(!q.Cal)return hold('Calibrate receiver')
+if(q.Connect!='Insert LNA')return hold('Insert LNA')
+if(!q.Measure)return hold('Measure → Single')
+let m=at(-40,q.Freq),sys=m.nf+q.Loss
+out=q.Result=='Sensitivity'?read('SYSTEM NF',fix(sys,2)+' dB','10 dB SNR THRESHOLD',fix(-174+10*log(q.BW*1e6)+sys+10,2)+' dBm'):read('NOISE FIGURE',fix(m.nf,2)+' dB','LNA GAIN',fix(m.g,2)+' dB')
+line='ENR · CAL ON · '+q.Freq+' GHz';desc=q.BW+' MHz · loss '+q.Loss+' dB'
+}else if(lab==6){
+let i=Math.min(q.Voltage/5.2,q['I limit']),v=i*(q.Point=='Supply'?5.2:5)
+out=read('SUPPLY · '+q.Voltage+' V SET · '+q['I limit']+' A LIMIT',on?fix(i*5.2,2)+' V  '+fix(i,3)+' A':'OFF','DMM · '+(q.Point||'select test point'),!q.Read||!q.DMM||!q.Point||!on?'— — —':fix(v,3)+' V')
+line=on?i>=q['I limit']?'CC · current limit':'CV · constant voltage':'Output disabled';desc='DC volts'
+}else{
+if(!q.Connect||!q.Channel)return hold('Set up CH1')
+if(!q.Trigger||!q.Run)return hold('Set trigger & run')
+let w=5*q['Time/div'],rising=q.Trigger=='Rising',start=rising?-6:0,fn=t=>t<start||t>=start+6?5:4.65+.06*(1-Math.exp(-(t-start)/2))
+out=drawScreen(-w,w,4.8-4*q['V/div'],4.8+4*q['V/div'],fn,null,'µs','V',()=>q.Level)
+line=q.Measure?'Min '+fix(Math.min(...Array.from({length:501},(_,i)=>fn(-w+2*w*i/500))),3)+' V':'Stopped · CH1'
+desc=q['Time/div']+' µs/div · '+q['V/div']+' V/div'
+}
+screen.innerHTML=out;status.innerHTML='<b style="color:#71f1fc">'+line+'</b><span>'+desc+'</span>'
+}
+
+const wireViews=[['PA measurement','Input calibration'],['PA measurement','Open / short / load','Thru calibration'],['Harmonic measurement'],['Sensor substitution'],['Forward sample'],['LNA measurement','Receiver calibration'],['Supply terminals','Module terminals'],['Rail capture']]
+const wireTypes={rf:['#1268b1','50 Ω coax'],sample:['#8044be','Output path'],pos:['#ce3441','DC +'],neg:['#344454','Return'],ctl:['#057f71','Control'],probe:['#a8570b','Probe']}
+let wiringOpen=true,wMode=0,wChoice=0,wSelected='',wPractice=false,wConnected=[],wError='',wireManual=false,wZoom=true,wGraph
+function suggestedMode(){
+let task=autoMode&&seq[stage]?seq[stage]:['','']
+if(lab==0)return +(task[0]=='Cal'||field=='Cal'&&!q.Connect&&!autoMode)
+if(lab==1){if(task[0]=='Cal')return ['Apply','Thru'].includes(task[1])?2:1
+if(!autoMode&&field=='Cal'&&!q.Connect)return q.calSteps>=3?2:1}
+if(lab==5)return +(task[1]=='Cal thru'||task[0]=='Cal'||(!autoMode&&q.Connect=='Cal thru'))
+if(lab==6)return +(task[1]=='Local rail'||task[1]!='Supply'&&q.Point=='Local rail')
+return 0
+}
+function wireReset(){wireManual=false;wMode=suggestedMode();wireClear(false)}
+function wireClear(b){wPractice=b;wZoom=!b;wConnected=[];wSelected='';wChoice=0;wError=''}
+function setWView(i){wireManual=i>=0;wMode=wireManual?i:suggestedMode();wireClear(false);wRender()}
+function wireSync(){
+if(!$('wiring'))return
+let i=suggestedMode()
+if(!wireManual&&!wPractice&&i!=wMode){wMode=i;wireClear(false);wRender()}
+}
+function wBuild(){
+let parts=[],ports={},links=[],notes='',labels=[],H=430
+function part(id,name,x,y,w,h,type,face){let obj={id,name,x,y,w,h,type,face};parts.push(obj);return obj}
+function port(obj,k,title,side,offset=0,type='rf'){
+let {x,y,w,h}=obj,l=side=='L',r=side=='R'
+let u=l?x:r?x+w:x+w/2+offset,v=side=='T'?y:side=='B'?y+h:y+h/2+offset
+ports[k]={obj,k,title,side,type,u,v}
+}
+function link(a,b,type,hint,via=''){
+let A=ports[a],B=ports[b],{u:x,v:y}=A,{u:X,v:Y}=B
+if(!via&&['L','R'].includes(A.side)&&A.v!=B.v)via='C'+(x+X)/2+' '+y+' '+(x+X)/2+' '+Y+' '+X+' '+Y;let d='M'+x+' '+y+' '+(via||((x==X||y==Y)?'L'+X+' '+Y:'C'+x+' '+(y+Y)/2+' '+X+' '+(y+Y)/2+' '+X+' '+Y))
+links.push({a,b,A,B,type,hint,d})
+}
+function ps(x=398,y=26){let u=part('ps','DC supply',x,y,234,94,'ps',lab>=6?'5 V module':'Bias per spec')
+port(u,'plus','+','B',-38,'pos');port(u,'minus','−','B',38,'neg');return u}
+function bias(){link('minus','ret','neg','Use a rated return lead to the specified module return. Check the grounding plan first. A coax shield is not a substitute for the designated supply return.');link('plus','vcc','pos','With outputs disabled, verify polarity, current limit, cooling and the module’s specified bias sequence. This diagram represents a module with an integrated bias controller. Bare devices may require multiple sequenced rails.')}
+function amp(x=390,y=198,w=240,desc='GaN PA',dc=true){
+let u=part('dut',desc,x,y,w,106,'dut',lab>=6?'5 V board':lab==5?'X BAND':lab==2?'S BAND':'X BAND')
+if(dc){port(u,'vcc',lab>=6?'+5 V':'V+','T',-38,'pos');port(u,'ret','RTN','T',38,'neg')}
+if(lab<6){port(u,'in','IN','L');port(u,'out','OUT','R')}return u}
+function instrument(id,title,x,y,w,label,side,key,face,kind='device',pType='rf'){let u=part(id,title,x,y,w,110,kind,face);port(u,key,label,side,0,pType);return u}
+function pad(x,y,label,type='rf',w=110){let u=part('pad',label,x,y-35,w,70,'pad','');port(u,'pi','IN','L',0,type);port(u,'po','OUT','R',0,type)}
+function src(x,y){instrument('gen','RF source',x,y,194,'RF OUT','R','src',lab==2?'3.00 GHz':'10.00 GHz')}
+function sensor(x,y,kind='sample'){instrument('sensor','Power sensor',x,y,178,'RF IN','L','sense','USB meter','sensor',kind)}
+function input(){link('src','in','rf','Use a characterized 50 Ω microwave cable. Check connector compatibility and cable loss. The simulated +10 dBm drive is specified at the DUT input, after the cable.')}
+function sampleTrain(analytic){
+H=490
+ps(253,33);amp(255,206,230);src(17,204)
+let co=part('dir','30 dB coupler',540,211,202,96,'coupler','FORWARD →')
+port(co,'ci','IN','L');port(co,'ct','THRU','R');port(co,'cc','CPL','B',0,'sample')
+let ld=part('ld','50 Ω load',842,220,173,78,'load','Rated sink');port(ld,'load','IN','L')
+pad(460,401,'10 dB pad','sample',132)
+if(analytic)instrument('spec','Analyzer',130,346,209,'RF IN','R','sense','1 – 11 GHz','device','sample')
+else instrument('sensor','Power sensor',130,346,209,'RF IN','R','sense','USB meter','sensor','sample')
+let p1=ports.pi,p2=ports.po;Object.assign(p1,{u:592,side:'R'});Object.assign(p2,{u:460,side:'L'})
+link('ct','load','rf','Terminate THRU in a matched load rated for the full expected average and peak RF power. The sample port takes only a small fraction. This three-port model has internal isolation termination.')
+link('out','ci','rf','Connect the PA output to the coupler IN. Follow the forward arrow toward THRU and the load. Reversing this coupler samples the reflected wave instead of the forward wave.')
+link('cc','pi','sample','From the forward coupled port, route the sample through the rated 10 dB pad. The coupler contributes 30 dB of sampling loss. Check actual coupling, directivity, pad rating and cable loss at every measured frequency.','V383 Q641 401 623 401 H592')
+link('po','sense','sample',analytic?'The analyzer sees approximately −4.21 dBm at the fundamental. Add the 40 dB sample loss once to report DUT output. Verify harmonic-frequency corrections separately.':'The sensor sees about −4.21 dBm. Add 30 dB coupling and 10 dB pad loss once to obtain about +35.79 dBm at the PA output.')
+input();bias()
+notes='The blue main line carries nearly all RF power into the load. Only the purple sample reaches the receiver. The example assumes negligible additional cable loss.'
+}
+if(lab==2||lab==4)sampleTrain(lab==2)
+if(lab==0||lab==1){
+let cal=wMode!=0,power=lab==0;H=cal?326:402
+let y=cal?190:267
+let v=part('vna','Network analyzer',20,y-108,207,216,'vna',power?'Power sweep':'S-parameters')
+port(v,'tx','PORT 1','R',-47);if(!(power&&cal))port(v,'rx',power?'RX 2':'PORT 2','R',69,'sample')
+if(power&&cal){
+let dr=part('drive','Drive path',387,y-85,178,76,'pad','');port(dr,'di','IN','L');port(dr,'do','OUT','R')
+sensor(797,y-102,'rf')
+link('tx','di','rf','Connect Port 1 to the characterized drive path. It may include an external driver when additional power is required.')
+link('do','sense','rf','Place a compatible reference sensor at the future PA input plane. Verify the entire sweep fits the sensor range before enabling RF. Account for any reference pad and cables in calibration.')
+notes='Input power calibration only. Characterize the receiver and output protection separately using the approved procedure. Mute the source before substituting the PA for the sensor.'
+}else if(cal){
+let open=wMode==1,kit=part('kit',open?'OSL standards':'Known thru',682,94,253,205,'kit',open?'One at a time':'Port 1 ↔ Port 2')
+port(kit,'one',open?'KIT 1':'A','L',-53);port(kit,'two',open?'KIT 2':'B','L',63,'sample')
+pad(372,259,'Protection','sample',151)
+let d=ports.pi,e=ports.po;Object.assign(d,{u:523,side:'R'});Object.assign(e,{u:372,side:'L'})
+link('tx','one','rf',open?'At plane 1, connect the correct open, short and load one at a time as prompted by the analyzer.':'Connect plane 1 to the specified thru. Maintain the cable routing and use the defined connector type.')
+link('po','rx','sample','Keep the characterized protection network at Port 2 throughout calibration and measurement. Verify dynamic range and compatibility with reverse stimulus.')
+link('two','pi','sample',open?'Repeat open, short and load at plane 2, ahead of protection. No DUT or electrical bridge between planes is present.':'Join the opposite side of the thru to plane 2. Acquire both directions, apply corrections and verify with a known check standard.')
+notes=open?'The two standard positions are independent. Only one standard is measured at a time. Leave the DUT disconnected.':'Replace the standards with the specified thru between both planes. After verification, disable stimulus before inserting the DUT.'
+}else{
+ps(537,22);amp(534,y-100,240)
+pad(527,336,power?'40 dB power pad':'Protection','sample',253)
+ports.pi.u=780;ports.pi.side='R';ports.po.u=527;ports.po.side='L'
+if(power){
+let d=part('drive','Drive path',292,185,155,70,'pad','');port(d,'di','IN','L');port(d,'do','OUT','R')
+}
+link('po','rx','sample',power?'Connect the low-power side of the rated attenuator to the calibrated receiver. This example assumes 40 dB attenuation with its loss already corrected by receiver calibration.':'Use the same Port 2 receiver protection as during calibration. It must support the required bidirectional measurements. Do not add a second loss correction.')
+link('out','pi','sample',power?'Route the full PA output to the high-power input of a matched, power-rated attenuator. It must dissipate nearly the full RF output. Never substitute the small sample pad used in the coupler exercise.':'Connect DUT output to plane 2 ahead of the protection network. Verify the safe reverse power at the DUT before a two-port measurement.','H885 Q907 '+(y-47)+' 907 '+(y-25)+' V314 Q907 336 885 336 H780')
+if(power){link('tx','di','rf','Connect Port 1 to the characterized drive chain. An external driver may be required for the maximum input power.');link('do','in','rf','Connect the calibrated source plane to the amplifier input. The displayed sweep is the power delivered here, including drive-chain corrections.')}
+else link('tx','in','rf','Attach the Port 1 measurement cable at plane 1. Keep the calibrated adapters and avoid bending the cable. Begin at the specified low drive.')
+bias()
+notes=power?'This arrangement uses a high-power attenuator in the main path. The analyzer corrects for the output path. Do not add the pad loss again.':'Port 1 launches the incident wave. S11 measures the wave returning at that same port. S21 compares transmission at Port 2 with the incident wave.'
+}
+}
+if(lab==3){
+H=280;src(50,77);sensor(801,77,'rf')
+link('src','sense','rf','Connect the source to the sensor through the actual DUT input cable. At 10 GHz the example cable loses 2 dB, so −18 dBm at the generator becomes −20 dBm at the sensor.')
+labels.push([521,106,'Input cable · 2 dB loss'],[521,176,'DUT input reference plane →'])
+notes='The sensor temporarily replaces the DUT. Zero it under the required conditions, verify delivered power, then mute RF before swapping connections. USB control is omitted.'
+}
+if(lab==5){
+let cal=wMode==1;H=cal?304:428;let y=cal?94:208
+let source=instrument('ns','Noise source',36,y,206,'OUT','R','ns','ENR table','sensor')
+let rec=instrument('nf','NF receiver',794,y,210,'IN','L','nf','10 GHz')
+port(source,'ctrl','CTRL','B',0,'ctl');port(rec,'drive','DRIVE','B',0,'ctl')
+let v=y+110
+link('drive','ctrl','ctl','Connect the compatible noise-source drive or control cable. It switches the noise source between calibrated states. This is separate from the LNA bias supply.','V'+(v+44)+' Q899 '+(v+60)+' 883 '+(v+60)+' H155 Q139 '+(v+60)+' 139 '+(v+44)+' V'+v)
+if(cal)link('ns','nf','rf','Calibrate the receiver without the LNA. Use the specified noise source and ENR table. Preserve the receiver input path when inserting the DUT.')
+else{ps(403,30);amp(400,210,240,'GaAs LNA');link('out','nf','rf','Keep the calibrated receiver input path unchanged. Verify that LNA gain and noise power are within the receiver range.');link('ns','in','rf','With source drive disabled, connect the noise source to the LNA input. Account for adapter loss ahead of the LNA.');bias()}
+notes=cal?'Calibrate without the LNA. The green cable controls the noise source while the blue cable carries noise power.':'The 3 dB preamplifier loss in the sensitivity exercise is a later calculation. There is no physical 3 dB pad in this NF measurement.'
+}
+if(lab>=6){
+let scope=lab==7,local=scope||wMode;H=418
+let p=ps(168,43),board=amp(165,246,240,'DUT module'),meter=instrument('meter',scope?'Oscilloscope':'Multimeter',745,131,244,scope?'CH 1':'V','L','red',scope?'DC · 10×':'DC volts','device','probe')
+bias()
+let test=local?board:p
+port(test,'tp',local?'TP +':'+ post','R',-23,'probe');port(test,'gnd',local?'GND':'− post','R',23,'neg')
+if(scope){
+let probe=part('probe','10× probe',494,145,154,82,'probe','');port(probe,'bnc','BNC','R',0,'probe');port(probe,'tip','TIP','L',-20,'probe');port(probe,'clip','REF','L',20,'neg')
+link('red','bnc','probe','Attach the compensated, appropriately rated 10× probe to CH1. Match channel attenuation and coupling to the probe.')
+link('clip','gnd','neg','Use the shortest approved reference connection at the local return. A grounded scope reference can short a floating node. Never lift protective earth. Use an appropriate differential probe when needed.','H463 Q451 206 451 218 V310 Q451 322 439 322 H405')
+link('tip','tp','probe','Place the probe tip on the rail test point. Capture the droop during the simulated load pulse, then compare with the supply terminals.','H444 Q432 166 432 178 V264 Q432 276 420 276 H405')
+}else{
+ports.red.v-=24;port(meter,'black','COM','L',24,'neg')
+link('black','gnd','neg','Use the black COM lead at the '+(local?'module return':'supply negative terminal')+'. Keep the DMM in voltage mode, in parallel with the circuit.')
+link('red','tp','probe','Use the voltage jack, never the current jack, to probe '+(local?'the module rail. Expect about 4.81 V at the module under load.':'the supply positive terminal. Expect about 5.00 V here.'))
+}
+notes=scope?'This example assumes an earth-compatible low-voltage return. The module has an internal pulsed load. Only the DC rail is probed.':'The supply test points represent the same + and − output posts, drawn separately to show both leads. The orange and black leads measure in parallel. The red and dark supply leads carry load current.'
+}
+return {parts,ports,links,notes,labels,H}
+}
+function wDrawing(){
+let {parts,ports,links,H,labels}=wGraph
+let svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 ${H}" aria-label="Connection diagram for ${presets[lab][0]}"><defs>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c3cfd7"/></linearGradient>
+<linearGradient id="darkmetal" x2="0" y2="1"><stop stop-color="#425e74"/><stop offset="1" stop-color="#1c344a"/></linearGradient>
+<linearGradient id="brass" x2="0" y2="1"><stop stop-color="#9c681b"/><stop offset=".4" stop-color="#fee5a2"/><stop offset="1" stop-color="#98621f"/></linearGradient>
+</defs>`
+function rect(x,y,w,h,c,r=6,line='none'){svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'" stroke="'+line+'"/>'}
+function text(x,y,t,size=15,c='#193852',a='middle',weight=600){svg+=`<text x="${x}" y="${y}" text-anchor="${a}" font-size="${size}" font-weight="${weight}" fill="${c}">${t}</text>`}
+function dot(x,y,r,c,line='none',width=1,cls=''){svg+=`<circle class="${cls}" cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="${line}" stroke-width="${width}"/>`}
+for(let [x,y,t] of labels)text(x,y,t,16)
+for(let {x,y,w,h,type,name,face,id} of parts){
+let a=x+w/2,b=y+h/2,dark=['load','dut','coupler','pad','probe'].includes(type),color=dark?'white':'#17384e'
+rect(x+1,y+5,w,h,'#14304925',10);rect(x,y,w,h,dark?'url(#darkmetal)':'url(#metal)',10,'#667d90')
+for(let u of [x+9,x+w-9])for(let v of [y+9,y+h-9])dot(u,v,2.5,dark?'#9aafbd':'#8d9ca5')
+if(type=='dut'){
+text(a,b+4,name,17,color);text(a,b+27,face,13,'#86ebd9')
+}else if(type=='pad'||type=='load'){
+text(a,y+20,name,14,color)
+for(let i=-3;i<=3;i++)rect(a+i*5-1.5,b-7,3,18,'#849cab',1)
+if(face)text(a,y+h-7,face,12,'#a2c4de')
+}else if(type=='probe'){text(a,y+16,name,13,color)}
+else if(type=='coupler'){text(a,y+21,name,16,color);text(a,b+4,face,12,'#6fefd4')}
+else if(type=='kit'){text(a,b-9,name,17);text(a,b+13,face,14);if(wMode==2)svg+='<path d="M'+(x+44)+' '+(b-53)+'h156v116H'+(x+44)+'" stroke="#576c88" stroke-width="4" fill="none"/>'}
+else if(type=='ps'){
+text(x+20,y+21,name,15,color,'start');rect(x+19,y+29,136,31,'#102535',4);text(x+87,y+50,face,14,'#abf4db');dot(x+173,y+42,12,'#5e7788','#fff',2)
+}else{
+text(a,y+23,name,16)
+let hx=ports[Object.keys(ports).find(k=>ports[k].obj.id==id)].side=='L'?x+(lab>=6?70:60):x+15,hw=w-(type=='vna'?101:lab>=6?96:85)
+rect(hx,y+32,hw,43,'#0d2435',4);text(hx+hw/2,y+58,face,13,'#76eed5')
+for(let j=0;j<(lab==5?2:4);j++)rect(hx+j*16,y+81,11,6,'#7c92a1',2)
+if(type=='vna'){rect(x+17,y+104,108,78,'#162f44',4);svg+='<path d="M44 0q32 -31 65 -32l9 2" fill="none" stroke="#ffdb56" stroke-width="3" transform="translate(0 '+(y+165)+')"/>'}
+}
+}
+links.forEach(({a,b,d,type},i)=>{
+let active=i==wChoice,shown=!wPractice||wConnected.includes(i),col=wireTypes[type][0]
+if(!shown)return
+svg+=`<g class=lead role=button tabindex="0" aria-label="Cable ${i+1}, ${ports[a].title} to ${ports[b].title}" onclick="wInspect(${i})"><path d="${d}" fill="none" stroke="transparent" stroke-width="26"/><path d="${d}" fill="none" stroke="${active?'#f5b12a':'white'}" stroke-width="${active?14:11}"/><path class=insulation d="${d}" fill="none" stroke="${col}" stroke-width="7" stroke-linecap="round"/></g>`
+})
+for(let [k,p] of Object.entries(ports)){
+let {u,v,title,side,type,obj}=p,col=wireTypes[type][0],dc=['pos','neg','ctl','probe'].includes(type),selected=k==wSelected,hot=!wPractice&&[links[wChoice].a,links[wChoice].b].includes(k)
+let left=side=='L',right=side=='R',vert=!left&&!right
+let name=obj.name+' · '+title
+svg+=`<g class=portBtn tabindex="0" role="button" aria-label="${name}" onclick="wPort('${k}')"><title>${name}</title>`
+dot(u,v,21,'transparent')
+dot(u,v,13,dc?col:'url(#brass)',selected?'#00c79a':hot?'#f6ac1e':'#56687b',hot||selected?4:1.6,'jack')
+dot(u,v,7,dc?'#162632':'#fff5d8','#122539',1.4);dot(u,v,3.3,dc?'#c4d0db':'#a16b1e')
+let small=['pad','probe'].includes(obj.type)
+text(u+(left?18:right?-18:0),v+(vert?side=='T'?28:-18:4),title,small?11.5:12.5,['dut','pad','load','coupler','probe'].includes(obj.type)?'#ebf5ff':'#213e58',left?'start':right?'end':'middle')
+svg+='</g>'
+}
+return svg+'</svg>'
+}
+function wInspect(i){if(wPractice)return;wChoice=i;wError='';wRender();let c=$('wiring').querySelector('.wireCanvas'),l=wGraph.links[i];if(c.scrollWidth>c.clientWidth)c.scrollLeft=(l.A.u+l.B.u)/2080*c.scrollWidth-c.clientWidth/2}
+function wPort(k){
+let i=wGraph.links.findIndex(x=>x.a==k||x.b==k)
+if(!wPractice)return wInspect(i)
+wError=''
+if(wConnected.includes(i))wError='That port is already connected. Choose a free port.'
+else if(wSelected==k)wSelected=''
+else if(!wSelected)wSelected=k
+else if([wGraph.links[i].a,wGraph.links[i].b].includes(wSelected)){
+wConnected.push(i);wChoice=i;wSelected='';wError=''
+}else{
+let a=wGraph.ports[wSelected],b=wGraph.ports[k]
+wError=a.type=='pos'||b.type=='pos'?'Check polarity. Supply positive goes only to the specified positive bias terminal.':a.obj.id=='dir'||b.obj.id=='dir'?'Check the coupler labels. IN faces the PA, THRU goes to the load and CPL feeds the sample pad.':'That pair does not match this setup. Keep the first port and choose another endpoint.'
+}
+wRender()
+}
+function wLocate(){
+wiringOpen=true
+if(!wPractice&&wireManual){setWView(-1)}else wRender()
+$('wiring').scrollIntoView({block:'start'})
+}
+function wRender(){
+let el=$('wiring');if(!el)return
+let old=el.querySelector('.wireCanvas'),left=old?old.scrollLeft:0
+wGraph=wBuild()
+let {links,notes,ports}=wGraph,view=wireViews[lab],c=links[wChoice],name=p=>p.obj.name+' · '+p.title
+let finished=wConnected.length==links.length,first=wSelected?ports[wSelected]:null,guide=wSelected?links.find(l=>l.a==wSelected||l.b==wSelected):links.find((_,i)=>!wConnected.includes(i))
+let head=`<div class=wireHead><h2><span>⌁</span>Connection diagram</h2><div class=wireTools><span class=tag>${links.length} connections</span><button onclick="wiringOpen=!wiringOpen;wRender()">${wiringOpen?'Hide diagram −':'Show wiring +'}</button></div></div>`
+if(!wiringOpen){el.innerHTML=head;return}
+let info=wPractice?`<div class=tag>Wiring practice · ${wConnected.length} of ${links.length} connected</div><h3>${finished?'All connections match the diagram':first?'Selected · '+name(first):'Select two ports to connect them'}</h3><p>${finished?'The wiring exercise is complete. Select Show diagram to inspect the cables.':first?'Select the matching endpoint, or select the same port again to cancel.':'Match the labeled jacks in any order. Practice is independent of instrument operation.'}</p>${wError?'<p class=warntext>'+wError+'</p>':''}${!finished?'<button onclick="wHint()">Show a hint</button>':''}`:`<div class=tag>Connection ${wChoice+1} / ${links.length} · ${wireTypes[c.type][1]}</div><h3>${name(c.A)} → ${name(c.B)}</h3><p>${c.hint}</p>`
+el.innerHTML=head+`<div class=wireTools>${view.length>1?'<select aria-label="Wiring layout" onchange="setWView(+this.value)"><option value="-1" '+(!wireManual?'selected':'')+'>Follow procedure</option>'+view.map((n,i)=>'<option value="'+i+'" '+(wireManual&&i==wMode?'selected':'')+'>'+n+'</option>').join('')+'</select>':''}<b style="font-size:13px">${!wireManual?view[wMode]:''}</b><div class=wireLegend>${[...new Set(links.map(l=>l.type))].map(t=>'<span><i style="background:'+wireTypes[t][0]+'"></i>'+wireTypes[t][1]+'</span>').join('')}</div></div>
+<div class=wirePhone>Scroll sideways for ports. <button onclick="wZoom=!wZoom;wRender()">${wZoom?'Enlarge':'Fit diagram'}</button></div>
+<div class="wireCanvas ${wZoom?'zoomOut':''}">${wDrawing()}</div>
+<div class=wireCaption><div aria-live=polite>${info}</div><div class=wireSteps>${wPractice?'<button style="width:auto;border-radius:6px;padding:0 9px" onclick="wireClear(true);wRender()">Start over</button>':links.map((l,i)=>'<button class="'+(i==wChoice?'active':'')+'" aria-label="Inspect connection '+(i+1)+'" onclick="wInspect('+i+')">'+(i+1)+'</button>').join('')}<button class=primary style="width:auto;border-radius:6px;padding:0 10px" onclick="wireClear(!wPractice);wireSync();wRender()">${wPractice?'Show diagram':'Practice wiring'}</button></div></div>
+<div class=wireBottom><p>${notes} <b>Make connections with outputs off.</b></p><button onclick="document.getElementById('prompt').scrollIntoView({block:'start'})">Go to controls ↓</button></div>`
+let canvas=el.querySelector('.wireCanvas');canvas.scrollLeft=left
+
+el.querySelectorAll('svg [role=button]').forEach(b=>b.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();e.stopPropagation();b.dispatchEvent(new MouseEvent('click'))}})
+}
+function wHint(){let i=wGraph.links.findIndex((l,i)=>!wConnected.includes(i)&&(!wSelected||[l.a,l.b].includes(wSelected))),c=wGraph.links[i];wError='Try '+c.A.obj.name+' '+c.A.title+' to '+c.B.obj.name+' '+c.B.title+'.';wRender()}
+
+go(2)
+</script></html>
