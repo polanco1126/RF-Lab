@@ -19,6 +19,22 @@ section .tabs{flex-wrap:wrap;overflow:visible}section .tabs button{padding:6px 7
 #wiring{margin-bottom:16px;border:1px solid #cbd8e0;border-radius:13px;background:white;overflow:hidden}.wireHead,.wireTools,.wireCaption,.wireLegend,.wireBottom{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.wireHead{padding:12px 16px;justify-content:space-between}.wireHead h2{font-size:17px}.wireHead h2 span{color:#067e74;margin-right:8px}.wireHead button,.wireTools button,.wireCaption button,.wireBottom button{font-size:13px;padding:7px 11px}.wireHead .tag{background:#ecf4f8;padding:5px 9px;border-radius:6px;font-size:12px}.wireTools{padding:10px 15px;border-top:1px solid #e0e8ee}.wireTools .chosen{background:#173752;color:white;border-color:#173752}.wireLegend{margin-left:auto;font-size:12px;color:#405772;gap:13px}.wireLegend i{display:inline-block;width:17px;height:4px;border-radius:2px;vertical-align:middle;margin-right:5px}.wireCanvas{overflow:auto;background-color:#eff5f8;background-image:radial-gradient(#cedbe4 .85px,transparent 1px);background-size:16px 16px;border-block:1px solid #d5e2ec;scrollbar-color:#7894aa #ebf2f6}.wireCanvas svg{display:block;margin:auto;width:100%;max-width:980px;font-family:Arial,sans-serif;user-select:none}.wireCanvas [role=button]{cursor:pointer;outline:none}.wireCanvas [role=button]:hover .jack,.wireCanvas [role=button]:focus .jack{stroke:#00be9b;stroke-width:5}.wireCanvas .lead:hover .insulation,.wireCanvas .lead:focus .insulation{stroke-width:11}.wireCaption{padding:12px 17px;background:#fff;align-items:flex-start}.wireCaption>div:first-child{flex:1;min-width:200px}.wireCaption p,.wireBottom p{font-size:13px;margin:4px 0}.wireCaption .tag{font-size:11px;letter-spacing:1px;text-transform:uppercase}.wireBottom{padding:9px 16px;background:#f9fbfd;border-top:1px solid #dde7ed}.wireBottom p{flex:1;margin-right:12px;min-width:255px}.wireSteps{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.wireSteps button{border-radius:50%;padding:0;width:32px;height:32px}.wireSteps button.active{background:#08796b;color:white}.wireSteps .doneWire{background:#d7f6ec;color:#08796b}.wireSteps button:disabled{cursor:default}.wirePhone{display:none}.wireCanvas .wirelabel{font-weight:bold;fill:#203953}.wireCaption .warntext{color:#af4211;font-weight:600}.portBtn{cursor:pointer}.wireHead .wireTools{padding:0;border:none}.wireTools select{font-size:13px;padding:7px 10px}.wireCanvas .RFname{font-weight:700}.wireCaption p strong{color:#116858}
 @media(max-width:790px){.wireCanvas svg{min-width:735px}.wireLegend{margin-left:0}.wirePhone{display:block;font-size:12px;color:#52697c;margin:0 12px 7px}.wireHead,.wireTools,.wireCaption,.wireBottom{padding:9px 11px}.wireHead button,.wireTools button,.wireBottom button{font-size:12px;padding:7px 8px}.wireHead h2{font-size:16px}.wireHead .tag{display:none}.wireCaption>div:first-child{min-width:100%}.wireCanvas .jack{stroke-width:3}.wireCanvas.zoomOut svg{min-width:0}}
 .wireLegend span{margin-right:6px}.wireHead button{margin-left:6px}.wireTools select{margin-right:6px}.wireSteps .primary{margin-left:8px}.wireSteps button{margin-bottom:4px}.wireTools b{font-weight:600;color:#314965}.wireCaption h3{font-size:15px}.wireCaption>div:last-child{max-width:100%}.wirePhone button{padding:5px 9px}
+.pairTabs{flex-wrap:wrap}.pairTabs button{padding-inline:8px}.pairTools,.pairBar,.profileActions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.pairTools{margin-top:14px}.pairBar{justify-content:space-between;margin:13px 0 5px}.pairTools button,.pairBar button,.profileActions button,.profileActions select{font-size:13px;padding:7px 10px}.pairTools .tag{flex:1;min-width:120px;overflow-wrap:anywhere}.pairTools+.graph{margin-top:11px}.pLegend{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:12px;font-weight:600}.pLegend span{margin-right:7px}.pLegend .g{color:#58ecd4}.pLegend .o{color:#ffcc63}.pLegend .m{color:#f4f8ff}.pairView svg{font-family:Arial,sans-serif}.pairFoot{color:#b9ccdc;display:flex;justify-content:space-between;font:12px/1.5 monospace;flex-wrap:wrap}.pairFoot b{color:#fff}.pairBar input,.config input,.config select,.config textarea{font:14px Arial,sans-serif;padding:9px;border:1px solid #c7d4de;border-radius:6px;min-width:0;background:#fff;color:#17344a;width:100%;cursor:text}.pairBar input{width:88px;font-weight:bold}.pairBar label{font-size:13px}.pairBar button{margin:0 2px}.pairBar button:disabled{opacity:.44;cursor:default}.pairView .stat>div:nth-child(2) b{color:#057764}.pairView .stat>div:nth-child(3) b{color:#a35b02}.pairView .stat b{font-size:clamp(17px,1.7vw,23px)}.pairView .stat small{font-size:12px}.profileShade{position:fixed;inset:0;background:#05182f90;display:flex;justify-content:flex-end;z-index:50}.config{background:#f5f8fa;width:min(710px,100%);height:100%;overflow:auto;overscroll-behavior:contain;box-shadow:-16px 0 50px #05172e33;color:#152e44}.profileTop,.profileFoot{padding:15px 22px;position:sticky;z-index:2;background:white}.profileTop{top:0;border-bottom:1px solid #dbe3eb}.profileFoot{bottom:0;border-top:1px solid #dbe3eb}.config .block{margin:14px 18px;background:white;border:1px solid #dce4ed;border-radius:12px;padding:16px}.config .block h3{margin-bottom:9px}.config p,.config small{font-size:13px;line-height:1.45}.config .fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0}.config label{font-size:12px;color:#40566c;font-weight:650;min-width:0}.config label>*{margin-top:5px}.config select{cursor:pointer}.config .spanAll{grid-column:1/-1}.profileActions select{flex:1;min-width:140px}.config input:disabled,.config select:disabled{opacity:.5;background:#ebf1f6}.config .warnText{color:#9c390c;font-weight:600}.config .profileFoot button{white-space:nowrap}.config .profileFoot small{margin-right:auto}.config .profileTop button{padding:7px 12px}.config .keynum{color:#0a8173;font:600 14px monospace}.config .profileActions{margin:10px 0}.pairBar .navpoints{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.profileFoot{display:flex;align-items:center;gap:8px;justify-content:flex-end}.pairBar .navpoints button{padding-inline:9px}.pairView .stat{margin-top:12px}.profileLabel{overflow-wrap:anywhere}.config .profileActions .danger{color:#ac3e13}.config .profileFoot small{overflow-wrap:anywhere}.config .profileActions button{margin:2px}.config .block [hidden]{display:none}
+@media(max-width:610px){.config .fields{grid-template-columns:repeat(2,minmax(0,1fr))}.config .block{margin:10px;padding:12px}.profileTop,.profileFoot{padding:10px}.profileFoot{flex-wrap:wrap}.profileFoot button{padding:8px;font-size:13px}.profileFoot small{flex-basis:100%}.config h2{font-size:17px}.pairTools .tag{flex-basis:100%}.pairView .stat{margin-top:12px}.pairBar input{width:78px}.pLegend{font-size:11px;gap:7px}.pairBar label{font-size:12px}.pairFoot{font-size:10px}}
+.profileShade{top:0;left:0;right:0;bottom:0}.pairTools button,.pairBar button,.profileFoot button{margin-left:4px}.pLegend span{margin-right:13px}.config .profileActions button{margin-left:6px}.config .profileActions select{max-width:100%}.config .fields{column-gap:12px;row-gap:12px}.config small{display:block}.config .profileFoot small{min-width:0}.config .profileFoot{background:#fff;box-shadow:0 -4px 12px #0a284610}.pairTabs button{flex:1 0 auto}.config .profileActions{flex-wrap:wrap}
+.layout.analyzerWide{grid-template-columns:minmax(0,1fr)}.analyzerWide>.control{display:none}.analyzerWide .pairView .card{background:#dbe1e5;border-color:#8b9ba8}.analyzerWide .pairView .graph{background:#091522;border:6px solid #36444e}.analyzerWide .stat>div{border-color:#a4b3bf}.analyzerWide .pairView .pairTools .tag{color:#174564}.analyzerWide .pairTabs{display:none}.analyzerWide .pairView .graph svg{max-height:none}.analyzerWide .pairView .stat{background:white;border-radius:8px;padding:12px}.config .perdiv{grid-template-columns:repeat(2,minmax(0,1fr))}
+.freqGroup{margin-top:15px;font-weight:600;font-size:14px;min-width:0}.freqLine,.freqNudge,.spanRow{display:grid;grid-template-columns:minmax(0,1fr) 73px 48px;gap:6px;align-items:center;margin-top:7px}
+.freqGroup .freqTitle{gap:4px;flex-wrap:wrap}.freqTitle span{color:#08766c;font:600 12px monospace}
+.freqGroup input[type=number],.control .freqGroup select,.freqGroup button{width:100%;padding:7px 5px;margin:0;font-size:13px;min-width:0;height:35px;border-radius:6px}
+.freqGroup input[type=number]{font-weight:600;color:#0b615b;background:#f7fcfb;border:1px solid #9dbfbf;cursor:text;font-variant-numeric:tabular-nums;appearance:textfield;-moz-appearance:textfield}
+.freqGroup input::-webkit-inner-spin-button,.freqGroup input::-webkit-outer-spin-button{-webkit-appearance:none}
+.freqNudge{grid-template-columns:36px minmax(0,1fr) 36px}.freqNudge button{font-size:17px;line-height:1}.control .freqNudge select{font-size:12px;text-align:center}
+.freqGroup #fWarning,.freqError{font-size:12px;color:#0b766b;font-weight:500}.freqGroup #fWarning:not(:empty),.freqError:not(:empty){margin-top:6px}.freqGroup #fWarning.freqError,.freqError{color:#a34515}.spanRow{grid-template-columns:1fr 1fr;font-size:12px}.spanRow label{min-width:0}
+.freqGroup input[type=range]{margin-top:8px}.freqGroup details{margin-top:8px}.freqGroup summary{font-size:13px}.freqGroup .limits{gap:5px}
+.analyzerWide .freqGroup{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0}.analyzerWide .freqGroup form{width:min(100%,290px)}.analyzerWide .freqNudge{width:220px;align-self:flex-end}.analyzerWide .freqGroup .limits,.analyzerWide .freqGroup input[type=range]{display:none}
+@media(max-width:840px){.control .freqGroup{grid-column:1/-1;grid-row:2;margin:0}.control #settings>.range:last-child{grid-column:1/-1}.freqGroup .freqLine{grid-template-columns:minmax(0,1fr) 80px 62px}.freqGroup .freqNudge{grid-template-columns:48px minmax(0,1fr) 48px}.control .freqGroup input[type=number]{font-size:16px}}
+.calbox{border-radius:10px;background:#f2f6fa;border:1px solid #dce6ef;margin:12px 0 0;padding:12px}.calrow,.calflex,.calactions{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.calrow{justify-content:space-between}.calmode{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:5px;margin:8px 0}.calbox button,.calactions button,.calbox select,.calbox input[type=number],.calbox .caldemo{font-size:12px;font-weight:600;padding:7px 9px;border:1px solid #cbdae4;background:white;color:#29465f;border-radius:7px;max-width:100%;min-width:0}.calbox button:hover,.calactions button:hover{border-color:#008977}.calbox .selected{background:#08776d;color:#fff;border-color:#08776d}.calbox .caldemo{font-weight:500}.calbox button.selected:hover{color:white}.calbox h3{font-size:15px}.calbox p,.caldetail p,.caldetail small{margin:5px 0;font-size:13px;line-height:1.5}.padkeys,.calgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.padkeys label,.calgrid label{font-weight:600;font-size:12px;color:#364e64}.padkeys .padline{display:grid;grid-template-columns:1fr 68px;align-items:center;gap:8px}.calbox .padline input[type=range]{margin:0;min-width:0}.calbox input[type=number]{width:100%;cursor:text;color:#066c66;font-variant-numeric:tabular-nums}.calbox select{width:100%;margin-top:3px}.calbox input[type=checkbox]{accent-color:#08776d;vertical-align:middle;margin:0 5px 0 0}.calbox details{margin-top:8px}.calbox summary{font-size:13px}.calbox .calgrid{margin:9px 0}.calbox .tick{display:block;margin-top:7px}.calbox .calrow button{margin-left:4px}.calbox .calTip{font-size:12px;color:#3a526a}.calactions{margin-top:9px}.calactions button{margin-right:3px}.calactions .tag{font-size:12px}.calactions button:disabled{opacity:.5;cursor:default}.caldetail{margin-top:12px}.caldetail table{width:100%;border-collapse:collapse;background:white;font-size:13px;font-variant-numeric:tabular-nums}.caldetail td,.caldetail th{text-align:right;padding:7px 8px;border-bottom:1px solid #dae3eb}.caldetail th{font-size:11px;color:#456078;font-weight:650}.caldetail td:first-child,.caldetail th:first-child{text-align:left}.caldetail tr.active{background:#e2f6ef;color:#08615b}.caldetail .evidence{border-left:3px solid #0a8b7e;padding-left:10px;margin:11px 0}.caldetail .risk{background:#fff1d8;color:#804b06;padding:10px;border-radius:6px}.caldetail h3{margin:14px 0 6px}.calbox .calrow select{width:auto;margin:0}.calbox .calrow .caldemo{max-width:100%}.calbox .calflex{margin-top:7px}.calbox .calflex button{margin:2px 4px 2px 0}.calbox .calflex input{width:90px}.calbox .calflex label{font-size:12px;font-weight:600}.caldetail .tablewrap{overflow-x:auto}.calbox .calmsg{font-weight:600;color:#96570b}.calbox .gridtile{padding:8px;border-radius:8px;background:#e7eef4}.calbox .traceToggle{font-size:12px;white-space:nowrap}.calbox .calstatus{font-size:12px;color:#11655e;font-weight:600}.calbox .calgrid .calnum{display:block;margin-top:5px}
+@media(max-width:600px){.calbox{padding:9px}.calbox .calmode button{font-size:11px;padding:7px 3px}.padkeys .padline{grid-template-columns:minmax(0,1fr) 51px;gap:4px}.calbox input[type=number]{padding:7px 3px}.calbox .calrow select{margin-top:5px}.caldetail td,.caldetail th{padding:6px 4px;font-size:11px}.calbox select{font-size:11px;padding:7px 3px}.calactions button{padding:6px}.calbox .calflex button{font-size:11px}.calbox .calgrid{gap:6px}}
 </style>
 <header><div class="wrap row"><div class=brand><svg viewBox="0 0 40 40"><path d="M2 20H8Q11 20 13 9T18 20T23 31T28 20T33 20H39" stroke="#5aead1" fill="none" stroke-width="3.4" stroke-linecap="round"/></svg>RF Lab</div><nav></nav><div class=progress></div></div></header>
 <main><div id=app></div><footer>Educational simulation · Fictional devices and test limits · Progress stays in this browser<span id=save></span>
@@ -28,13 +44,13 @@ section .tabs{flex-wrap:wrap;overflow:visible}section .tabs button{padding:6px 7
 const $=id=>document.getElementById(id),paths=['M2 12h5l3-9 4 18 3-9h5','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14','M2 4h20v15H2z M5 14l3-5 3 5 3-5 M18 9h1 M18 14h1','M5 21V3l15 5-15 5','M10 4H3v16h7 M14 4h7v16h-7 M7 8h10 M7 12h10 M7 16h7','M3 10a9 9 0 1 1 2 8 M3 4v6h6','M6 4l14 8-14 8z']
 const icon=i=>'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[i]+'"/></svg>'
 const names=['Test bench','Lessons','Instruments','Challenges','Glossary'],bands=[['S',2,4],['C',4,8],['X',8,12],['Ku',12,18],['Ka',26.5,40]],defaults={a:0,t:0,b:2,f:10,x:10,h:25,w:1,l:0}
-let s={...defaults},page=0,mode=0,lesson=0,inst=0,challenge=0,guide=-1,done={},cap=null
+let s={...defaults},page=0,mode=5,lesson=0,inst=0,challenge=0,guide=-1,done={},cap=null
 try{done=JSON.parse(localStorage.getItem('rfworkshop1'))||{}}catch{}
 function mark(k){done[k]=true;try{localStorage.setItem('rfworkshop1',JSON.stringify(done))}catch{$('save').innerText=' · Storage unavailable, session only'}progress()}
 function progress(){let n=Object.keys(done).length,m=lessons.length+tasks.length+presets.length;document.querySelector('.progress').innerHTML='<div class=ring style="--p:'+100*n/m+'%"></div>'+n+' / '+m+' complete'}
 function go(i,j=0){page=i;if(i==1)lesson=j;if(i==2)inst=j;if(i==3)challenge=j;document.querySelector('nav').innerHTML=names.map((n,k)=>'<button class="'+(i==k?'active':'')+'" onclick="go('+k+','+(k==1?lesson:k==2?inst:k==3?challenge:0)+')">'+icon(k)+n+'</button>').join('');progress();[bench,learn,room,cases,glossary][i]();scrollTo(0,0)}
 function intro(t,p,buttons=''){return '<div class="intro split"><div><h1>'+t+'</h1><p>'+p+'</p></div><div class=actions>'+buttons+'</div></div>'}
-function tabs(arr,k,fn){return '<div class=tabs>'+arr.map((n,i)=>'<button aria-pressed="'+(i==k)+'" class="'+(i==k?'active':'')+'" onclick="'+fn+'('+i+')">'+n+'</button>').join('')+'</div>'}
+function tabs(arr,k,fn){return '<div class="tabs '+(fn=='view'?'pairTabs':'')+'">'+arr.map((n,i)=>'<button aria-pressed="'+(i==k)+'" class="'+(i==k?'active':'')+'" onclick="'+fn+'('+i+')">'+n+'</button>').join('')+'</div>'}
 function range(key,label,min,max,step,unit){return `<label class=range><div class=split>${label}<b id=v${key}></b></div><input type=range min="${min}" max="${max}" step="${step}" value="${s[key]}" oninput="adjust('${key}',+this.value)" id=r${key}><div class="limits split"><span>${min} ${unit}</span><span>${max} ${unit}</span></div></label>`}
 function moduleArt(){return `<div class=hero><div class=label>Device under test</div><svg viewBox="0 0 300 145" aria-label="Illustration of an RF amplifier module"><defs><linearGradient id=gold x2="0" y2="1"><stop stop-color="#b57713"/><stop offset=".32" stop-color="#ffec9d"/><stop offset=".7" stop-color="#d69a36"/><stop offset="1" stop-color="#834708"/></linearGradient><linearGradient id=lid x2="1" y2="1"><stop stop-color="#59768c"/><stop offset="1" stop-color="#18334b"/></linearGradient></defs>
 <ellipse cx="149" cy="102" rx="105" ry="21" fill="#123350" opacity=".21" style="filter:blur(6px)"/>
@@ -45,34 +61,35 @@ const fix=(x,n=1)=>x.toFixed(n),log=Math.log10,pow=x=>10**(x/10),clamp=(x,a,b)=>
 function model(x=s.x,f=s.f,state=s){let s=state;let [name,lo,hi]=bands[s.b],d=(2*f-lo-hi)/(hi-lo),idx=2*s.a+s.t,g=[26,23,18,22][idx]-2*d*d-.018*(s.h-25),sat=[41,32,22,15][idx]-1.4*d*d-.024*(s.h-25),p=sat-g+5*log(10**.2-1),c=5*log(1+10**((x+g-sat)/5)),y=x+g-c,nf=[6,5,1.8,1][idx]+.6*d*d+.008*(s.h-25),r=-19+9*d*d+2*Math.sin(d*6)
 return {g,sat,p,c,y,gain:g-c,nf,r}}
 const bounds=()=>s.a?[-50,10]:[-20,25]
-function changeAmp(i){s.a=i;s.x=i?-25:10;bench()}
+function changeAmp(i){if(i==s.a)return;s.a=i;s.x=i?-25:10;if(mode==5&&!station.name&&!station.custom&&station.start==defaultSweep(1-i).start&&station.stop==defaultSweep(1-i).stop){let d=defaultSweep(i);Object.assign(station,{start:d.start,stop:d.stop,reference:null})}bench()}
 function tech(i){s.t=i;bench()}
-function band(i){s.b=+i;s.f=(bands[i][1]+bands[i][2])/2;bench()}
-function view(i){mode=i;bench()}
-function reset(){s={...defaults};mode=0;guide=-1;bench()}
-function adjust(k,v){s[k]=v;draw()}
-function bench(){let [n,lo,hi]=bands[s.b]
-$('app').innerHTML=intro('Amplifier test bench','Explore how input power, frequency and temperature affect an RF amplifier.',`<button class=labmode onclick="openRoom([0,0,1,2,5][mode])">Instrument setup</button><button onclick="reset()">${icon(5)}Reset</button><button class=primary onclick="tour(${guide<0?0:-1})">${icon(6)}${guide<0?'Guided lab':'End guide'}</button>`)+
-`<div id=tour></div><div class=layout><aside class="card control">${moduleArt()}<div class=pad>
+function band(i){spanBand=null;s.b=+i;s.f=(bands[i][1]+bands[i][2])/2;bench()}
+function view(i){expandedSweep=false;mode=i;if(mode==5)guide=-1;else s.x=clamp(s.x,...bounds());bench()}
+function reset(){storedTrace=null;overlay=true;calOpen=false;freqStep=10;freqUnit="GHz";spanBand=null;expandedSweep=false;s={...defaults};station=defaultSweep();mode=5;guide=-1;bench()}
+function adjust(k,v){s[k]=k=='f'?+v.toFixed(6):v;if(k=='f')updateFrequency();draw()}
+function bench(){if(spanBand&&(spanBand.b!=s.b||s.f<spanBand.lo||s.f>spanBand.hi))spanBand=null;if(mode!=5)s.x=clamp(s.x,...bounds());let [n,lo,hi]=bands[s.b]
+$('app').innerHTML=intro('Amplifier test bench','Explore how input power, frequency and temperature affect an RF amplifier.',`${mode===5?'<button class=labmode onclick="openRoom(0)">PNA tutorial</button>':'<button class=labmode onclick="openRoom([0,0,1,2,5][mode])">Instrument setup</button>'}<button onclick="reset()">${icon(5)}Reset</button><button class=primary onclick="tour(${guide<0?0:-1})">${icon(6)}${guide<0?'Guided lab':'End guide'}</button>`)+
+`<div id=tour></div><div class="layout ${mode==5&&expandedSweep?'analyzerWide':''}"><aside class="card control">${moduleArt()}<div class=pad>
 <div><h3>Amplifier type</h3>${tabs(['PA','LNA'],s.a,'changeAmp')}</div><div><h3>Technology</h3>${tabs(['GaN','GaAs'],s.t,'tech')}</div>
-<div id=settings><div><label for=band class=label>Frequency band</label><select id=band onchange="band(this.value)">${bands.map(([n,l,h],i)=>`<option value="${i}" ${i==s.b?'selected':''}>${n} · ${l}–${h} GHz</option>`).join('')}</select></div>
-${range('x','Input power',...bounds(),.1,'dBm')}${range('f','Frequency',lo,hi,.01,'GHz')}${range('h','Case temp.',25,100,1,'°C')}</div>
+<div id=settings><div><label for=band class=label>Frequency band</label><select id=band onchange="window.band(this.value)">${bands.map(([n,l,h],i)=>`<option value="${i}" ${i==s.b?'selected':''}>${n} · ${l}–${h} GHz</option>`).join('')}</select></div>
+${mode==5?markerSlider():range('x','Input power',...bounds(),.1,'dBm')}${mode==5&&expandedSweep?'':frequencyInput()}${range('h','Case temp.',25,100,1,'°C')}</div>
 <div id=extra style="grid-column:1/-1"></div></div></aside>
-<section><div class="card pad"><div class="split topline"><h2>${['Power sweep','Gain compression','Network analyzer','Spectrum analyzer','Receiver noise'][mode]}</h2><span id=live class=live></span></div><div style="height:14px"></div>${tabs(['Output power','Gain','S-parameters','Spectrum','Noise'],mode,'view')}
-<div class=graph><div class=legend id=legend></div><div id=plot></div></div><div class=stat id=stats></div></div>
-<div class=note id=note></div><div class="split topline" style="margin-top:14px"><small id=hint></small><button onclick="go(1,${[2,2,4,5,6][mode]})">Related lesson →</button></div></section></div>`
+<section class="${mode==5?'pairView':''}"><div class="card pad"><div class="split topline"><h2>${['Power sweep','Gain compression','Network analyzer','Spectrum analyzer','Receiver noise','Dual-axis power sweep'][mode]}</h2><span id=live class=live></span></div><div style="height:14px"></div>${tabs(['Output power','Gain','S-parameters','Spectrum','Noise','Gain + Pout'],mode,'view')}
+${mode==5?pairControls():''}${mode==5&&expandedSweep?frequencyInput():''}${mode==5?'<div id=calArea>'+calControls()+'</div>':''}<div class=graph><div class=legend id=legend></div><div id=plot></div>${mode==5?'<div class=pairFoot id=pairFoot></div>':''}</div>${mode==5?pairMarker():''}<div class=stat id=stats></div>${mode===5?'<div id=calDetail class=caldetail></div>':''}</div>
+<div class=note id=note></div><div class="split topline" style="margin-top:14px"><small id=hint></small><button onclick="go(1,${[2,2,4,5,6,2][mode]})">Related lesson →</button></div></section></div>`
 if(mode==4)$('extra').innerHTML=range('w','Bandwidth',.1,10,.1,'MHz')+range('l','Loss before amp',0,6,.1,'dB')
 draw()}
-function tour(i){guide=i;if(i==0){s={...defaults,x:0};mode=0}if(i==1){s={...defaults,x:5};mode=1}if(i==2){s={...defaults,x:13.8};mode=0}if(i==3){s={...defaults,a:1,t:1,x:-40};mode=4}bench()}
+function tour(i){spanBand=null;expandedSweep=false;guide=i;if(i==0){s={...defaults,x:0};mode=0}if(i==1){s={...defaults,x:5};mode=1}if(i==2){s={...defaults,x:13.8};mode=0}if(i==3){s={...defaults,a:1,t:1,x:-40};mode=4}bench()}
 function draw(){
 for(let [k,u,d] of [['x','dBm',1],['f','GHz',2],['h','°C',0],['w','MHz',1],['l','dB',1]])if($('v'+k))$('v'+k).textContent=fix(s[k],d)+' '+u
 let {x,f,h}=s,{g,sat,p,c,y,gain,nf,r}=model(),[n,lo,hi]=bands[s.b],over=f>15
 $('live').textContent=over?'BEYOND 15 GHz · THEORY':'SIMULATION · '+n.toUpperCase()+' BAND'
 $('live').style.color=over?'#995700':''
+if(mode===5)return dualDraw()
 let [a,b]=bounds(),low=s.a?-40:-10,high=s.a?40:60,key='x',title='Input power (dBm)',vertical='Output power (dBm)',markers=['Output power','Linear reference','P1dB'],traces=[z=>model(z).y,z=>z+g],pt=[x,y],diamond=[p,p+g-1],stats=[['Input power',x,'dBm'],['Output power',y,'dBm'],['Gain',gain,'dB'],['Output P1dB',p+g-1,'dBm']],heading=c>=1?'Gain compression':c>.1?'Approaching compression':'Linear operation',body=`The amplifier adds ${fix(gain)} dB of gain. ${fix(x)} dBm in gives ${fix(y)} dBm out (${y>=30?fix(pow(y)/1000,2)+' W':pow(y).toPrecision(3)+' mW'}). ${c>=1?'The output is '+fix(c)+' dB below the dashed line. Increasing drive now yields less extra output.':'Raise input power to '+fix(p)+' dBm to reach 1 dB of gain compression.'}`,sticks=false
 if(mode==1){low=-10; high=30;vertical='Gain (dB)';markers[0]='Gain';traces=[z=>model(z).gain,z=>g];pt=[x,gain];diamond=[p,g-1];stats=[['Small-signal gain',g,'dB'],['Actual gain',gain,'dB'],['Compression',c,'dB'],['Input P1dB',p,'dBm']];body=`Subtract input from output in dBm to get gain in dB. The dashed reference is ${fix(g)} dB. At the gold diamond the gain has dropped to ${fix(g-1)} dB. The modeled output approaches ${fix(sat)} dBm at high drive.`}
-if(mode==2){a=lo;b=hi;low=-30;high=30;vertical='Magnitude (dB)';title='Frequency (GHz)';key='f';markers=['S21 · forward gain','S11 · input reflection'];traces=[z=>model(-60,z).g,z=>model(-60,z).r];pt=[f,g];diamond=null;let ratio=10**(r/20);stats=[['S21',g,'dB'],['S11',r,'dB'],['Return loss',-r,'dB'],['VSWR',(1+ratio)/(1-ratio),':1',2]];heading='Small-signal sweep';body=`The virtual VNA uses a fixed low drive, independent of the input slider. At ${fix(f,2)} GHz, ${fix(100*pow(r),2)}% of incident power reflects at the input. Compare the band edges with the center. More negative S11 means a better match.`}
-if(mode==3){key='';a=0;b=15;low=-100;high=50;title='Frequency (GHz)';vertical='Power (dBm)';markers=['Tones · corrected to output','Display floor'];traces=[null,z=>-90];diamond=null;pt=f<=15?[f,y]:null;let h2=-Math.max(12,51-4*c),h3=-Math.max(15,65-5*c);sticks=[[f,y],[2*f,y+h2],[3*f,y+h3]].filter(q=>q[0]<=15&&q[1]>=-90);stats=[['Carrier',f,'GHz',2],['Output',y,'dBm'],['2nd harmonic',2*f<=15&&y+h2>=-90?h2:'—','dBc'],['3rd harmonic',3*f<=15&&y+h3>=-90?h3:'—','dBc']];heading='Which tones can you see?';body=`A ${fix(f,2)} GHz tone can produce harmonics at ${fix(2*f,2)} and ${fix(3*f,2)} GHz. A dash means outside the 15 GHz span or below the illustrative −90 dBm floor. Try S band at 3 GHz, then raise drive. dBc measures power relative to the carrier. An empty trace does not prove a clean output.`}
+if(mode==2){[a,b]=getBounds();low=-30;high=30;vertical='Magnitude (dB)';title='Frequency (GHz)';key='f';markers=['S21 · forward gain','S11 · input reflection'];traces=[z=>model(-60,z).g,z=>model(-60,z).r];pt=[f,g];diamond=null;let ratio=10**(r/20);stats=[['S21',g,'dB'],['S11',r,'dB'],['Return loss',-r,'dB'],['VSWR',(1+ratio)/(1-ratio),':1',2]];heading='Small-signal sweep';body=`The virtual VNA uses a fixed low drive, independent of the input slider. At ${freqText(f)} GHz, ${fix(100*pow(r),2)}% of incident power reflects at the input. Compare the band edges with the center. More negative S11 means a better match.`}
+if(mode==3){key='';a=0;b=15;low=-100;high=50;title='Frequency (GHz)';vertical='Power (dBm)';markers=['Tones · corrected to output','Display floor'];traces=[null,z=>-90];diamond=null;pt=f<=15?[f,y]:null;let h2=-Math.max(12,51-4*c),h3=-Math.max(15,65-5*c);sticks=[[f,y],[2*f,y+h2],[3*f,y+h3]].filter(q=>q[0]<=15&&q[1]>=-90);stats=[['Carrier',freqText(f),'GHz',2],['Output',y,'dBm'],['2nd harmonic',2*f<=15&&y+h2>=-90?h2:'—','dBc'],['3rd harmonic',3*f<=15&&y+h3>=-90?h3:'—','dBc']];heading='Which tones can you see?';body=`A ${freqText(f)} GHz tone can produce harmonics at ${freqText(2*f)} and ${freqText(3*f)} GHz. A dash means outside the 15 GHz span or below the illustrative −90 dBm floor. Try S band at 3 GHz, then raise drive. dBc measures power relative to the carrier. An empty trace does not prove a clean output.`}
 if(mode==4){a=.1;b=10;key='w';title='Noise bandwidth (MHz)';vertical='Input noise (dBm)';low=-130;high=-85;markers=['Equivalent input noise','Thermal noise at 290 K'];let thermal=z=>-174+10*log(z*1e6),total=z=>thermal(z)+nf+s.l;traces=[total,thermal];pt=[s.w,total(s.w)];diamond=null;stats=[['Amp NF',nf,'dB'],['System NF',nf+s.l,'dB'],['Input noise',pt[1],'dBm'],['10 dB SNR needs',pt[1]+10,'dBm']];heading='How weak a signal can you receive?';body=`At 290 K, loss before the amplifier adds directly to its noise figure in dB. This two-stage example needs ${fix(pt[1]+10)} dBm at the system input for 10 dB output SNR. Try doubling the bandwidth or switching to a GaAs LNA. This small-signal estimate ignores the drive slider and later receiver stages.`}
 $('legend').innerHTML=markers.map(z=>'<span>'+z+'</span>').join('')
 $('stats').innerHTML=stats.map(([k,v,u,d=1])=>`<div><small>${k}</small><div><b>${typeof v=='number'?fix(v,d):v}</b> <small>${u}</small></div></div>`).join('')
@@ -81,14 +98,14 @@ $('hint').textContent=key?'Select a point on the graph to move the marker.':'Use
 let W=Math.max(300,$('plot').clientWidth),H=W<500?285:Math.min(350,W*.43+28),L=53,R=W-19,T=32,B=H-46,X=z=>L+(R-L)*(z-a)/(b-a),Y=z=>B-(B-T)*(z-low)/(high-low)
 let line=(x,y,u,v,color='#2c4156',dash='')=>`<path d="M${x} ${y}L${u} ${v}" stroke="${color}" stroke-dasharray="${dash}" />`,label=(x,y,t,col='#bfcede',anchor='middle')=>`<text x="${x}" y="${y}" fill="${col}" text-anchor="${anchor}">${t}</text>`
 let out=`<svg role=img aria-label="${vertical} versus ${title}" viewBox="0 0 ${W} ${H}" style="font:12px Arial, sans-serif"><defs><clipPath id=cut><rect x="${L}" y="${T}" width="${R-L}" height="${B-T}"/></clipPath></defs>`
-let step=mode==4?2:mode==2?(hi-lo)/(W<500?4:6):mode==3?3:W<500?10:5
-for(let z=mode==4?0:a;z<=b+.001;z+=step)out+=line(X(Math.max(a,z)),T,X(Math.max(a,z)),B)+label(X(Math.max(a,z)),B+18,+fix(Math.max(a,z),2))
+let step=mode==4?2:mode==2?(b-a)/(W<500?4:6):mode==3?3:W<500?10:5
+for(let z=mode==4?0:a;z<=b+step*.00001;z+=step)out+=line(X(Math.max(a,z)),T,X(Math.max(a,z)),B)+label(X(Math.max(a,z)),B+18,+fix(Math.max(a,z),mode===2?Math.max(2,Math.ceil(-log(step))+1):2))
 for(let z=low;z<=high;z+=mode==3?25:mode==4?5:10)out+=line(L,Y(z),R,Y(z))+label(L-8,Y(z)+4,z,'#bfcede','end')
 out+=label((L+R)/2,H-4,title)+`<g transform="translate(12 ${(B+T)/2}) rotate(-90)">${label(0,0,vertical)}</g><g clip-path="url(#cut)">`
 traces.forEach((fn,i)=>{if(fn)out+='<path fill="none" stroke="'+(i?'#a4b4cf':'#52edcd')+'" stroke-width="'+(i?1.6:3)+'" stroke-dasharray="'+(i?'6 5':'')+'" d="'+Array.from({length:241},(_,j)=>{let z=a+(b-a)*j/240;return (j?'L':'M')+X(z)+' '+Y(fn(z))}).join('')+'"/>'})
 if(sticks)for(let [z,v] of sticks)out+=`<path d="M${X(z)-4} ${Y(-90)}L${X(z)} ${Y(v)}L${X(z)+4} ${Y(-90)}" fill="#48e0c8" stroke="#48e0c8"/>`
 out+='</g>'
-if(pt){let u=X(pt[0]),v=Y(pt[1]),cx=clamp(u,L+39,R-39);out+=line(u,T,u,B,'#51b6ac','4 4')+`<circle cx="${u}" cy="${v}" r="5" fill="#53f4cf" stroke="#fff" stroke-width="2"/><rect x="${cx-39}" y="3" width="78" height="22" rx="5" fill="#5ce6cf"/>`+label(cx,18,fix(pt[0],key=='f'?2:1)+' '+(key=='x'?'dBm':key=='w'?'MHz':'GHz'),'#0b2b36')}
+if(pt){let u=X(pt[0]),v=Y(pt[1]),cx=clamp(u,L+53,R-53);out+=line(u,T,u,B,'#51b6ac','4 4')+`<circle cx="${u}" cy="${v}" r="5" fill="#53f4cf" stroke="#fff" stroke-width="2"/><rect x="${cx-53}" y="3" width="106" height="22" rx="5" fill="#5ce6cf"/>`+label(cx,18,(key==='f'||mode===3?freqText(pt[0]):fix(pt[0],1))+' '+(key=='x'?'dBm':key=='w'?'MHz':'GHz'),'#0b2b36')}
 if(diamond)out+=`<rect transform="translate(${X(p)} ${Y(diamond[1])}) rotate(45)" x="-5" y="-5" width="10" height="10" fill="#ffc562" stroke="#102439"/>`
 $('plot').innerHTML=out+'</svg>'
 $('plot').onclick=e=>{if(!key)return;let v=clamp((e.clientX-$('plot').getBoundingClientRect().left)*W/$('plot').clientWidth,L,R);let el=$('r'+key);el.value=a+(v-L)*(b-a)/(R-L);adjust(key,+el.value)}
@@ -108,7 +125,7 @@ const lessons=[
 ['Two-tone linearity','Two nearby tones at f₁ and f₂ can create third-order intermodulation products at 2f₁ − f₂ and 2f₂ − f₁. They can land inside the passband, making filtering difficult. The output third-order intercept (OIP3) estimates weakly nonlinear behavior.','Tones at 9.99 and 10.01 GHz → products at 9.97 and 10.03 GHz.\nEach output tone = 5 dBm. Each IM3 product = −45 dBm.\nOIP3 ≈ 5 + (5 − (−45))/2 = 30 dBm.','This extrapolation assumes equal tones and operation well below compression. The intercept need never be physically reached. A single-tone harmonic test cannot establish two-tone performance.','Use Gain to locate the nearly flat region where a two-tone test could be planned. The simulated spectrum uses one tone only.',1]]
 function learn(){let [title,p,math,why,tryit,m]=lessons[lesson]
 $('app').innerHTML=intro('Learning path','Build on your scope and bench supply experience. Complete lessons in any order.')+`<div class=layout><div class="card list">${lessons.map(([t],i)=>`<button class="${i==lesson?'active':''}" onclick="go(1,${i})"><span>${done['l'+i]?'✓':String(i+1).padStart(2,'0')}</span>${t}</button>`).join('')}</div><article class="card pad"><div class=tag>Lesson ${lesson+1} of ${lessons.length}</div><h2>${title}</h2><p>${p}</p><h3>Worked example</h3><div class=formula>${math}</div><h3>At the bench</h3><p>${why}</p><div class=note><b>Try it</b><p>${tryit}</p><button onclick="preset(${m})">Load experiment →</button></div><br><button class=primary onclick="mark('l'+lesson);go(${lesson==lessons.length-1?'3':'1,'+(lesson+1)})">${done['l'+lesson]?'Continue':'Mark complete & continue'} →</button></article></div>`}
-function preset(m){s={...defaults};if(lesson==1&&page==1)s.x=-10;if(lesson==3&&page==1)s.x=12;if(m==4)s={...s,a:1,t:1,x:-40};if(m==3)s={...s,b:0,f:3};guide=-1;mode=m;go(0)}
+function preset(m){spanBand=null;s={...defaults};if(lesson==1&&page==1)s.x=-10;if(lesson==3&&page==1)s.x=12;if(m==4)s={...s,a:1,t:1,x:-40};if(m==3)s={...s,b:0,f:3};guide=-1;mode=m;go(0)}
 const equipment=[
 ['RF signal generator','Keysight MXG / PSG','Provides a controlled stimulus. Start with a continuous wave (CW), one frequency at a time. Frequency sets the tone and amplitude sets available power into a matched load.','If the source reads −8 dBm and a cable loses 2 dB, the amplifier sees −10 dBm. Use a sensor at the DUT plane to verify the level.','Input power',0],
 ['RF power meter','Keysight U-series sensors','Measures RF power through a compatible sensor. Useful for absolute level and loss checks. Average, peak and pulse readings require appropriate sensor capabilities.','A broadband sensor may include harmonics along with the carrier. Compare with a frequency-selective reading. The bench output shows fundamental power only.','Output power',0],
@@ -165,7 +182,7 @@ if(!lab)defs['Mkr Pin']=['dBm',-20,22,.1,0]
 seq=presets[lab][6].split('|').map((t,i)=>[...t.split(/[=>]/),presets[lab][7].split('|')[i]])
 menus={}
 for(let [k,v] of seq)if(!defs[k]){if(!menus[k])menus[k]=[];if(!menus[k].includes(v))menus[k].push(v)}
-if(lab==0)menus.Marker.push('Mkr Pin')
+if(lab==0){menus.Marker.push('Mkr Pin');menus.Response.push('Gain + Pout')}
 if(lab==2)menus.Marker.push('Carrier')
 if(lab==3||lab==4)menus.Units=['dBm','mW','W']
 for(let n of ['Power','RF On/Off','Source'])if(menus[n])menus[n].push('RF off')
@@ -178,7 +195,7 @@ wireReset();renderRoom()
 }
 function room(){if(!q)return startLab(0);renderRoom()}
 document.addEventListener('keydown',e=>{
-if(page!=2||!$('bank')||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName=='SELECT'||!defs[field])return
+if($('profileShade')||page!=2||!$('bank')||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName=='SELECT'||!defs[field])return
 if(/^[0-9.]$/.test(e.key)||e.key=='-'||e.key=='Backspace'){e.preventDefault();digit(e.key=='-'?'±':e.key=='Backspace'?'⌫':e.key)}
 else if(e.key=='Enter'&&buffer){e.preventDefault();commit(buffer)}
 else if(e.key=='Escape'){e.preventDefault();focusKey(field)}
@@ -186,7 +203,7 @@ else if(e.key=='Escape'){e.preventDefault();focusKey(field)}
 function openRoom(i){page=2;startLab(i);go(2)}
 function renderRoom(){
 let [n,fam,device,path,setup,keys,,,result,links]=presets[lab]
-$('app').innerHTML='<div class=room>'+intro('Instrument lab','Select a cable or port to see where it goes and why.',`<select aria-label="Measurement" onchange="startLab(this.value)">${presets.map(([t],i)=>`<option value="${i}" ${lab==i?'selected':''}>${done['i'+i]?'✓ ':''}${i+1}. ${t}</option>`).join('')}</select><button onclick="startLab(lab,!autoMode)">${autoMode?'Free practice':'Guided setup'}</button><button onclick="toolsPage()">Equipment guide</button>`)+
+$('app').innerHTML='<div class=room>'+intro('Instrument lab','Select a cable or port to see where it goes and why.',`<select aria-label="Measurement" onchange="startLab(this.value)">${presets.map(([t],i)=>`<option value="${i}" ${lab==i?'selected':''}>${done['i'+i]?'✓ ':''}${i+1}. ${t}</option>`).join('')}</select><button onclick="startLab(lab,!autoMode)">${autoMode?'Free practice':'Guided setup'}</button>${lab==0?'<button class=labmode onclick="pairFromPanel()">Copy sweep to Test bench</button><button onclick="showProfile()">Configure analyzer</button>':''}<button onclick="toolsPage()">Equipment guide</button>`)+
 `<div id=wiring></div><div class=guidebox aria-live="polite" id=prompt></div>
 <div class=rig><div class="split facehead"><div><strong><svg width="36" height="22" viewBox="0 0 36 22"><path d="M1 12H7L11 4L15 19L20 2L24 15L28 8L31 12H35" fill="none" stroke="#d33232" stroke-linejoin="round" stroke-width="3"/></svg>RF LAB</strong>${fam}</div><small>TRAINING SIMULATOR</small></div>
 <div class=console><div class=monitor><div class=display><div class=readbar id=entry></div><div class=scopeplot id=trace></div><div class=bottomline id=status></div></div><div id=soft class=soft></div></div>
@@ -298,6 +315,12 @@ let gain=q.Response=='Gain',p=at(0,q.CW),x=q.Marker?q['Mkr Pin']:null,m=at(x,q.C
 out=drawScreen(q.Start,q.Stop,gain?10:-10,gain?30:50,z=>gain?at(z,q.CW).gain:at(z,q.CW).y,x,'Pin · dBm',gain?'dB':'dBm',z=>gain?p.g:p.g+z)
 line=x==null?'Marker off':x<q.Start||x>q.Stop?'Marker outside sweep':'M1 '+fix(x,2)+' dBm → '+fix(gain?m.gain:m.y,2)+(gain?' dB':' dBm')
 desc=q.CW+' GHz · '+(q.Response||'Pout')+' · CORR'
+if(q.Response=='Gain + Pout'){
+ let setup={...defaultSweep(),start:q.Start,stop:q.Stop},data=sweepData(setup,{...defaults,f:q.CW,x:x==null?0:x})
+ out=dualSVG(setup,data,Math.max(275,screen.clientWidth),true).svg
+ line='M1 '+fix(data.one.x,2)+' dBm · '+fix(data.one.gain,2)+' dB · '+fix(data.one.y,2)+' dBm'
+ desc=q.CW+' GHz · CORR'
+}
 }else if(lab==1){
 let mode=q.Meas||'S21',fn=f=>{let m=at(-40,f),r=10**(m.r/20);return mode=='S21'?m.g:mode=='S11'?m.r:(1+r)/(1-r)},x=q.Marker
 out=drawScreen(q.Start,q.Stop,mode=='S21'?20:mode=='S11'?-25:1,mode=='S21'?28:mode=='S11'?-5:3,fn,x,'GHz',mode=='VSWR'?'ratio':'dB')
@@ -564,5 +587,386 @@ el.querySelectorAll('svg [role=button]').forEach(b=>b.onkeydown=e=>{if(e.key=='E
 }
 function wHint(){let i=wGraph.links.findIndex((l,i)=>!wConnected.includes(i)&&(!wSelected||[l.a,l.b].includes(wSelected))),c=wGraph.links[i];wError='Try '+c.A.obj.name+' '+c.A.title+' to '+c.B.obj.name+' '+c.B.title+'.';wRender()}
 
-go(2)
+const stationKey='rfLab.powerProfiles.v1',escText=t=>String(t).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]))
+function defaultSweep(a=0){return {name:'',cal:0,inputPad:0,baseIn:0,baseOut:a?0:40,manualIn:0,manualOut:a?0:40,iCorr:0,oCorr:0,xPlane:0,yPlane:0,rxOn:0,rxKnee:5,start:a?-45:-10,stop:a?5:22,points:161,inLoss:0,coupling:0,pad:a?0:40,outLoss:0,gLo:null,gHi:null,pLo:null,pHi:null,limitG:null,limitP:null,reference:null,custom:0,g0:a?22:26,p1:a?11.84:38.84,ifbw:10,avg:1,noise:0}}
+let station=defaultSweep(),savedStations=[],oldFocus=null,originalScroll=0
+const keyspec={inputPad:['Input pad (dB)',0,30],baseIn:['C · Input (dB)',0,130],baseOut:['C · Output (dB)',0,300],manualIn:['B · Input (dB)',0,130],manualOut:['B · Output (dB)',0,300],rxKnee:['Receiver P1dB (dBm)',-100,50],
+ start:['Start X (dBm)',-100,60],stop:['Stop X (dBm)',-100,60],points:['Sweep points',2,2001,1],f:['CW frequency (GHz)',2,40],x:['Marker X (dBm)',-100,60],h:['Case temp. (°C)',25,100,1],inLoss:['Input cable loss (dB)',0,100],coupling:['Coupling loss (dB)',0,100],pad:['Output pad (dB)',0,60],outLoss:['Other output loss (dB)',0,140],gLo:['Y1 min (dB)',-200,150],gHi:['Y1 max (dB)',-200,150],pLo:['Y2 min (dBm)',-200,150],pHi:['Y2 max (dBm)',-200,150],limitG:['Min gain at M1 (dB)',-200,150],limitP:['Min Pout at M1 (dBm)',-200,150],reference:['M2 X (dBm)',-100,60],g0:['Small-signal gain (dB)',-20,90],p1:['Output P1dB (dBm)',-60,90],ifbw:['IF bandwidth (kHz)',.001,10000],avg:['Averages',1,1024,1],noise:['Scatter at 10 kHz (dB)',0,1]}
+let optionalFields=['gLo','gHi','pLo','pHi','limitG','limitP','reference']
+const choices={cal:['Calibration',['A · Through pads','B · Manual','C · Unchanged']],xPlane:['X reference',['DUT input','Generator']],yPlane:['Y2 reference',['DUT output','Receiver']],iCorr:['Input correction',['On','Off']],oCorr:['Output correction',['On','Off']],rxOn:['Receiver compression',['Off','On']],a:['Amplifier',['PA','LNA']],t:['Technology',['GaN','GaAs']],b:['Frequency band',bands.map(z=>z[0]+' · '+z[1]+'–'+z[2]+' GHz')],custom:['Model',['Lab profile','Custom gain & P1dB']]}
+function normProfile(raw){
+ if(!raw||typeof raw.name!='string'||raw.name.length>60)throw Error('Enter a setup name of 60 characters or fewer.')
+ if(raw.cal===undefined){
+ let legacyPad=Number(raw.pad)
+ raw={...raw,cal:0,inputPad:0,baseIn:raw.inLoss,baseOut:raw.coupling+raw.outLoss+legacyPad,manualIn:raw.inLoss,manualOut:raw.coupling+raw.outLoss+legacyPad,iCorr:0,oCorr:0,xPlane:0,yPlane:0,rxOn:0,rxKnee:5}
+ if(legacyPad>60){raw.pad=60;raw.outLoss+=legacyPad-60}
+ }
+ let p={name:raw.name.trim()}
+ for(let k in choices){if(!Number.isInteger(raw[k])||!choices[k][1][raw[k]])throw Error('Check '+choices[k][0]+'.');p[k]=raw[k]}
+ for(let k in keyspec){let [n,l,h,int]=keyspec[k],v=raw[k]
+ if(v===null&&optionalFields.includes(k)){p[k]=null;continue}
+ if(!Number.isFinite(v)||v<l||v>h||(int&&!Number.isInteger(v)))throw Error(n+' must be '+(int?'an integer ':'')+'from '+l+' to '+h+'.')
+ p[k]=v}
+ let [,lo,hi]=bands[p.b]
+ if(p.f<lo||p.f>hi)throw Error('Set CW frequency between '+lo+' and '+hi+' GHz for this band.')
+ if(p.stop-p.start<.01-1e-9)throw Error('Stop must exceed start by at least 0.01 dB.')
+ for(let k of ['g','p']){let a=p[k+'Lo'],b=p[k+'Hi'];if((a===null)!=(b===null)||a!==null&&b-a<.01-1e-9)throw Error('Set both '+(k=='g'?'Y1':'Y2')+' bounds in ascending order or clear both for auto scale.')}
+ if(p.reference!=null&&(p.reference<p.start||p.reference>p.stop))throw Error('Set M2 within the sweep or leave it empty.')
+ p.x=clamp(p.x,p.start,p.stop);return p
+}
+try{let list=JSON.parse(localStorage.getItem(stationKey)||'[]');if(Array.isArray(list))savedStations=list.map(normProfile)}catch{}
+function snapshot(){return {...station,a:s.a,t:s.t,b:s.b,f:s.f,x:s.x,h:s.h}}
+function adcModel(x,c,state){
+ let m=model(x,state.f,state)
+ if(c.custom){let g=c.g0,p=c.p1-g+1,sat=p+g-5*log(10**.2-1),d=5*log(1+10**((x+g-sat)/5));m={...m,p,g,sat,y:x+g-d,gain:g-d,c:d}}
+ return m
+}
+function pathLoss(c){return [c.inLoss+c.inputPad,c.coupling+c.pad+c.outLoss]}
+function lossPlan(c){
+ let [li,lo]=pathLoss(c),[ai,ao]=c.cal===0?[li,lo]:c.cal===1?[c.manualIn,c.manualOut]:[c.baseIn,c.baseOut]
+ let input=c.xPlane===0&&c.iCorr===0,output=c.yPlane===0&&c.oCorr===0
+ if(!input)ai=0
+ if(!output)ao=0
+ return {li,lo,ai,ao,input,output,dx:li-ai,dy:ao-lo}
+}
+function rxDrop(level,c){
+ if(!c.rxOn)return 0
+ let a=(level-c.rxKnee)/5+log(10**.2-1)
+ return 5*log(1+10**a)
+}
+function reading(x,c,state,p,noise=0){
+ let source=x+p.ai,pin=x-p.dx,m=adcModel(pin,c,state),arrive=m.y-p.lo,rxComp=rxDrop(arrive,c),raw=arrive-rxComp+noise,y=raw+p.ao
+ return {x,source,pin,trueOut:m.y,trueGain:m.gain,dutComp:m.c,arrive,rxComp,raw,y,gain:y-x,c:m.c+rxComp-noise}
+}
+function kneeInfo(c,state,p=lossPlan(c)){
+ let m=adcModel(0,c,state),xp=m.p+p.dx,k=xp
+ if(c.rxOn){
+ let lo=xp-500,hi=xp
+ for(let j=0;j<55;j++){let mid=(lo+hi)/2;if(reading(mid,c,state,p).c<1)lo=mid;else hi=mid}
+ k=(lo+hi)/2
+ }
+ let curve=reading(k,c,state,p)
+ return {m,xp,k,curve}
+}
+function sweepData(c,state){
+ let step=(c.stop-c.start)/(c.points-1),sigma=c.noise*Math.sqrt(c.ifbw/10/c.avg),points=[],plan=lossPlan(c),knee=kneeInfo(c,state,plan)
+ for(let i=0;i<c.points;i++){
+ let x=i==c.points-1?c.stop:c.start+i*step,noise=sigma*(Math.sin((i+2)*57.453)+Math.cos((i+9)*45.971))
+ points.push({i,...reading(x,c,state,plan,noise)})
+ }
+ let closest=x=>points[clamp(Math.round((x-c.start)/step),0,c.points-1)]
+ return {points,step,closest,m:knee.m,one:closest(state.x),two:c.reference===null?null:closest(c.reference),plan,knee}
+}
+function csvSave(name,text,type){
+ let a=document.createElement('a'),url=URL.createObjectURL(new Blob([text],{type}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000)
+}
+function saveSweepCSV(){
+ let {points,plan}=sweepData(station,s)
+ let lines=points.map(z=>[z.i+1,s.f,s.h,z.x,z.gain,z.y,z.c,z.source,z.raw,z.pin,z.trueOut,z.trueGain,z.dutComp,z.arrive,z.rxComp,plan.li,plan.lo,plan.ai,plan.ao,station.inputPad,station.pad].map(v=>+v.toFixed(8)).join(',')+','+'ABC'[station.cal]+','+(plan.input?'DUT_indicated':'Generator')+','+(plan.output?'DUT_indicated':'Receiver'))
+ csvSave('RF-Lab-sweep.csv',['Point,CW_GHz,Case_C,Displayed_X_dBm,Displayed_Gain_dB,Displayed_Output_dBm,Displayed_Compression_dB,Source_dBm,Receiver_Reading_dBm,Actual_DUT_Pin_dBm,Actual_DUT_Pout_dBm,Actual_DUT_Gain_dB,DUT_Compression_dB,Receiver_Input_dBm,Receiver_Compression_dB,Input_Path_dB,Output_Path_dB,Input_Correction_dB,Output_Correction_dB,Input_Pad_dB,Output_Pad_dB,Calibration,X_reference,Y2_reference',...lines].join('\r\n'),'text/csv')
+}
+function showProfile(){guide=-1;mode=5;go(0);editProfile()}
+function editProfile(){
+ oldFocus=document.activeElement;originalScroll=window.scrollY
+ let shade=document.createElement('div');shade.className='profileShade';shade.id='profileShade';document.body.appendChild(shade)
+ document.body.style.overflow='hidden';loadForm(snapshot())
+}
+function fieldGroup(keys){
+ return '<div class=fields>'+keys.split(' ').map(k=>{
+ let choice=choices[k],entry=keyspec[k]
+ return '<label>'+(choice?choice[0]:entry[0])+(choice?'<select id="pf'+k+'">'+choice[1].map((n,i)=>'<option value="'+i+'">'+escText(n)+'</option>').join('')+'</select>':'<input id="pf'+k+'" type=number step="'+(entry[3]||'any')+'" min="'+entry[1]+'" max="'+entry[2]+'" placeholder="'+(optionalFields.includes(k)?(k.match(/Lo|Hi/)?'Auto':'Off'):'')+'">')+'</label>'
+ }).join('')+'</div>'
+}
+function loadForm(p,message=''){
+ $('profileShade').innerHTML=`<div class=config role=dialog aria-modal=true aria-label="Configure analyzer">
+ <div class="profileTop split"><h2>Configure analyzer</h2><button onclick="closeProfile()">Cancel</button></div>
+ <div class=block><h3>Station setups</h3>
+ <div class=profileActions><select id=recall aria-label="Choose saved setup"><option value="">Choose a saved setup</option>${savedStations.map((z,i)=>'<option value="'+i+'">'+escText(z.name)+'</option>').join('')}</select><button onclick="recallStation()">Recall</button><button class=danger onclick="removeStation()">Delete</button></div>
+ <label>Setup name<input type=text id=pfname maxlength=60 placeholder="e.g. X-band PA · Station 2"></label>
+ <div class=profileActions><button onclick="loadForm({...defaultSweep(),...defaults},'Example loaded. Apply to display it.')">Example PA</button><button onclick="loadForm({...defaultSweep(1),...defaults,a:1,t:1,x:-20},'Example loaded. Apply to display it.')">Example LNA</button><button onclick="exportStation()">Export JSON</button><button onclick="$('profileFile').click()">Import JSON</button><input type=file id=profileFile hidden accept=".json,application/json" onchange="importStation(this)"></div><small>Saved setups stay in this browser. JSON moves a setup between devices. Use non-sensitive example values.</small></div>
+ <div class=block><h3>Device &amp; CW stimulus</h3>${fieldGroup('a t b f h custom')}<div id=customRow>${fieldGroup('g0 p1')}<p>These two values define the response at this operating condition. Frequency, technology and temperature become labels in custom mode.</p></div><p id=bandMsg></p></div>
+ <div class=block><h3>Input power sweep</h3>${fieldGroup('start stop points')}<p id=sweepInfo></p>${fieldGroup('x reference')}<p>Markers snap to the nearest sweep point. M1 moves to the closest endpoint when outside the span. M2 is optional.</p></div>
+ <div class=block><h3>Physical path losses</h3>${fieldGroup('inputPad inLoss coupling pad outLoss')}<p>Enter positive losses. Set coupling to zero for a direct attenuator path. Input and output pads here are the same pads as on the bench.</p></div>
+ <div class=block><h3>Calibration &amp; reference planes</h3>${fieldGroup('cal xPlane yPlane iCorr oCorr')}<p>A corrects for all current losses. B uses the total corrections you enter. C retains a frozen pair of corrections. Generator and receiver references bypass the corresponding correction.</p>${fieldGroup('manualIn manualOut baseIn baseOut rxOn rxKnee')}<p>All values are simulated. The receiver threshold sets the input level where the receiver itself compresses by 1 dB.</p></div>
+ <div class=block><h3>Trace scales &amp; limits</h3>${fieldGroup('gLo gHi limitG pLo pHi limitP')}<button onclick="clearAxes()">Auto scale both axes</button><p>Blank scales fit the data. Optional minimums are evaluated only at M1. These comparisons are for training.</p>
+ <details><summary>Convert scale per division to axis bounds</summary><p>The plot has 10 vertical divisions. Enter both values for either or both traces. The reference is at mid-screen.</p><div class="fields perdiv"><label>Gain (dB/div)<input id=perg type=number step=any></label><label>Center gain (dB)<input id=refg type=number step=any></label><label>Output (dB/div)<input id=perp type=number step=any></label><label>Center power (dBm)<input id=refp type=number step=any></label></div><button onclick="setPerDiv()">Set axis bounds</button></details></div>
+ <div class=block><h3>Acquisition</h3>${fieldGroup('ifbw avg noise')}<p>Zero scatter gives ideal readings. For a repeatable noise example, try 0.10 dB. Scatter scales with the square root of bandwidth divided by averaging count, referenced to 10 kHz. This is an illustrative response, independent of hardware timing.</p></div>
+ <div class=profileFoot><small id=profileMsg role=status></small><button onclick="useProfile(false)">Apply</button><button class=primary onclick="useProfile(true)">Save &amp; apply</button></div></div>`
+ for(let k of ['name',...Object.keys(choices),...Object.keys(keyspec)])$('pf'+k).value=p[k]==null?'':p[k]
+ $('pfb').onchange=()=>{let [,lo,hi]=bands[+$('pfb').value];$('pff').value=(lo+hi)/2;formInfo()}
+ $('profileShade').querySelector('.config').oninput=formInfo
+ $('profileShade').onkeydown=e=>{if(e.key=='Escape')closeProfile();if(e.key=='Tab'){let f=[...$('profileShade').querySelectorAll('button,input,select')].filter(t=>t.offsetWidth&&!t.disabled);if(e.shiftKey&&document.activeElement==f[0]){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&document.activeElement==f[f.length-1]){e.preventDefault();f[0].focus()}}}
+ $('profileMsg').textContent=message;formInfo();$('profileShade').querySelector('button').focus()
+}
+function formInfo(){
+ $('customRow').hidden=+$('pfcustom').value===0
+ let n=+$('pfpoints').value,d=+$('pfstop').value- +$('pfstart').value
+ $('sweepInfo').textContent=d>0&&n>1?'Step '+ +(d/(n-1)).toFixed(6)+' dB · '+n+' points including endpoints':'Check start, stop and point count.'
+ let [,lo,hi]=bands[+$('pfb').value]
+ $('bandMsg').textContent=lo+'–'+hi+' GHz'+(+$('pff').value>15?' · Beyond your 15 GHz bench. Theory only.':'')
+}
+function clearAxes(){for(let k of ['gLo','gHi','pLo','pHi'])$('pf'+k).value=''}
+function warnProfile(t){$('profileMsg').className='warnText';$('profileMsg').textContent=t}
+function formValues(){
+ let p={name:$('pfname').value}
+ for(let k of [...Object.keys(choices),...Object.keys(keyspec)]){let el=$('pf'+k);p[k]=el.value===''?null:+el.value;if(el.validity.badInput)throw Error('Check '+keyspec[k][0])}
+ if(!p.custom){p.g0=26;p.p1=38.84}
+ return normProfile(p)
+}
+function closeProfile(){$('profileShade').remove();document.body.style.overflow='';if(oldFocus&&oldFocus.isConnected)oldFocus.focus();scrollTo(0,originalScroll)}
+function saveList(a){try{localStorage.setItem(stationKey,JSON.stringify(a));savedStations=a}catch{throw Error('Storage unavailable. Export JSON to keep this setup.')}}
+function useProfile(save){
+ try{
+ let p=formValues()
+ if(save){
+ if(!p.name)throw Error('Give this setup a name before saving.')
+ let i=savedStations.findIndex(z=>z.name===p.name)
+ if(i>=0&&!confirm('Replace the saved setup “'+p.name+'”?'))return
+ saveList([...savedStations.filter(z=>z.name!=p.name),p])}
+ closeProfile();applyStation(p)
+ }catch(e){warnProfile(e.message)}
+}
+function applyStation(p){spanBand=null;calOpen=!!(p.rxOn||p.xPlane||p.yPlane||p.iCorr||p.oCorr);let {a,t,b,f,h,x,...rest}=p;station=rest;s={...s,a,t,b,f,h,x};mode=5;guide=-1;go(0)}
+function recallStation(){if(!$('recall').value)return warnProfile('Choose a saved setup.');loadForm(savedStations[+$('recall').value],'Recalled. Apply to display the sweep.')}
+function removeStation(){if(!$('recall').value)return warnProfile('Choose a saved setup.');let i=+$('recall').value;if(confirm('Delete “'+savedStations[i].name+'” from this browser?'))try{saveList(savedStations.filter((_,k)=>k!=i));$('recall').remove(i+1);$('recall').value='';$('profileMsg').textContent='Deleted.'}catch(e){warnProfile(e.message)}}
+function exportStation(){try{csvSave('RF-Lab-setup.json',JSON.stringify({version:1,profile:formValues()},null,2),'application/json')}catch(e){warnProfile(e.message)}}
+async function importStation(el){let file=el.files[0];if(!file)return
+ try{if(file.size>40000)throw Error();let d=JSON.parse(await file.text());if(d.version!==1)throw Error();let p=normProfile(d.profile);if($('profileShade'))loadForm(p,'Imported. Apply or save to keep it.')}catch{if($('profileMsg'))warnProfile('Choose a valid RF Lab setup JSON file.')}el.value=''}
+function autoScale(values){
+ let low=Math.min(...values),high=Math.max(...values),width=Math.max(high-low,1),unit=10**Math.floor(log(width/5)),step=[1,2,2.5,5,10].map(z=>z*unit).find(z=>z>=width/5)||unit*10
+ return [Math.floor((low-width*.07)/step)*step,Math.ceil((high+width*.07)/step)*step]
+}
+function dualSVG(c,d,W,compact=false){
+ let {points,one,two,m}=d,green='#58ecd4',gold='#ffcc63',grey='#bed1df',H=compact?245:W<500?310:expandedSweep?Math.min(515,W*.55):355,L=48,R=W-48,T=52,B=H-47
+ let memory=!compact&&overlay&&storedTrace?storedTrace.data:null
+ let scaled=memory?[...points,...memory.points.filter(z=>z.x>=c.start&&z.x<=c.stop)]:points
+ let [gl,gh]=c.gLo==null?autoScale(scaled.map(t=>t.gain)):[c.gLo,c.gHi],[pl,ph]=c.pLo==null?autoScale(scaled.map(t=>t.y)):[c.pLo,c.pHi]
+ let X=x=>L+(R-L)*(x-c.start)/(c.stop-c.start),G=g=>B-(B-T)*(g-gl)/(gh-gl),P=p=>B-(B-T)*(p-pl)/(ph-pl)
+ const fmt=(v,r)=>+v.toFixed(r<.1?4:r<1?3:r<10?2:1)
+ let line=(x,y,u,v,color='#354b60',dash='')=>`<path d="M${x} ${y}L${u} ${v}" stroke="${color}" stroke-dasharray="${dash}" fill="none"/>`
+ let txt=(x,y,t,color=grey,anchor='middle',size=12)=>`<text x="${x}" y="${y}" fill="${color}" font-size="${size}" text-anchor="${anchor}">${t}</text>`
+ let str=`<svg viewBox="0 0 ${W} ${H}" role=img aria-label="Gain in dB on the left and output power in dBm on the right versus input power in dBm"><defs><clipPath id="pairclip"><rect x="${L}" y="${T}" width="${R-L}" height="${B-T}"/></clipPath></defs>`
+ str+=txt(3,15,'Y1 · Gain (dB)',green,'start')+txt(W-3,15,d.plan.output?'Y2 · DUT out (dBm)':'Y2 · Receiver (dBm)',gold,'end')
+ for(let i=0;i<10;i++)if(i%2)str+=line(L,B-i*(B-T)/10,R,B-i*(B-T)/10,'#283e53')
+ for(let i=0;i<=5;i++){let y=B-i*(B-T)/5;str+=line(L,y,R,y)+txt(L-7,y+4,fmt(gl+(gh-gl)*i/5,gh-gl),green,'end',11)+txt(R+7,y+4,fmt(pl+(ph-pl)*i/5,ph-pl),gold,'start',11)}
+ let ticks=W<440?3:W<610?5:10
+ for(let i=0;i<=ticks;i++){let x=L+(R-L)*i/ticks;str+=line(x,T,x,B)+txt(x,B+17,fmt(c.start+(c.stop-c.start)*i/ticks,c.stop-c.start),grey,'middle',11)}
+ str+=txt((L+R)/2,H-6,d.plan.input?'Indicated DUT input (dBm)':'Generator power (dBm)')+'<g clip-path="url(#pairclip)">'
+ for(let [v,fn,col] of [[c.limitG,G,green],[c.limitP,P,gold]])if(v!=null)str+=line(L,fn(v),R,fn(v),col,'3 5')
+ if(memory){
+ for(let [key,fn,col] of [['y',P,'#ffcb85'],['gain',G,'#8de9f7']])str+='<path stroke="'+col+'" fill="none" stroke-width="2" stroke-dasharray="6 5" opacity=".76" d="'+memory.points.map((z,i)=>(i?'L':'M')+X(z.x)+' '+fn(z[key])).join('')+'"/>'
+ if(memory.knee.k>=c.start&&memory.knee.k<=c.stop)str+=line(X(memory.knee.k),T,X(memory.knee.k),B,'#ef9cd7','2 3')
+ }
+ if(d.knee.k>=c.start&&d.knee.k<=c.stop)str+=line(X(d.knee.k),T,X(d.knee.k),B,'#c5a6fa','6 4')
+  for(let [k,fn,col] of [['y',P,gold],['gain',G,green]])str+='<path stroke="'+col+'" fill="none" stroke-width="2.7" stroke-linejoin="round" d="'+points.map((z,i)=>(i?'L':'M')+X(z.x)+' '+fn(z[k])).join('')+'"/>'
+ str+='</g>'
+ for(let v of [two,one])if(v){
+ let x=X(v.x),col=v===one?'#fff':'#98b6d3',tag=v===one?'M1':'M2'
+ str+=line(x,T,x,B,col,v===one?'':'2 4')
+ if(v===one||Math.abs(x-X(one.x))>64)str+=txt(clamp(x,L+6,R-6),39,tag,col)
+ for(let [y,color] of [[G(v.gain),green],[P(v.y),gold]])if(y>=T&&y<=B)str+=`<circle cx="${x}" cy="${y}" r="4.6" stroke="#0b2135" stroke-width="1.7" fill="${color}"/>`
+ }
+ let clipped=scaled.some(v=>v.y>ph||v.y<pl||v.gain>gh||v.gain<gl)
+ return {svg:str+'</svg>',L,R,clipped}
+}
+function gotoPoint(x){if(!Number.isFinite(x))return;s.x=clamp(x,station.start,station.stop);draw()}
+function stepM1(delta){let d=sweepData(station,s);gotoPoint(d.points[clamp(d.one.i+delta,0,d.points.length-1)].x)}
+function dualDraw(){
+ let c=station,d=sweepData(c,s),{points,one,two,m}=d
+ s.x=one.x
+ let W=Math.max(280,$('plot').clientWidth),{svg,L,R,clipped}=dualSVG(c,d,W)
+ let p1=d.knee.k>=c.start&&d.knee.k<=c.stop,fmt=x=>String(+x.toFixed(6))
+ $('vx').textContent=fmt(one.x)+' dBm';$('rx').value=one.i
+ $('legend').className='pLegend'
+ $('legend').innerHTML='<span class=g>━ Gain · Y1</span><span class=o>━ Output · Y2</span><span style="color:#d5b6ff">┊ Apparent P1dB</span>'+(storedTrace&&overlay?'<span style="color:#f4bce5">┄ Memory + knee</span>':'')+((c.limitG!=null||c.limitP!=null)?'<span>⋯ Limits</span>':'')
+ $('plot').innerHTML=svg
+ $('plot').onclick=e=>{let r=$('plot').getBoundingClientRect();gotoPoint(c.start+clamp(((e.clientX-r.left)*W/r.width-L)/(R-L),0,1)*(c.stop-c.start))}
+ $('pointRead').value=fmt(one.x)
+ $('prevPt').disabled=one.i===0;$('nextPt').disabled=one.i===c.points-1
+ $('findKnee').disabled=!p1
+ $('pairFoot').innerHTML=`<span>M1 · ${one.i+1}/${c.points} · Δ ${fmt(d.step)} dB</span><span>${s.f} GHz · IFBW ${c.ifbw} kHz · Avg ${c.avg}</span>`
+ $('stats').innerHTML=[['M1 · '+(d.plan.input?'DUT in':'Source'),one.x,'dBm'],['Gain · Y1',one.gain,'dB'],[d.plan.output?'DUT out · Y2':'Receiver · Y2',one.y,'dBm'],['Compression',one.c,'dB']].map(([t,v,u])=>`<div><small>${t}</small><div><b>${fix(v,2)}</b> <small>${u}</small></div></div>`).join('')
+ let results=[]
+ if(c.limitG!=null)results.push('Gain '+(one.gain>=c.limitG?'meets':'below')+' '+c.limitG+' dB')
+ if(c.limitP!=null)results.push('Output '+(one.y>=c.limitP?'meets':'below')+' '+c.limitP+' dBm')
+ let status=clipped?'<p><strong>Trace clipped.</strong> Adjust the scales or select Auto scale.</p>':''
+ if(c.custom)status+='<p>Custom curve uses fixed gain and output P1dB. Frequency and case temperature are labels for this profile.</p>'
+ if(s.f>15)status+='<p>Beyond the 15 GHz bench range. Theory only.</p>'
+ $('calDetail').innerHTML=calReport(d)
+ $('note').innerHTML=`<h3>Displayed gain at M1 · ${fix(one.y,2)} dBm − (${fix(one.x,2)} dBm) ≈ ${fix(one.gain,2)} dB</h3>
+  ${two?`<p><b>M2</b> · ${fix(two.x,2)} dBm in · ${fix(two.gain,2)} dB gain · ${fix(two.y,2)} dBm out. <b>M1 − M2</b> · Gain ${fix(one.gain-two.gain,2)} dB · Output ${fix(one.y-two.y,2)} dB.</p>`:''}
+ ${results.length?'<p><b>Training limits at M1</b> · '+results.join(' · ')+'</p>':''}${status}`
+ $('hint').textContent='Select the plot or step through sampled points. Each trace uses its own scale.'
+}
+function pairControls(){return `<div class=pairTools><span class=tag>${escText(station.name||'Power sweep')} · ${station.custom?'Custom DUT':s.t?'GaAs':'GaN'} ${s.a?'LNA':'PA'}</span><button class=primary onclick="editProfile()">Configure analyzer</button><button onclick="expandPair()">${expandedSweep?'Back to bench':'Expand display'}</button><button onclick="saveSweepCSV()">Export CSV</button></div>`}
+function pairMarker(){return `<div class=pairBar><div class=navpoints><button id=prevPt aria-label="Previous sweep point" onclick="stepM1(-1)">◀</button><label>M1 <input type=number step=any id=pointRead onchange="gotoPoint(+this.value)" onkeydown="if(event.key=='Enter')this.blur()"> dBm</label><button id=nextPt aria-label="Next sweep point" onclick="stepM1(1)">▶</button></div><div><button id=findKnee onclick="gotoPoint(kneeInfo(station,s).k)">Find P1dB</button><button onclick="station.reference=station.reference==null?s.x:null;bench()">${station.reference==null?'Pin M2':'Clear M2'}</button></div></div>`}
+function markerSlider(){
+ return `<label class=range><div class=split>Marker X<b id=vx></b></div><input id=rx type=range min=0 max=${station.points-1} step=1 oninput="gotoPoint(station.start+Number(this.value)*(station.stop-station.start)/(station.points-1))"><div class="limits split"><span>${station.start} dBm</span><span>${station.stop} dBm</span></div></label>`
+}
+function pairFromPanel(){
+ let i=bands.findIndex(z=>q.CW>=z[1]&&q.CW<=z[2])
+ applyStation({...defaultSweep(),...defaults,b:i==1&&q.CW==8?2:i,f:q.CW,x:q.Marker?q['Mkr Pin']:0,start:q.Start,stop:q.Stop,name:'PNA exercise'})
+}
+function setPerDiv(){
+ for(let k of ['g','p']){
+ let f=$('per'+k),r=$('ref'+k)
+ if(!f.value&&!r.value)continue
+ if(!f.value||!r.value||+f.value<.001||+f.value>30||!Number.isFinite(+r.value))return warnProfile('Enter a positive scale and a center reference for the same trace.')
+ for(let [z,dir] of [['Lo',-1],['Hi',1]])$('pf'+k+z).value=+(+r.value+dir*5*Number(f.value)).toFixed(7)
+ }
+ $('profileMsg').textContent='Scale applied to the axis fields. Select Apply to display.'
+}
+function expandPair(){
+ expandedSweep=!expandedSweep;bench()
+ if(expandedSweep)$('plot').closest('section').scrollIntoView({block:'start'})
+}
+let expandedSweep=false
+
+let freqUnit='GHz',freqStep=10,spanBand=null
+function freqText(v){return String(Number(v.toFixed(6)))}
+function freqNumber(v){return freqText(v*(freqUnit==='GHz'?1:1000))}
+function getBounds(){
+ let [,l,h]=bands[s.b]
+ if(mode===2&&spanBand&&s.b===spanBand.b&&s.f>=spanBand.lo&&s.f<=spanBand.hi)return [spanBand.lo,spanBand.hi]
+ return [l,h]
+}
+function frequencyInput(){
+ let [lo,hi]=getBounds()
+ return `<div class="freqGroup"><form id=freqForm onsubmit="event.preventDefault();setFrequency()"><div class="split freqTitle"><label for=cwValue>${mode==2?'Marker frequency':'CW frequency'}</label><span id=fNow>${freqNumber(s.f)} ${freqUnit}</span></div>
+ <div class=freqLine><input id=cwValue aria-label="Frequency value" type=number inputmode=decimal required step=any value="${freqNumber(s.f)}" oninput="freqDraft()" onkeydown="if(event.key==='Escape')restoreFreq()"><select id=cwUnit aria-label="Frequency unit" onchange="switchFrequencyUnit(this.value)"><option ${freqUnit==='GHz'?'selected':''}>GHz</option><option ${freqUnit==='MHz'?'selected':''}>MHz</option></select><button class=primary type=submit>Set</button></div>
+ <div id=fWarning aria-live=polite></div></form>
+ <div class=freqNudge><button onclick="shiftFrequency(-1)" aria-label="Decrease frequency">−</button><select id=freqIncrement aria-label="Frequency step" onchange="freqStep=+this.value">${[.001,.01,.1,1,5,10,25,50,100,250,500,1000].map(t=>'<option value="'+t+'" '+(t===freqStep?'selected':'')+'>'+ (t<1?t*1000+' kHz':t+' MHz')+' step</option>').join('')}</select><button aria-label="Increase frequency" onclick="shiftFrequency(1)">+</button></div>
+ <input id=rf type=range min="${lo}" max="${hi}" step="0.000001" aria-label="Frequency in GHz" value="${s.f}" oninput="adjust('f',+this.value)">
+ <div class="split limits"><span id=lowFreq>${freqNumber(lo)} ${freqUnit}</span><span id=highFreq>${freqNumber(hi)} ${freqUnit}</span></div>
+ ${mode===2?`<details id=spanMenu ${spanBand&&spanBand.b===s.b?'open':''}><summary>Frequency sweep</summary><form onsubmit="event.preventDefault();setSpan()"><div class=spanRow><label>Start (GHz)<input required type=number step=any id=sweepLo value="${lo}"></label><label>Stop (GHz)<input required type=number step=any id=sweepHi value="${hi}"></label></div><div class=spanRow><button type=submit>Apply span</button><button type=button onclick="spanBand=null;bench()">Full band</button></div><div class=freqError role=status id=spanError></div></form></details>`:''}</div>`
+}
+function freqDraft(){
+ let el=$('cwValue'),msg=$('fWarning')
+ msg.className='';msg.textContent=el.value!==freqNumber(s.f)?'Press Set or Enter to tune.':''
+}
+function switchFrequencyUnit(unit){
+ let value=$('cwValue').value,prev=freqUnit
+ freqUnit=unit
+ if(value!=='')$('cwValue').value=freqText(+value*(prev===unit?1:unit==='MHz'?1000:.001))
+ updateFrequency(false);freqDraft()
+}
+function updateFrequency(restore=true){
+ if(!$('cwValue'))return
+ $('fNow').textContent=freqNumber(s.f)+' '+freqUnit
+ $('rf').value=s.f
+ $('lowFreq').textContent=freqNumber(+$('rf').min)+' '+freqUnit
+ $('highFreq').textContent=freqNumber(+$('rf').max)+' '+freqUnit
+ if(restore)restoreFreq()
+}
+function restoreFreq(){$('cwValue').value=freqNumber(s.f);$('fWarning').textContent='';$('fWarning').className=''}
+function shiftFrequency(dir){setFrequency(+((s.f+dir*freqStep/1000).toFixed(6)))}
+function setFrequency(v){
+ if(v===undefined)v=Number($('cwValue').value)/(freqUnit==='GHz'?1:1000)
+ let b=bands[s.b][1]<=v&&v<=bands[s.b][2]?s.b:bands.findIndex((z,i)=>v>=z[1]&&(v<z[2]||v===z[2]&&(!bands[i+1]||bands[i+1][1]!==v)))
+ if(b<0||!Number.isFinite(v)){
+ $('fWarning').className='freqError';$('fWarning').textContent='Use 2–18 or 26.5–40 GHz. The active frequency is unchanged.';return}
+ let f=+v.toFixed(6),changed=s.b!==b,resetSpan=mode===2&&spanBand&&(b!==spanBand.b||f<spanBand.lo||f>spanBand.hi)
+ if(changed||resetSpan)spanBand=null
+ s.f=f;s.b=b
+ if(changed||resetSpan)bench();else{updateFrequency();draw()}
+ if(changed||resetSpan||f!==v)$('fWarning').textContent=[changed?'Selected '+bands[b][0]+' band.':'',resetSpan?'Restored full sweep.':'',f!==v?'Rounded to 1 kHz.':''].filter(Boolean).join(' ')
+}
+function setSpan(){
+ let lo=+$('sweepLo').value,hi=+$('sweepHi').value,[n,min,max]=bands[s.b]
+ if(!Number.isFinite(lo)||!Number.isFinite(hi)||lo<min||hi>max||hi-lo<.001-1e-10){$('spanError').textContent='Use '+min+'–'+max+' GHz with stop at least 1 MHz above start.';return}
+ spanBand={b:s.b,lo:+lo.toFixed(6),hi:+hi.toFixed(6)};s.f=clamp(s.f,spanBand.lo,spanBand.hi);bench()
+}
+
+let storedTrace=null,overlay=true,calOpen=false
+const calNames=['A · Cal through pads','B · Manual','C · Unchanged']
+const numCal=n=>String(+n.toFixed(4)),deltaCal=n=>(n>=.005?'+':'')+fix(Math.abs(n)<.005?0:n,2)
+function calSet(k,v){
+ station[k]=v
+ if(k==='cal'||k==='rxOn'||k==='xPlane'||k==='yPlane'||k==='iCorr'||k==='oCorr')refreshCal()
+ draw()
+}
+function refreshCal(){
+ if(!$('calArea'))return
+ $('calArea').innerHTML=calControls()
+}
+function calNumber(k,v){
+ let [,lo,hi]=keyspec[k]
+ if(v===''||!Number.isFinite(+v)||+v<lo||+v>hi){
+ $('val_'+k).value=station[k];$('calAlert').textContent='Use '+lo+' to '+hi+' dB'+(k==='rxKnee'?'m':'')+'. The previous value is still active.';return}
+ $('calAlert').textContent=''
+ station[k]=+v
+ if($('sl_'+k))$('sl_'+k).value=v
+ $('val_'+k).value=v;draw()
+}
+function numEntry(k){let [label,min,max]=keyspec[k];return `<input type=number step=any aria-label="${label}" min="${min}" max="${max}" value="${station[k]}" id="val_${k}" onchange="calNumber('${k}',this.value)" onkeydown="if(event.key==='Enter')this.blur()">`}
+function calPad(k,max){return `<div><label for="val_${k}">${k==='pad'?'Output':'Input'} pad · dB</label><div class=padline><input type=range aria-label="Adjust ${k==='pad'?'output':'input'} pad" min=0 max=${max} step=0.5 id="sl_${k}" value="${station[k]}" oninput="calNumber('${k}',this.value)">${numEntry(k)}</div></div>`}
+function choosePlane(k,cor,label){return `<div><label>${label}<select onchange="calSet('${k}',+this.value)">${choices[k][1].map((z,i)=>'<option value="'+i+'" '+(station[k]===i?'selected':'')+'>'+z+'</option>').join('')}</select></label><label class=tick><input type=checkbox ${station[cor]===0?'checked':''} ${station[k]?'disabled':''} onchange="calSet('${cor}',this.checked?0:1)">${k==='xPlane'?'Input':'Output'} correction</label></div>`}
+function setLosses(kind){
+ let [i,o]=pathLoss(station)
+ if(kind==='zero'){station.baseIn=station.baseOut=0}
+ if(kind==='base'){station.baseIn=i;station.baseOut=o}
+ if(kind==='manual'){station.manualIn=i;station.manualOut=o}
+ refreshCal();draw()
+}
+function storeTrace(){
+ let conf=snapshot()
+ storedTrace={conf,data:sweepData(conf,conf)};overlay=true;refreshCal();draw()
+}
+function clearTrace(){storedTrace=null;refreshCal();draw()}
+function calExample(t){
+ if(!t)return
+ s={...defaults};station=defaultSweep();guide=-1
+ station.name=t==='input'?'3 dB input change':t==='output'?'3 dB output change':'Receiver compression'
+ if(t==='rx'){station.rxOn=1;station.rxKnee=5}
+ let conf=snapshot();storedTrace={conf,data:sweepData(conf,conf)};overlay=true
+ if(t==='rx'){station.pad=30;station.cal=0;calOpen=true}
+ else{if(t==='input')station.inputPad=3;else station.pad=43;station.cal=2;calOpen=false}
+ station.reference=0;bench()
+}
+function calControls(){
+ let c=station
+ return `<div class=calbox>
+ <div class=calrow><h3>External pads &amp; calibration</h3><select class=caldemo aria-label="Load comparison example" onchange="calExample(this.value)"><option value="">Load comparison…</option><option value="input">Add 3 dB at input</option><option value="output">Add 3 dB at output</option><option value="rx">Receiver overload</option></select></div>
+ <div class=calmode>${calNames.map((n,i)=>'<button aria-pressed="'+(i===c.cal)+'" class="'+(i===c.cal?'selected':'')+'" onclick="calSet(\'cal\','+i+')">'+n+'</button>').join('')}</div>
+ <div class=padkeys>${calPad('inputPad',30)}${calPad('pad',60)}</div>
+ <div id=calAlert class=calmsg role=status></div>
+ <p class=calTip>${['Your floor setup. Each pad change simulates a fresh calibration through the entire path.','Enter total corrections, including cables, pads and any coupling. The entries stay fixed until edited.','Retain the previous calibration when changing pads. Freeze current losses before making another change.'][c.cal]}</p>
+ ${c.cal===1?`<div class=calflex><label>Input dB ${numEntry('manualIn')}</label><label>Output dB ${numEntry('manualOut')}</label><button onclick="setLosses('manual')">Use current losses</button></div>`:''}
+ ${c.cal===2?`<div class=calflex><b class=tag>Frozen · ${numCal(c.baseIn)} dB in / ${numCal(c.baseOut)} dB out</b><button onclick="setLosses('base')">Freeze current losses</button><button onclick="setLosses('zero')">Zero corrections</button></div>`:''}
+ <div id=calStatus class=calstatus></div>
+ <details ${calOpen?'open':''} ontoggle="if(this.isConnected)calOpen=this.open"><summary>Reference planes &amp; receiver compression</summary>
+ <div class=calgrid>${choosePlane('xPlane','iCorr','X · Input reference')}${choosePlane('yPlane','oCorr','Y2 · Output reference')}</div>
+ <p>Generator and receiver views bypass their respective corrections. Turning a correction off also switches that reading to its instrument plane. Displayed gain is Y2 minus X.</p>
+ <div class=calflex><label><input type=checkbox id=rxSwitch ${c.rxOn?'checked':''} onchange="calSet('rxOn',this.checked?1:0)">Simulate receiver compression</label><label>Receiver input P1dB · dBm ${numEntry('rxKnee')}</label></div>
+ <p>The threshold is a fictional receiver specification. Calibration removes linear loss. It cannot recover compression inside the receiver.</p>
+ <div class=calflex><button onclick="setLosses('base')">Freeze current losses for C</button><span class=tag>C · ${numCal(c.baseIn)} / ${numCal(c.baseOut)} dB</span></div>
+ </details></div>
+ <div class=calactions><button onclick="storeTrace()">${storedTrace?'Replace memory':'Store trace'}</button>${storedTrace?`<button onclick="overlay=!overlay;refreshCal();draw()">${overlay?'Hide overlay':'Show overlay'}</button><button onclick="clearTrace()">Clear memory</button><span class=tag>Memory · ${'ABC'[storedTrace.conf.cal]} · ${storedTrace.conf.f} GHz · Pads ${storedTrace.conf.inputPad} / ${storedTrace.conf.pad} dB</span>`:'<small>Store both traces before changing a pad.</small>'}</div>`
+}
+function calReport(d){
+ let c=station,{plan:p,one:z,knee:k,m}=d
+ $('calStatus').textContent='Path loss in / out · '+numCal(p.li)+' / '+numCal(p.lo)+' dB   |   Applied · '+numCal(p.ai)+' / '+numCal(p.ao)+' dB'
+ let lines=calNames.map((name,i)=>{
+ let cp={...c,cal:i},plan=lossPlan(cp),v=reading(z.x,cp,s,plan),knee=kneeInfo(cp,s,plan)
+ return `<tr class="${c.cal==i?'active':''}"><td>${['A · Through','B · Manual','C · Frozen'][i]}</td><td>${fix(v.pin,2)}</td><td>${fix(v.gain,2)}</td><td>${fix(v.y,2)}</td><td>${fix(knee.k,2)}${knee.k<c.start||knee.k>c.stop?'*':''}</td></tr>`
+ }).join('')
+ let mem=''
+ if(storedTrace){
+ let b=storedTrace.data,bc=storedTrace.conf,prior=b.knee.k,shared=z.x>=bc.start&&z.x<=bc.stop
+ let ref=shared?reading(z.x,bc,bc,b.plan):null
+ mem=`<div class=evidence><strong>Current vs. memory</strong><p>Apparent P1dB at X · ${fix(k.k,2)} vs. ${fix(prior,2)} dBm (${deltaCal(k.k-prior)} dB).</p><p>${shared?'At M1, gain changed by '+deltaCal(reading(z.x,c,s,p).gain-ref.gain)+' dB and output by '+deltaCal(reading(z.x,c,s,p).y-ref.y)+' dB.':'M1 lies outside the stored sweep.'} ${b.plan.input!==p.input||b.plan.output!==p.output?'The two sweeps use different reference planes.':''}</p></div>`
+ }
+ let clipped=k.k<c.start||k.k>c.stop,rxWarning=c.rxOn&&d.points[d.points.length-1].rxComp>=.1
+ return `<h3>Signal path at M1</h3>
+ <p>Generator <b>${fix(z.source,2)} dBm</b> → DUT input <b>${fix(z.pin,2)} dBm</b> → DUT output <b>${fix(z.trueOut,2)} dBm</b> → receiver input <b>${fix(z.arrive,2)} dBm</b>.</p>
+ <p>Receiver reading <b>${fix(z.raw,2)} dBm</b> before output correction. DUT compression <b>${fix(z.dutComp,2)} dB</b> · receiver compression <b>${fix(z.rxComp,2)} dB</b>.</p>
+ ${rxWarning?'<p class=risk>The receiver contributes compression in this sweep. Increase simulated output attenuation and recalibrate in A to isolate the DUT. The receiver model has no damage limit.</p>':''}
+ <p>True DUT P1dB · ${fix(m.p,2)} dBm in / ${fix(m.p+m.g-1,2)} dBm out. Apparent P1dB · ${fix(k.k,2)} dBm on X / ${fix(k.curve.y,2)} dBm on Y2${clipped?' (outside sweep)':''}.</p>
+ ${mem}<h3>Compare calibration at X = ${fix(z.x,2)} dBm</h3><div class=tablewrap><table><thead><tr><th>Mode</th><th>DUT in<br>dBm</th><th>Gain<br>dB</th><th>Y2<br>dBm</th><th>P1dB X<br>dBm</th></tr></thead><tbody>${lines}</tbody></table></div>
+ <p>All three rows use the selected references. The comparison and P1dB markers exclude scatter. An asterisk marks a knee outside this sweep.</p>
+ <p>${p.input&&p.output&&Math.abs(p.dx)<1e-6&&Math.abs(p.dy)<1e-6?'Both paths are corrected. Ideal pads leave the DUT curves aligned when the receiver is linear.':'Relative to the true DUT, the input offset moves the knee by '+deltaCal(p.dx)+' dB. The output offset is '+deltaCal(p.dy)+' dB before receiver compression.'}</p>
+ <small>Simulation only. Matched, constant-loss paths and unlimited source headroom are assumed. Verify actual equipment ratings and power limits separately.</small>`
+}
+
+go(0)
 </script></html>
